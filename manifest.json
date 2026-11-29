@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-11-27T23:10:23+00:00",
+ "generated": "2026-11-29T09:33:05+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 134
+   "count": 135
   },
   {
    "tag": "couriers",
@@ -50,7 +50,7 @@
   {
    "tag": "hero-icons",
    "category": "hero-icons",
-   "count": 18
+   "count": 19
   },
   {
    "tag": "hero-items",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 77
+   "count": 79
   },
   {
    "tag": "heroes-1",
@@ -70,7 +70,7 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 470
+   "count": 476
   },
   {
    "tag": "herofx",
@@ -85,7 +85,7 @@
   {
    "tag": "huds",
    "category": "huds",
-   "count": 29
+   "count": 31
   },
   {
    "tag": "item-effects",
@@ -165,7 +165,7 @@
   {
    "tag": "sounds",
    "category": "sounds",
-   "count": 36
+   "count": 37
   },
   {
    "tag": "terrains",
@@ -740,6 +740,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Forgotten.Sword.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Frieren Background.zip",
+   "asset": "Frieren.Background.zip",
+   "tag": "backgrounds",
+   "size": 17791705,
+   "sha256": "bc1a12c71c395edd85032b827f7aa9941fffd4376ed063acdaf5d5a111c4e1d5",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Frieren.Background.zip"
   },
   {
    "category": "backgrounds",
@@ -3543,6 +3553,16 @@
   },
   {
    "category": "hero-icons",
+   "name": "Arc Warden Portrait.zip",
+   "asset": "Arc.Warden.Portrait.zip",
+   "tag": "hero-icons",
+   "size": 48542,
+   "sha256": "92b60eb71fdb3193faeb4ded7f7e7563ac65d7ac2b70de6fbdfba5331c553467",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Arc.Warden.Portrait.zip"
+  },
+  {
+   "category": "hero-icons",
    "name": "Invoker Mogg.zip",
    "asset": "Invoker.Mogg.zip",
    "tag": "hero-icons",
@@ -6086,6 +6106,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Shadow Fiend Ult Bezdarniy143.zip",
+   "asset": "Shadow.Fiend.Ult.Bezdarniy143.zip",
+   "tag": "hero-sounds",
+   "size": 15904695,
+   "sha256": "c99df0f3ba6cea66f7cc95d6015eb4d99f4d0f0783282e874f55bc10f7ae695f",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Shadow.Fiend.Ult.Bezdarniy143.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Shadow Fiend Ult Miura Xm Aura.zip",
    "asset": "Shadow.Fiend.Ult.Miura.Xm.Aura.zip",
    "tag": "hero-sounds",
@@ -6356,6 +6386,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Wraith.King.Papich.zip",
    "date": 1791908483,
    "commit": "16c77ccd66fac0402db607f8078cf8bb758b286b"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Zloy Meepo.zip",
+   "asset": "Zloy.Meepo.zip",
+   "tag": "hero-sounds",
+   "size": 566495,
+   "sha256": "eb50c339cd902b79da49b8c952be998c54dbc44aa334df1c6e38fb69beae75b5",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Zloy.Meepo.zip"
   },
   {
    "category": "heroes",
@@ -7029,6 +7069,16 @@
   },
   {
    "category": "heroes",
+   "name": "Batrider Night Terror Crow.zip",
+   "asset": "Batrider.Night.Terror.Crow.zip",
+   "tag": "heroes-2",
+   "size": 339201,
+   "sha256": "fd6e19d7a49b1dc20a6e9eadcefe5c84677241698de507000180d89ececa504b",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Batrider.Night.Terror.Crow.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Beastmaster Bone Armor.zip",
    "asset": "Beastmaster.Bone.Armor.zip",
    "tag": "heroes-1",
@@ -7312,6 +7362,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Brewmaster.Jousting.Panda.zip",
    "date": 1756539017,
    "commit": "a4d1dcca84f1ff388cc455fb80a99ea9eb917689"
+  },
+  {
+   "category": "heroes",
+   "name": "Brewmaster Loaded Prospects.zip",
+   "asset": "Brewmaster.Loaded.Prospects.zip",
+   "tag": "heroes-2",
+   "size": 224924,
+   "sha256": "330d88788c92d8670a9fba146b414dbca275440afae35f0716b3e7b97ab3cfd1",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Brewmaster.Loaded.Prospects.zip"
   },
   {
    "category": "heroes",
@@ -8467,6 +8527,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Earth.Spirit.Slitehering.Stone.zip",
    "date": 1781266231,
    "commit": "44649f8ccae5c792a302b29db9d29051fed51afc"
+  },
+  {
+   "category": "heroes",
+   "name": "Earth Spirit Zemelya.zip",
+   "asset": "Earth.Spirit.Zemelya.zip",
+   "tag": "heroes-2",
+   "size": 1684242,
+   "sha256": "456d205eb5ee763d31f963d879a9b64fb3f40df111b806b30d075624718d65a1",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Earth.Spirit.Zemelya.zip"
   },
   {
    "category": "heroes",
@@ -12878,6 +12948,16 @@
   },
   {
    "category": "heroes",
+   "name": "Queen Of Pain Malenia.zip",
+   "asset": "Queen.Of.Pain.Malenia.zip",
+   "tag": "heroes-2",
+   "size": 11024096,
+   "sha256": "b28a4302ab21a82880e1ae314f6e9d983323d3d9f9a5ae800cf44ffca57e41b2",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Queen.Of.Pain.Malenia.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Queen Of Pain Marika.zip",
    "asset": "Queen.Of.Pain.Marika.zip",
    "tag": "heroes-2",
@@ -14061,6 +14141,16 @@
   },
   {
    "category": "heroes",
+   "name": "Techies Og Icons.zip",
+   "asset": "Techies.Og.Icons.zip",
+   "tag": "heroes-2",
+   "size": 590015,
+   "sha256": "4bd5fa408a2424c8093d72db4aed16acd8493c5ba3c43488768be69ffae22a56",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Techies.Og.Icons.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Techies Pudge And Sniper.zip",
    "asset": "Techies.Pudge.And.Sniper.zip",
    "tag": "heroes-2",
@@ -14652,6 +14742,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Tinker.Immortal.zip",
    "date": 1787730188,
    "commit": "569521a9ee04b15e18977d74a7b8049818da76be"
+  },
+  {
+   "category": "heroes",
+   "name": "Tinker Og Icons.zip",
+   "asset": "Tinker.Og.Icons.zip",
+   "tag": "heroes-2",
+   "size": 116078,
+   "sha256": "89f4861ac2ad6dc54396bdeb112ad60c6b2c512c5310100729169dba5d75b3ce",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Tinker.Og.Icons.zip"
   },
   {
    "category": "heroes",
@@ -17254,6 +17354,16 @@
   },
   {
    "category": "huds",
+   "name": "Light-Grey Hud.zip",
+   "asset": "Light-Grey.Hud.zip",
+   "tag": "huds",
+   "size": 1091756,
+   "sha256": "e146263cbbcabb9a7552598a881483482c179db34b7b671258164540a8586a0d",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Light-Grey.Hud.zip"
+  },
+  {
+   "category": "huds",
    "name": "Noir Rose Hud.zip",
    "asset": "Noir.Rose.Hud.zip",
    "tag": "huds",
@@ -17325,6 +17435,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Smaller.Hud.zip",
    "date": 1791365613,
    "commit": "482d6968540bad0f24a73cd9ed030cf40ea4314d"
+  },
+  {
+   "category": "huds",
+   "name": "Sora V2 Hud.zip",
+   "asset": "Sora.V2.Hud.zip",
+   "tag": "huds",
+   "size": 5391058,
+   "sha256": "46068f0110b271a1bca3c9f2a1f115a53595490233a74a4b77599f2b2dfb630e",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Sora.V2.Hud.zip"
   },
   {
    "category": "huds",
@@ -22524,6 +22644,16 @@
    "date": 1794775254,
    "commit": "bbb0cb11d4e43d3f04380b3cb5d979c6fa380c18",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Noise.Veil.Sounds.zip"
+  },
+  {
+   "category": "sounds",
+   "name": "Pobeda.zip",
+   "asset": "Pobeda.zip",
+   "tag": "sounds",
+   "size": 767382,
+   "sha256": "58a0c2f059225a672169958ecbd180ff10718447b190549afae01dec5562f615",
+   "date": 1795944761,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Pobeda.zip"
   },
   {
    "category": "sounds",
