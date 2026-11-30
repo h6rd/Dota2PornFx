@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-11-30T13:49:55+00:00",
+ "generated": "2026-11-30T13:50:50+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -70,7 +70,7 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 485
+   "count": 486
   },
   {
    "tag": "herofx",
@@ -12040,6 +12040,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Nude.Queen.of.Pain.zip",
    "date": 1780143296,
    "commit": "b53567c025b34f1faed824779ffbd6e3e641be65"
+  },
+  {
+   "category": "heroes",
+   "name": "Nude.Lina.zip",
+   "asset": "Nude.Lina.zip",
+   "tag": "heroes-2",
+   "size": 23937341,
+   "sha256": "37dbf70cbb85f1b0c783f9cc66801ddf85ea238408c5b6c7fd6b207e9fb7d54d",
+   "date": 1796046633,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Nude.Lina.zip"
   },
   {
    "category": "heroes",
