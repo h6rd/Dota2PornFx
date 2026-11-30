@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-11-30T13:50:50+00:00",
+ "generated": "2026-11-30T13:51:53+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -70,7 +70,7 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 486
+   "count": 487
   },
   {
    "tag": "herofx",
@@ -12050,6 +12050,16 @@
    "sha256": "37dbf70cbb85f1b0c783f9cc66801ddf85ea238408c5b6c7fd6b207e9fb7d54d",
    "date": 1796046633,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Nude.Lina.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Nude.Templar.Assassin.zip",
+   "asset": "Nude.Templar.Assassin.zip",
+   "tag": "heroes-2",
+   "size": 43306671,
+   "sha256": "c29143c24910dc7f6d716c4fbacacb4ad58a86768e0297c1b2541ca5dbf8efee",
+   "date": 1796046690,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Nude.Templar.Assassin.zip"
   },
   {
    "category": "heroes",
