@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-11-30T13:51:53+00:00",
+ "generated": "2026-11-30T14:54:37+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -70,7 +70,7 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 487
+   "count": 488
   },
   {
    "tag": "herofx",
@@ -6440,6 +6440,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Abaddon.Sayaka.Miki.zip",
    "date": 1767093656,
    "commit": "cc202d755cc2ed963f00cb0f04388dd06036c196"
+  },
+  {
+   "category": "heroes",
+   "name": "Abaddon Weary Sovereign.zip",
+   "asset": "Abaddon.Weary.Sovereign.zip",
+   "tag": "heroes-2",
+   "size": 359560,
+   "sha256": "6e8c7628d773c9d4a167601a683c92045ddcdda7b293479e24461a95c94b56a8",
+   "date": 1796050467,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Abaddon.Weary.Sovereign.zip"
   },
   {
    "category": "heroes",
