@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-11-30T14:54:37+00:00",
+ "generated": "2026-12-01T11:49:25+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 79
+   "count": 80
   },
   {
    "tag": "heroes-1",
@@ -70,7 +70,7 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 488
+   "count": 491
   },
   {
    "tag": "herofx",
@@ -95,7 +95,7 @@
   {
    "tag": "item-icons",
    "category": "item-icons",
-   "count": 14
+   "count": 15
   },
   {
    "tag": "mega-kill",
@@ -6029,6 +6029,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Ringmaster 42.zip",
+   "asset": "Ringmaster.42.zip",
+   "tag": "hero-sounds",
+   "size": 3437064,
+   "sha256": "700f2b26612bb3494f4e27ec32eeb7e1379aa99808157c1f16a42c9d57ed7b68",
+   "date": 1796125753,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Ringmaster.42.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Ringmaster Monokoleso.zip",
    "asset": "Ringmaster.Monokoleso.zip",
    "tag": "hero-sounds",
@@ -10368,6 +10378,16 @@
   },
   {
    "category": "heroes",
+   "name": "Kez Itachi.zip",
+   "asset": "Kez.Itachi.zip",
+   "tag": "heroes-2",
+   "size": 18899193,
+   "sha256": "93323b1a05933778b5932a4691a3e5b799238a371e1e44ac0b6b47238f928845",
+   "date": 1796125753,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Kez.Itachi.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Kez Nanami Yachiyo Kai.zip",
    "asset": "Kez.Nanami.Yachiyo.Kai.zip",
    "tag": "heroes-1",
@@ -13038,6 +13058,16 @@
   },
   {
    "category": "heroes",
+   "name": "Queen Of Pain Malenia V3.zip",
+   "asset": "Queen.Of.Pain.Malenia.V3.zip",
+   "tag": "heroes-2",
+   "size": 10466445,
+   "sha256": "6bb8851e281cb99c40b046a929618b5d6d9ada7cc2655d29dbde3fbda96d699a",
+   "date": 1796125753,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Queen.Of.Pain.Malenia.V3.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Queen Of Pain Malenia.zip",
    "asset": "Queen.Of.Pain.Malenia.zip",
    "tag": "heroes-2",
@@ -15356,6 +15386,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Viper.Glist.zip",
    "date": 1792965567,
    "commit": "f89a395affd4f2c63fe7e575237c492b3c2dcd15"
+  },
+  {
+   "category": "heroes",
+   "name": "Viper Hollow Purple.zip",
+   "asset": "Viper.Hollow.Purple.zip",
+   "tag": "heroes-2",
+   "size": 4315,
+   "sha256": "8fecdb457b30e36a0c48d0644deb0d3fc9611e817ef0bc334e655b4a3a90316d",
+   "date": 1796125753,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Viper.Hollow.Purple.zip"
   },
   {
    "category": "heroes",
@@ -19302,6 +19342,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/item-icons/Meme.Media.Items.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "item-icons",
+   "name": "Monkey King Bart.zip",
+   "asset": "Monkey.King.Bart.zip",
+   "tag": "item-icons",
+   "size": 5242,
+   "sha256": "1305b9061bb1f71726a83748a7c2aac9c8ffc10099dccbdb8dfc92fc9f7a30c5",
+   "date": 1796125753,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/item-icons/Monkey.King.Bart.zip"
   },
   {
    "category": "item-icons",
