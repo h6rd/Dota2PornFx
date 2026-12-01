@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-01T12:00:27+00:00",
+ "generated": "2026-12-01T12:00:50+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -17670,11 +17670,10 @@
    "name": "Void Hud.zip",
    "asset": "Void.Hud.zip",
    "tag": "huds",
-   "size": 5195070,
-   "sha256": "df9721b97521ef063708bd616d2693f66b519779684bb27d9d6e518e1039acf2",
-   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Void.Hud.zip",
-   "date": 1794152898,
-   "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+   "size": 5278391,
+   "sha256": "840597b02068ef298db22e8db9aa978f3c23737ebb66f3544246e640685333d2",
+   "date": 1796126441,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Void.Hud.zip"
   },
   {
    "category": "huds",
