@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-01T23:40:31+00:00",
+ "generated": "2026-12-01T23:47:08+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 135
+   "count": 136
   },
   {
    "tag": "couriers",
@@ -50,7 +50,7 @@
   {
    "tag": "hero-icons",
    "category": "hero-icons",
-   "count": 19
+   "count": 20
   },
   {
    "tag": "hero-items",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 80
+   "count": 82
   },
   {
    "tag": "heroes-1",
@@ -926,6 +926,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kakehashi.Subaru.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Kaneki And Rize.zip",
+   "asset": "Kaneki.And.Rize.zip",
+   "tag": "backgrounds",
+   "size": 1011512,
+   "sha256": "3f7dcb435bebe2492db0ca4217564296c7457fec08938aaaed09803f1eef798f",
+   "date": 1796168815,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.And.Rize.zip"
   },
   {
    "category": "backgrounds",
@@ -3553,6 +3563,16 @@
   },
   {
    "category": "hero-icons",
+   "name": "Anti Mage Serga Chapalov.zip",
+   "asset": "Anti.Mage.Serga.Chapalov.zip",
+   "tag": "hero-icons",
+   "size": 1645896,
+   "sha256": "37291554a80a910a27ed669316b59b14b608e2d65c5bf763dbeb089a63f8cc22",
+   "date": 1796168815,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Anti.Mage.Serga.Chapalov.zip"
+  },
+  {
+   "category": "hero-icons",
    "name": "Arc Warden Portrait.zip",
    "asset": "Arc.Warden.Portrait.zip",
    "tag": "hero-icons",
@@ -5788,6 +5808,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Faceless Void Dioo.zip",
+   "asset": "Faceless.Void.Dioo.zip",
+   "tag": "hero-sounds",
+   "size": 898088,
+   "sha256": "49113f35cd5255c1210cd7c19c3023696b0a8a589d5a4995b4d9d6443027ef29",
+   "date": 1796168815,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Faceless.Void.Dioo.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Hirako Shinji Mars Arena.zip",
    "asset": "Hirako.Shinji.Mars.Arena.zip",
    "tag": "hero-sounds",
@@ -6176,6 +6206,16 @@
    "sha256": "ad8d051378269840b098b2f077d670e8a97b84575c9261161a9054620259657d",
    "date": 1795821008,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Sniper.Assasinate.Dravaya.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Sniper Terraria Sounds Sfx.zip",
+   "asset": "Sniper.Terraria.Sounds.Sfx.zip",
+   "tag": "hero-sounds",
+   "size": 1471726,
+   "sha256": "de68c589874d814b9be33e503e00ace8bb63cb390baa5da8191de1d11593429e",
+   "date": 1796168815,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Sniper.Terraria.Sounds.Sfx.zip"
   },
   {
    "category": "hero-sounds",
