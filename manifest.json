@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-01T11:49:25+00:00",
+ "generated": "2026-12-01T11:55:03+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -85,7 +85,7 @@
   {
    "tag": "huds",
    "category": "huds",
-   "count": 31
+   "count": 35
   },
   {
    "tag": "item-effects",
@@ -17350,6 +17350,16 @@
   },
   {
    "category": "huds",
+   "name": "Christmas.Winter.Hud.zip",
+   "asset": "Christmas.Winter.Hud.zip",
+   "tag": "huds",
+   "size": 6184934,
+   "sha256": "8fddc0b919460afe0a7cb0eefb3428802de6f3a9307cca4532c381eb2b239807",
+   "date": 1796126084,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Christmas.Winter.Hud.zip"
+  },
+  {
+   "category": "huds",
    "name": "Crimson Hud.zip",
    "asset": "Crimson.Hud.zip",
    "tag": "huds",
@@ -17369,6 +17379,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Default.Lite.Hud.zip",
    "date": 1791607322,
    "commit": "090ed338f274e86b02a399661229f7d4b41657f5"
+  },
+  {
+   "category": "huds",
+   "name": "Emerald.Hud.zip",
+   "asset": "Emerald.Hud.zip",
+   "tag": "huds",
+   "size": 4603166,
+   "sha256": "f46d8e1477927036abdb8bc712805bb4865ce97f405b8fde8c7dc65bd3f050a2",
+   "date": 1796126084,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Emerald.Hud.zip"
   },
   {
    "category": "huds",
@@ -17524,6 +17544,16 @@
   },
   {
    "category": "huds",
+   "name": "Lonely.Winter.Hud.zip",
+   "asset": "Lonely.Winter.Hud.zip",
+   "tag": "huds",
+   "size": 5511827,
+   "sha256": "aec26e81cfc6b0f7f4cb93cda9d6976b098a06821aebee8d7ac5d5b86db0c892",
+   "date": 1796126084,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Lonely.Winter.Hud.zip"
+  },
+  {
+   "category": "huds",
    "name": "Noir Rose Hud.zip",
    "asset": "Noir.Rose.Hud.zip",
    "tag": "huds",
@@ -17616,6 +17646,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Total.Black.Hud.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "huds",
+   "name": "Transparent.Hud.zip",
+   "asset": "Transparent.Hud.zip",
+   "tag": "huds",
+   "size": 4652948,
+   "sha256": "fd192f815fdc08d55aef661cf6a77471cf68481b89b96a3a908ebd737e56b9cd",
+   "date": 1796126084,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Transparent.Hud.zip"
   },
   {
    "category": "huds",
