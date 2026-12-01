@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-01T11:59:24+00:00",
+ "generated": "2026-12-01T11:59:51+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -17661,11 +17661,10 @@
    "name": "Twilight Hud.zip",
    "asset": "Twilight.Hud.zip",
    "tag": "huds",
-   "size": 3852864,
-   "sha256": "7b8c440370a776feb6a895d34efec688aebe5f5fe9ad10fb3d191014ffa4b9aa",
-   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Twilight.Hud.zip",
-   "date": 1794152898,
-   "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+   "size": 3882897,
+   "sha256": "5e5f9487cd692afd96e8a97f8aabfc0cdc4e1c0db05afe5c82cd184b22a989a6",
+   "date": 1796126383,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Twilight.Hud.zip"
   },
   {
    "category": "huds",
