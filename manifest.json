@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:47:26+00:00",
+ "generated": "2026-12-03T00:48:05+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23307,10 +23307,9 @@
    "name": "TI6 Immortal Gardens.zip",
    "asset": "TI6.Immortal.Gardens.zip",
    "tag": "terrains",
-   "size": 19957524,
-   "sha256": "f6b0e9542ef5122b8613ef5fd0658872e15101504fcc172e2a827fca88cb6b7e",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 19629921,
+   "sha256": "bdea05cbf50bb9e024efa9a4ebacf547acf4c3f56885956f98878a853ab5d61e",
+   "date": 1796258871,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/TI6.Immortal.Gardens.zip"
   },
   {
