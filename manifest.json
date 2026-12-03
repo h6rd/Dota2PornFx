@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T13:35:42+00:00",
+ "generated": "2026-12-03T14:44:07+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -71,6 +71,11 @@
    "tag": "heroes-2",
    "category": "heroes",
    "count": 500
+  },
+  {
+   "tag": "heroes-3",
+   "category": "heroes",
+   "count": 2
   },
   {
    "tag": "herofx",
@@ -9318,6 +9323,16 @@
   },
   {
    "category": "heroes",
+   "name": "Gyrocopter Big Top Bombardier.zip",
+   "asset": "Gyrocopter.Big.Top.Bombardier.zip",
+   "tag": "heroes-3",
+   "size": 3556118,
+   "sha256": "cc69eb95d1ad6eafc7d426eb9030d7322e65ca0ea6439e3cf667f59683f461ae",
+   "date": 1796309041,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Gyrocopter.Big.Top.Bombardier.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Gyrocopter Kongou.zip",
    "asset": "Gyrocopter.Kongou.zip",
    "tag": "heroes-1",
@@ -14946,6 +14961,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Timbersaw.Clearcut.Cavalier.zip",
    "date": 1777484653,
    "commit": "144f773bc98f3680c803437262dc30b23f9ac746"
+  },
+  {
+   "category": "heroes",
+   "name": "Tinker Ardalan Atomics.zip",
+   "asset": "Tinker.Ardalan.Atomics.zip",
+   "tag": "heroes-3",
+   "size": 2684395,
+   "sha256": "4454cc7e8528fce84f6864ad11177e9faf7d767a5cd2ced24cd2b387460eb29d",
+   "date": 1796309041,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Tinker.Ardalan.Atomics.zip"
   },
   {
    "category": "heroes",
