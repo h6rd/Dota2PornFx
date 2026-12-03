@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:51:53+00:00",
+ "generated": "2026-12-03T00:52:14+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23355,10 +23355,9 @@
    "name": "Winter.zip",
    "asset": "Winter.zip",
    "tag": "terrains",
-   "size": 22328867,
-   "sha256": "cf04060b3a5ddeb9da68691b420dcc84014c04a45ace0e971951b95b065f04a1",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 21902041,
+   "sha256": "5f8898701bb0e64c837d7c957c63595f98af5ffc203293ad807a37373ff167ca",
+   "date": 1796259125,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/Winter.zip"
   },
   {
