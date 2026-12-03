@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:49:13+00:00",
+ "generated": "2026-12-03T00:49:37+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23337,10 +23337,9 @@
    "name": "TI9 Overgrown Empire.zip",
    "asset": "TI9.Overgrown.Empire.zip",
    "tag": "terrains",
-   "size": 20128309,
-   "sha256": "8b6e9431c0960e82788608f66b861bd7bfb7ee50ad5f89037a7fd3315961679b",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 19806945,
+   "sha256": "1b6bc20c4b49ef33e2b679a86c50375309b1fb01ac0e7d44778301f90b01b2d3",
+   "date": 1796258968,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/TI9.Overgrown.Empire.zip"
   },
   {
