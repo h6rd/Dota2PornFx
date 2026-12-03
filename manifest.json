@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-02T00:00:57+00:00",
+ "generated": "2026-12-03T00:47:26+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23297,10 +23297,9 @@
    "name": "TI5 Desert Terrain.zip",
    "asset": "TI5.Desert.Terrain.zip",
    "tag": "terrains",
-   "size": 21349778,
-   "sha256": "ef749e7dd18c4ba5c15b95622287d242dcfb0901824d9659703dee69578184af",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 21011570,
+   "sha256": "272be2d98042fd866e0b550031e16cbde1d02e4ffc46a2fa425555c6c743446f",
+   "date": 1796258836,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/TI5.Desert.Terrain.zip"
   },
   {
