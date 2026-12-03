@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T14:44:07+00:00",
+ "generated": "2026-12-03T16:13:19+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -160,7 +160,7 @@
   {
    "tag": "roshan",
    "category": "roshan",
-   "count": 13
+   "count": 16
   },
   {
    "tag": "shaders",
@@ -22378,6 +22378,16 @@
   },
   {
    "category": "roshan",
+   "name": "Aghanims.Roshan.Hat.zip",
+   "asset": "Aghanims.Roshan.Hat.zip",
+   "tag": "roshan",
+   "size": 777299,
+   "sha256": "a4888523f5290cdf8156e534b466104b01edcae0b2c8524b3b00ed929999531a",
+   "date": 1796314393,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/roshan/Aghanims.Roshan.Hat.zip"
+  },
+  {
+   "category": "roshan",
    "name": "Cosmic Roshan.zip",
    "asset": "Cosmic.Roshan.zip",
    "tag": "roshan",
@@ -22386,6 +22396,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/roshan/Cosmic.Roshan.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "roshan",
+   "name": "Cosmic.Roshan.Hat.zip",
+   "asset": "Cosmic.Roshan.Hat.zip",
+   "tag": "roshan",
+   "size": 900413,
+   "sha256": "ca2d87ade2b82d0f9f6f400ddc8b438aa96acaf01f3631b77235e33ffde8ff0d",
+   "date": 1796314393,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/roshan/Cosmic.Roshan.Hat.zip"
   },
   {
    "category": "roshan",
@@ -22408,6 +22428,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/roshan/Eternal.Roshan.zip",
    "date": 1791372524,
    "commit": "4ec6ef53ea875ccfa7c5447e0a7d2c4518f9be84"
+  },
+  {
+   "category": "roshan",
+   "name": "Eternal.Roshan.Hat.zip",
+   "asset": "Eternal.Roshan.Hat.zip",
+   "tag": "roshan",
+   "size": 2232124,
+   "sha256": "a20c7ce1522d1c1bf1268bdfd3a7f49ad46a1b8ebab7d74689b02bde7f00cf3c",
+   "date": 1796314393,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/roshan/Eternal.Roshan.Hat.zip"
   },
   {
    "category": "roshan",
