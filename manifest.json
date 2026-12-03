@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:54:16+00:00",
+ "generated": "2026-12-03T00:54:38+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23132,10 +23132,9 @@
    "name": "Autumn.zip",
    "asset": "Autumn.zip",
    "tag": "terrains",
-   "size": 18820546,
-   "sha256": "db8f6e54571c7691023e06176ba45046060203a029bcc791301295d4c114fa73",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 18488282,
+   "sha256": "f4bcf6ff7bc680db929b7880d1d8f46153ca480a67a37291afe136d8b40e9ef1",
+   "date": 1796259269,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/Autumn.zip"
   },
   {
