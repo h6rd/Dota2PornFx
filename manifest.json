@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T13:19:10+00:00",
+ "generated": "2026-12-03T13:35:42+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -70,12 +70,12 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 495
+   "count": 500
   },
   {
    "tag": "herofx",
    "category": "herofx",
-   "count": 7
+   "count": 8
   },
   {
    "tag": "high-five",
@@ -6590,6 +6590,16 @@
   },
   {
    "category": "heroes",
+   "name": "Anti Mage Benandanti Blade.zip",
+   "asset": "Anti.Mage.Benandanti.Blade.zip",
+   "tag": "heroes-2",
+   "size": 1217551,
+   "sha256": "1147a2ae18d20e3db5ac6dadfc4ee846a293c659d187c1b973c0cb877ebb6240",
+   "date": 1796304928,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Anti.Mage.Benandanti.Blade.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Anti Mage Custom Wei.zip",
    "asset": "Anti.Mage.Custom.Wei.zip",
    "tag": "heroes-1",
@@ -7880,6 +7890,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Clinkz.Restless.Shikaree.zip",
    "date": 1793227820,
    "commit": "62b8507f726a7e6f726d1bafd373a03ca4d13290"
+  },
+  {
+   "category": "heroes",
+   "name": "Clinkz Sizzling Saterist.zip",
+   "asset": "Clinkz.Sizzling.Saterist.zip",
+   "tag": "heroes-2",
+   "size": 1085466,
+   "sha256": "c8894c2c5423f5fd8cfd2e11716c0c2abf4134ba01558b239d8f53167716ab93",
+   "date": 1796304928,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Clinkz.Sizzling.Saterist.zip"
   },
   {
    "category": "heroes",
@@ -13030,6 +13050,16 @@
   },
   {
    "category": "heroes",
+   "name": "Pugna Persona.zip",
+   "asset": "Pugna.Persona.zip",
+   "tag": "heroes-2",
+   "size": 3719952,
+   "sha256": "cf257f60a9cc9ce4d5f607edc8cccd37cc04b94f1082ecc03bddd839cce68cbd",
+   "date": 1796304928,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Pugna.Persona.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Purple Legion Commander.zip",
    "asset": "Purple.Legion.Commander.zip",
    "tag": "heroes-2",
@@ -13329,6 +13359,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Ringmaster.Ibalai.zip",
    "date": 1790118406,
    "commit": "6f5004fa45898547d9f2eb6edfc77a6a08741abf"
+  },
+  {
+   "category": "heroes",
+   "name": "Ringmaster Puppet King.zip",
+   "asset": "Ringmaster.Puppet.King.zip",
+   "tag": "heroes-2",
+   "size": 12583015,
+   "sha256": "e5f43c9e13de8c82f32327363b2e4d4d26be760e2aacf82cff056408cd63a479",
+   "date": 1796304928,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Ringmaster.Puppet.King.zip"
   },
   {
    "category": "heroes",
@@ -17000,6 +17040,16 @@
   },
   {
    "category": "heroes",
+   "name": "Windranger Hawkeye Harlequin.zip",
+   "asset": "Windranger.Hawkeye.Harlequin.zip",
+   "tag": "heroes-2",
+   "size": 2709158,
+   "sha256": "d6cbbd4fe54aaad0684a74f768c22eeafbdba09a74d2d1d302776a65ce1cea5a",
+   "date": 1796304928,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Windranger.Hawkeye.Harlequin.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Windranger Kotobuki Tsumugi.zip",
    "asset": "Windranger.Kotobuki.Tsumugi.zip",
    "tag": "heroes-1",
@@ -17294,6 +17344,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/herofx/Ancient.Apparition.Shatterblast.zip",
    "date": 1790113207,
    "commit": "5e9e3c3941694345c6e497ba39607a0eb9935c7c"
+  },
+  {
+   "category": "herofx",
+   "name": "Broodmother Bee Swarm.zip",
+   "asset": "Broodmother.Bee.Swarm.zip",
+   "tag": "herofx",
+   "size": 1784778,
+   "sha256": "245f245c87731e75bbd065a6e9ad5843e6f427d5527b5703136c0645e69ca203",
+   "date": 1796304928,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/herofx/Broodmother.Bee.Swarm.zip"
   },
   {
    "category": "herofx",
