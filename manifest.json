@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:52:14+00:00",
+ "generated": "2026-12-03T00:52:41+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23252,10 +23252,9 @@
    "name": "Spring.zip",
    "asset": "Spring.zip",
    "tag": "terrains",
-   "size": 19438041,
-   "sha256": "2e7a06993eabc3cf2da722881af6d1b51d71a77f54a10d4a7378b351dd74d4ab",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 19060765,
+   "sha256": "14c9bf33b754425cbab1ed7bb345fd4583a915f8e355af82a24310c2ed196592",
+   "date": 1796259153,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/Spring.zip"
   },
   {
