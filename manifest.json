@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:48:37+00:00",
+ "generated": "2026-12-03T00:49:13+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23327,10 +23327,9 @@
    "name": "TI8 Emerald Abyss.zip",
    "asset": "TI8.Emerald.Abyss.zip",
    "tag": "terrains",
-   "size": 21147517,
-   "sha256": "8dabfa11e784ff85f9aa1982cc06c78923a600302f769575a472e7e45a5f7e28",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 20741921,
+   "sha256": "a65d37b0f0815228494aa358a5997af8508b1502631bf07cf85dd7ae572693c6",
+   "date": 1796258944,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/TI8.Emerald.Abyss.zip"
   },
   {
