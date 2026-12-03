@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T13:18:52+00:00",
+ "generated": "2026-12-03T13:19:10+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -21472,10 +21472,9 @@
    "name": "White Play Button.zip",
    "asset": "White.Play.Button.zip",
    "tag": "parts",
-   "size": 15980,
-   "sha256": "6e67964e66ee6b99fda56aa413ff97c4be833944bc43cdcd28cb197c1b3d4991",
-   "date": 1794775254,
-   "commit": "bbb0cb11d4e43d3f04380b3cb5d979c6fa380c18",
+   "size": 15759,
+   "sha256": "d40cb5037a6ffbcf3f94e0b76104d0738f382cf98f27dff953b22915b1dbccb2",
+   "date": 1796303944,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/White.Play.Button.zip"
   },
   {
