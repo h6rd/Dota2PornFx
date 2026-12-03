@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:49:37+00:00",
+ "generated": "2026-12-03T00:49:57+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23286,10 +23286,9 @@
    "name": "TI10 Sanctum of the Divine.zip",
    "asset": "TI10.Sanctum.of.the.Divine.zip",
    "tag": "terrains",
-   "size": 24294264,
-   "sha256": "4a8811c23a1b9cd1d5d8cbce0bba297e04ea6d0d481f805a5409c019c688e860",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 23933552,
+   "sha256": "b1fd4205dc85b78a84c215ba44e05990264bd435e6063de24799f9bb903ad097",
+   "date": 1796258987,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/TI10.Sanctum.of.the.Divine.zip"
   },
   {
