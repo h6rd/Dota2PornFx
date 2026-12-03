@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T03:38:34+00:00",
+ "generated": "2026-12-03T12:26:53+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -55,7 +55,7 @@
   {
    "tag": "hero-items",
    "category": "hero-items",
-   "count": 162
+   "count": 163
   },
   {
    "tag": "hero-sounds",
@@ -70,7 +70,7 @@
   {
    "tag": "heroes-2",
    "category": "heroes",
-   "count": 491
+   "count": 495
   },
   {
    "tag": "herofx",
@@ -3898,6 +3898,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Bounty.Hunter.Tines.of.Tybara.zip",
    "date": 1779535888,
    "commit": "34f37497e565016055cf001cbe44b445570dac54"
+  },
+  {
+   "category": "hero-items",
+   "name": "Broodmother Basic Bee.zip",
+   "asset": "Broodmother.Basic.Bee.zip",
+   "tag": "hero-items",
+   "size": 2358572,
+   "sha256": "4c419601d84c899d8c8d4902c906e384cd3d34a4a7e18f40b6cd2603199bd33f",
+   "date": 1796300795,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Broodmother.Basic.Bee.zip"
   },
   {
    "category": "hero-items",
@@ -10681,6 +10691,16 @@
   },
   {
    "category": "heroes",
+   "name": "Lich Persona.zip",
+   "asset": "Lich.Persona.zip",
+   "tag": "heroes-2",
+   "size": 10160282,
+   "sha256": "749e2c3378d924e71c921d8193e3334eb31e7dc1e9ee3140942f9ea66885818d",
+   "date": 1796300795,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Lich.Persona.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Lich Shokuhou Misaki.zip",
    "asset": "Lich.Shokuhou.Misaki.zip",
    "tag": "heroes-1",
@@ -10744,6 +10764,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Lifestealer.Golden.Maw.zip",
    "date": 1780143296,
    "commit": "b53567c025b34f1faed824779ffbd6e3e641be65"
+  },
+  {
+   "category": "heroes",
+   "name": "Lifestealer Persona.zip",
+   "asset": "Lifestealer.Persona.zip",
+   "tag": "heroes-2",
+   "size": 3621536,
+   "sha256": "fc56113fd0b984319960953957382c7f2edc1b2b90c872b4ce0eb2dd47cd2cfd",
+   "date": 1796300795,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Lifestealer.Persona.zip"
   },
   {
    "category": "heroes",
@@ -14255,6 +14285,16 @@
   },
   {
    "category": "heroes",
+   "name": "Sven Persona.zip",
+   "asset": "Sven.Persona.zip",
+   "tag": "heroes-2",
+   "size": 1176203,
+   "sha256": "726a0e9b0dcb366b172c1f43cf7016b558a44632fec639f0ed04ed02eb32356e",
+   "date": 1796300795,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Sven.Persona.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Sven Yatogami Tohka v2.zip",
    "asset": "Sven.Yatogami.Tohka.v2.zip",
    "tag": "heroes-2",
@@ -14823,6 +14863,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Tidehunter.Maw.Of.Megalodon.zip",
    "date": 1791904368,
    "commit": "71bfe58b6cb60043cee0c17f351af8c14896108e"
+  },
+  {
+   "category": "heroes",
+   "name": "Tidehunter Persona.zip",
+   "asset": "Tidehunter.Persona.zip",
+   "tag": "heroes-2",
+   "size": 5951096,
+   "sha256": "ba50c5efafc1556c289cb9da7b7fe6334a323539d9a2e7a6af3fa73ea4a31d12",
+   "date": 1796300795,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Tidehunter.Persona.zip"
   },
   {
    "category": "heroes",
@@ -22740,9 +22790,9 @@
    "name": "Bee Swarm Simulator Sounds.zip",
    "asset": "Bee.Swarm.Simulator.Sounds.zip",
    "tag": "sounds",
-   "size": 17146907,
-   "sha256": "6b0d232a02ce03d00474314d8f0291dfa66c63b7c4185f98df9684ff4df0fd1a",
-   "date": 1796045590,
+   "size": 18284897,
+   "sha256": "2c2127d5c39661220fd1d503bc2b05403f9e29cbfce4c8db9db3b5305f04effc",
+   "date": 1796300795,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Bee.Swarm.Simulator.Sounds.zip"
   },
   {
