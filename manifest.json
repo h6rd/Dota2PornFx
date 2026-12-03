@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-03T00:48:05+00:00",
+ "generated": "2026-12-03T00:48:37+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -23317,10 +23317,9 @@
    "name": "TI7 Reefs Edge.zip",
    "asset": "TI7.Reefs.Edge.zip",
    "tag": "terrains",
-   "size": 19533197,
-   "sha256": "101bda2787d7b688a2f263c346a0d399b2c791d1d711b3c26d318519be32e5c1",
-   "date": 1795068263,
-   "commit": "62e6b2fc95b0c3cf0d65622aea3c935d2542e037",
+   "size": 19164377,
+   "sha256": "6c0f79be9a9bf8784b7d1cd2d47860f91b435c6bb8889f3997fb392402562a19",
+   "date": 1796258901,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/terrains/TI7.Reefs.Edge.zip"
   },
   {
