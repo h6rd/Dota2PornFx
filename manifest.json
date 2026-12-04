@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-04T15:56:19+00:00",
+ "generated": "2026-12-04T16:11:05+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 82
+   "count": 83
   },
   {
    "tag": "heroes-1",
@@ -130,7 +130,7 @@
   {
    "tag": "parts",
    "category": "parts",
-   "count": 70
+   "count": 71
   },
   {
    "tag": "pedestal",
@@ -5938,6 +5938,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Kunkka.Sailor.Taunt.zip",
    "date": 1784328560,
    "commit": "2764773ca09e7722e0398a595c4166b601d331e6"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Largo By Pirat.zip",
+   "asset": "Largo.By.Pirat.zip",
+   "tag": "hero-sounds",
+   "size": 15307250,
+   "sha256": "29dd0f02dfff7b394f9da818a54932b23b85fc98f877649c6f9a77729d642732",
+   "date": 1796400654,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Largo.By.Pirat.zip"
   },
   {
    "category": "hero-sounds",
@@ -21204,6 +21214,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Material.You.Interface.0.1.zip",
    "date": 1793129686,
    "commit": "9233af8dcc48725bf6da8b8dfcc456ec26fb84a2"
+  },
+  {
+   "category": "parts",
+   "name": "Material You Interface.zip",
+   "asset": "Material.You.Interface.zip",
+   "tag": "parts",
+   "size": 1194363,
+   "sha256": "f0d1887a1a0b44747ef2e517024d90e2e1efd699513cf562231f8a0613fcd4cb",
+   "date": 1796400654,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Material.You.Interface.zip"
   },
   {
    "category": "parts",
