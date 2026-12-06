@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-06T17:10:21+00:00",
+ "generated": "2026-12-06T17:24:53+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -7113,9 +7113,9 @@
    "tag": "heroes-1",
    "size": 27057333,
    "sha256": "a933f048fc1170a1c1b868698b3263d57b6c90d8ee345d174e9b08103feb90d4",
-   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Arc.Warden.Black.Knight.zip",
    "date": 1793767768,
-   "commit": "92d57734329b37978b9c0de41342dd01211dd11a"
+   "commit": "92d57734329b37978b9c0de41342dd01211dd11a",
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Arc.Warden.Black.Knight.zip"
   },
   {
    "category": "heroes",
