@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-06T17:25:39+00:00",
+ "generated": "2026-12-06T18:04:07+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 136
+   "count": 141
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 85
+   "count": 88
   },
   {
    "tag": "heroes-1",
@@ -85,7 +85,7 @@
   {
    "tag": "herofx",
    "category": "herofx",
-   "count": 8
+   "count": 9
   },
   {
    "tag": "high-five",
@@ -423,6 +423,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Aoi Mukou.zip",
+   "asset": "Aoi.Mukou.zip",
+   "tag": "backgrounds",
+   "size": 175331,
+   "sha256": "b28f2c3f16c8c5e52f7ead01fb1accd18c4d3b28cb5b4767a798e2a9c17bedb2",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Aoi.Mukou.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Arc Warden Dota 2.zip",
    "asset": "Arc.Warden.Dota.2.zip",
    "tag": "backgrounds",
@@ -739,6 +749,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Floating.Dog.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Forest.zip",
+   "asset": "Forest.zip",
+   "tag": "backgrounds",
+   "size": 7559207,
+   "sha256": "d555ab3f3ae43800e452a3dce491521bc66038f43bd4673631dc3bd67ae760d6",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Forest.zip"
   },
   {
    "category": "backgrounds",
@@ -1212,6 +1232,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Mlp.zip",
+   "asset": "Mlp.zip",
+   "tag": "backgrounds",
+   "size": 93341,
+   "sha256": "a5f2bb40978d7f76ea55173bb1aa05494476a93350d5095e9a138e8b4d5e1803",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Mlp.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Moonflower Field.zip",
    "asset": "Moonflower.Field.zip",
    "tag": "backgrounds",
@@ -1539,6 +1569,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Senpai.zip",
+   "asset": "Senpai.zip",
+   "tag": "backgrounds",
+   "size": 578129,
+   "sha256": "9015cc08e3c038c91abb36bba2d2fc93f0103044f43e167cb795296e915abbac",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Senpai.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Sewerslvt.zip",
    "asset": "Sewerslvt.zip",
    "tag": "backgrounds",
@@ -1723,6 +1763,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/The.Great.Awakening.zip",
    "date": 1790709328,
    "commit": "c4b50f745f2301852d6a8e4f17467298167a5a95"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Tokyo Ghoul.zip",
+   "asset": "Tokyo.Ghoul.zip",
+   "tag": "backgrounds",
+   "size": 2021323,
+   "sha256": "3ae4047e7f761b571b620466f860a79269e636435b9df606a98bb626bbb98d86",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tokyo.Ghoul.zip"
   },
   {
    "category": "backgrounds",
@@ -5751,6 +5801,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Bristleback Automaton Ru.zip",
+   "asset": "Bristleback.Automaton.Ru.zip",
+   "tag": "hero-sounds",
+   "size": 9961999,
+   "sha256": "a045a9ccc85ebcf0663b4dee14023a3212eeb52ab413ba20451409341254ea9f",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bristleback.Automaton.Ru.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Centaur Otday.zip",
    "asset": "Centaur.Otday.zip",
    "tag": "hero-sounds",
@@ -6227,6 +6287,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Shadow Fiend Ult Sound Onda.zip",
+   "asset": "Shadow.Fiend.Ult.Sound.Onda.zip",
+   "tag": "hero-sounds",
+   "size": 1103581,
+   "sha256": "cba29b8816a6f337d9de59dcc42d77816304a23059fe2f09dad50ffd111a9de3",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Shadow.Fiend.Ult.Sound.Onda.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Shadow Fiend Ult Xvii.zip",
    "asset": "Shadow.Fiend.Ult.Xvii.zip",
    "tag": "hero-sounds",
@@ -6363,6 +6433,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Terrorblade.Cursed.Metamorphosis.zip",
    "date": 1785157081,
    "commit": "3a0c22cab3530e2ee686726a4bb7088f531416b4"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Tidehunter Automaton Ru.zip",
+   "asset": "Tidehunter.Automaton.Ru.zip",
+   "tag": "hero-sounds",
+   "size": 6338172,
+   "sha256": "e62efb67dd960a1bca2de344634d3aeabcc30c73785eed2693ab16b08407f899",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Tidehunter.Automaton.Ru.zip"
   },
   {
    "category": "hero-sounds",
@@ -23210,6 +23290,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/herofx/Sniper.Ardalan.Interdictor.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "herofx",
+   "name": "Spin Web Outline.zip",
+   "asset": "Spin.Web.Outline.zip",
+   "tag": "herofx",
+   "size": 5817,
+   "sha256": "e91c7bcb06b1dc1ee657f4df3527e9600c84d75104dda2355927e2de477d6c9e",
+   "date": 1796580237,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/herofx/Spin.Web.Outline.zip"
   },
   {
    "category": "high-five",
