@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-06T18:04:07+00:00",
+ "generated": "2026-12-06T19:24:41+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -155,7 +155,7 @@
   {
    "tag": "ranks",
    "category": "ranks",
-   "count": 13
+   "count": 14
   },
   {
    "tag": "river",
@@ -28007,6 +28007,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/ranks/Void.Medals.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "ranks",
+   "name": "Winter Medals.zip",
+   "asset": "Winter.Medals.zip",
+   "tag": "ranks",
+   "size": 1447041,
+   "sha256": "9c05ce39b9bee032a3ed9d908e468e932e4ee06f616fa73152320be028e83189",
+   "date": 1796585074,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/ranks/Winter.Medals.zip"
   },
   {
    "category": "river",
