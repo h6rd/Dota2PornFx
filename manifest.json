@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-06T17:24:53+00:00",
+ "generated": "2026-12-06T17:25:39+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 72
+   "count": 73
   },
   {
    "tag": "herofx",
@@ -7160,6 +7160,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Arc.Warden.Magician.zip",
    "date": 1791253117,
    "commit": "949bcf40cd038aef70a7e584c0670c821dcb24a5"
+  },
+  {
+   "category": "heroes",
+   "name": "Arc Warden Miku A I R.zip",
+   "asset": "Arc.Warden.Miku.A.I.R.zip",
+   "tag": "heroes-4",
+   "size": 24032444,
+   "sha256": "2092c53b3d8332a77605209368228742b3ffbe07f8e67205067712875592a2c5",
+   "date": 1796577929,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Arc.Warden.Miku.A.I.R.zip"
   },
   {
    "category": "heroes",
