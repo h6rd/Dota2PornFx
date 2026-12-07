@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-06T19:24:41+00:00",
+ "generated": "2026-12-07T20:46:53+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 141
+   "count": 144
   },
   {
    "tag": "couriers",
@@ -55,12 +55,12 @@
   {
    "tag": "hero-items",
    "category": "hero-items",
-   "count": 163
+   "count": 164
   },
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 88
+   "count": 91
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 73
+   "count": 75
   },
   {
    "tag": "herofx",
@@ -452,6 +452,16 @@
    "date": 1795162294,
    "commit": "e385522091c89de83aff557764e5f5868900ba3c",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Arc.Wardenv2.Dota.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Asian.zip",
+   "asset": "Asian.zip",
+   "tag": "backgrounds",
+   "size": 9670261,
+   "sha256": "9130c549770c692137b7f503b0b4ca83723a235902b46c58f974a4163bb9017c",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Asian.zip"
   },
   {
    "category": "backgrounds",
@@ -1210,6 +1220,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Mamulechka.zip",
+   "asset": "Mamulechka.zip",
+   "tag": "backgrounds",
+   "size": 85473,
+   "sha256": "e512f9bce3d24fc6c9142c5ce773ee536257e566edd64c3402fa37f477f41b7d",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Mamulechka.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Minecraft Rain.zip",
    "asset": "Minecraft.Rain.zip",
    "tag": "backgrounds",
@@ -1708,6 +1728,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Taghmel.Ix-Xita.zip",
    "date": 1790375737,
    "commit": "38fcb0fe7dfab7a9a2d8bf5dcd4a34c18f67624a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Tcoaal Heart.zip",
+   "asset": "Tcoaal.Heart.zip",
+   "tag": "backgrounds",
+   "size": 200059,
+   "sha256": "8f4fa003bdd939fcff8ffcf72615cd64d46588b27da66e526d01b49f73aa6476",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tcoaal.Heart.zip"
   },
   {
    "category": "backgrounds",
@@ -5541,6 +5571,16 @@
   },
   {
    "category": "hero-items",
+   "name": "Tinker Miku X Teto Slippers.zip",
+   "asset": "Tinker.Miku.X.Teto.Slippers.zip",
+   "tag": "hero-items",
+   "size": 1564758,
+   "sha256": "e93ac721a7cd82a3f6c8879f3b1c9d00793187e60d355564b970a5b06bd8b19a",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Tinker.Miku.X.Teto.Slippers.zip"
+  },
+  {
+   "category": "hero-items",
    "name": "Tiny Banana.zip",
    "asset": "Tiny.Banana.zip",
    "tag": "hero-items",
@@ -5705,6 +5745,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Arc Warden Onda Ult Sound.zip",
+   "asset": "Arc.Warden.Onda.Ult.Sound.zip",
+   "tag": "hero-sounds",
+   "size": 363789,
+   "sha256": "667bd840cfc82df491de45ac412d725a41770534680212551ef6f5374ea2c57c",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Arc.Warden.Onda.Ult.Sound.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Arc Warden Ultimatetaunt 2016.zip",
    "asset": "Arc.Warden.Ultimatetaunt.2016.zip",
    "tag": "hero-sounds",
@@ -5747,6 +5797,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Axe Ult I Wont Wake Up.zip",
+   "asset": "Axe.Ult.I.Wont.Wake.Up.zip",
+   "tag": "hero-sounds",
+   "size": 440160,
+   "sha256": "e446ee6e7b0c4413fec5547aa060ee971a07cb51dd70b924e1dec368505320d1",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Axe.Ult.I.Wont.Wake.Up.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Axe Ultimate Clap Clap.zip",
    "asset": "Axe.Ultimate.Clap.Clap.zip",
    "tag": "hero-sounds",
@@ -5776,6 +5836,16 @@
    "sha256": "e6070c5ba6960122c5567da5823aa0559f245e1c2783654020083284a87757e3",
    "date": 1795821008,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bankay.Kez.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Bloodseeker Ult Ttfd Twice.zip",
+   "asset": "Bloodseeker.Ult.Ttfd.Twice.zip",
+   "tag": "hero-sounds",
+   "size": 276595,
+   "sha256": "65be9ace54cf767785e5b3b2fd3301f7a17ac4dced13a9925d6c933946db99db",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bloodseeker.Ult.Ttfd.Twice.zip"
   },
   {
    "category": "hero-sounds",
@@ -13454,6 +13524,16 @@
   },
   {
    "category": "heroes",
+   "name": "Lion 4200.zip",
+   "asset": "Lion.4200.zip",
+   "tag": "heroes-4",
+   "size": 5799826,
+   "sha256": "5cafb1afaf9e8f175e93af4418e5b4ddf18478b639db6a64bb1ca4d581e4ab43",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Lion.4200.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Lion Cannonroar Confessor.zip",
    "asset": "Lion.Cannonroar.Confessor.zip",
    "tag": "heroes-1",
@@ -14863,6 +14943,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Naga.Siren.Allure.of.the.Deep.zip",
    "date": 1779092133,
    "commit": "6291e7d1789c3ca5404bd1a6e9479d927cc8cc41"
+  },
+  {
+   "category": "heroes",
+   "name": "Naga Siren Anime Remodel.zip",
+   "asset": "Naga.Siren.Anime.Remodel.zip",
+   "tag": "heroes-4",
+   "size": 6066372,
+   "sha256": "2253356665825299502c6b7953e4200784f3e5b1b5494442a2673996b312e94c",
+   "date": 1796676396,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Naga.Siren.Anime.Remodel.zip"
   },
   {
    "category": "heroes",
