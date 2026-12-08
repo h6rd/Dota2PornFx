@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-08T00:00:39+00:00",
+ "generated": "2026-12-08T20:41:34+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 144
+   "count": 148
   },
   {
    "tag": "couriers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 75
+   "count": 76
   },
   {
    "tag": "herofx",
@@ -630,6 +630,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Crona.zip",
+   "asset": "Crona.zip",
+   "tag": "backgrounds",
+   "size": 5595816,
+   "sha256": "6c64321693222edd3c10d4fcd7be3be8ae3c775957351d8e9cc412bdba4115da",
+   "date": 1796762486,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Crona.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Cyrene Song.zip",
    "asset": "Cyrene.Song.zip",
    "tag": "backgrounds",
@@ -682,6 +692,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Depressed.SpongeBob.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Doll Doll Doll.zip",
+   "asset": "Doll.Doll.Doll.zip",
+   "tag": "backgrounds",
+   "size": 16467944,
+   "sha256": "8afbbc003ba1d296583b13cb48dd8509458e7aa20565025cfe5f83f5f0458daa",
+   "date": 1796762486,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Doll.Doll.Doll.zip"
   },
   {
    "category": "backgrounds",
@@ -1391,6 +1411,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Pitou.zip",
+   "asset": "Pitou.zip",
+   "tag": "backgrounds",
+   "size": 3840194,
+   "sha256": "6960fc6f7e7eee9a85fcba270568cdb6e4db98f6b7d4e99ede9bd8a0a65271db",
+   "date": 1796762486,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Pitou.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ptu Suzuya Juzo.zip",
    "asset": "Ptu.Suzuya.Juzo.zip",
    "tag": "backgrounds",
@@ -1803,6 +1833,16 @@
    "sha256": "3ae4047e7f761b571b620466f860a79269e636435b9df606a98bb626bbb98d86",
    "date": 1796580237,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tokyo.Ghoul.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Touka Kirishima.zip",
+   "asset": "Touka.Kirishima.zip",
+   "tag": "backgrounds",
+   "size": 3765521,
+   "sha256": "a4ce72146660d9f0a3b642b19df89a4e1115155b9db5b3ca88a7147a62552b91",
+   "date": 1796762486,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Touka.Kirishima.zip"
   },
   {
    "category": "backgrounds",
@@ -14974,6 +15014,16 @@
    "sha256": "0a8ca10c849162d6e2432b4f20e91eb35cc188269e96a60405561235f37cda96",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Naga.Siren.Black.Pearl.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Naga Siren Bloody Nun.zip",
+   "asset": "Naga.Siren.Bloody.Nun.zip",
+   "tag": "heroes-4",
+   "size": 1353336,
+   "sha256": "061d3176be235f58072e46906c3c3b44505f09105029f8745a3244a36b3cc654",
+   "date": 1796762486,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Naga.Siren.Bloody.Nun.zip"
   },
   {
    "category": "heroes",
