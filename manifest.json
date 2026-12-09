@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-09T05:56:56+00:00",
+ "generated": "2026-12-09T14:21:10+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 148
+   "count": 149
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 91
+   "count": 93
   },
   {
    "tag": "heroes-1",
@@ -95,7 +95,7 @@
   {
    "tag": "huds",
    "category": "huds",
-   "count": 35
+   "count": 36
   },
   {
    "tag": "item-effects",
@@ -1029,6 +1029,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ken.Kaneki.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Kimimaro Kaguya.zip",
+   "asset": "Kimimaro.Kaguya.zip",
+   "tag": "backgrounds",
+   "size": 4223758,
+   "sha256": "5c07133f918eca59ff1181c592ee0d04ac78dce91cedcb77fcb306729e458548",
+   "date": 1796826058,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kimimaro.Kaguya.zip"
   },
   {
    "category": "backgrounds",
@@ -6169,6 +6179,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Lich Automaton Ru.zip",
+   "asset": "Lich.Automaton.Ru.zip",
+   "tag": "hero-sounds",
+   "size": 9401564,
+   "sha256": "ad1abd33e29c9796801962caa1543b42e91645f310f104eca6e1f32193f81270",
+   "date": 1796826058,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Lich.Automaton.Ru.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Lion Taunt.zip",
    "asset": "Lion.Taunt.zip",
    "tag": "hero-sounds",
@@ -6575,6 +6595,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Tinker.Taunt.92.zip",
    "date": 1793129686,
    "commit": "9233af8dcc48725bf6da8b8dfcc456ec26fb84a2"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Troll Warlord Seregapirat Ult.zip",
+   "asset": "Troll.Warlord.Seregapirat.Ult.zip",
+   "tag": "hero-sounds",
+   "size": 1998086,
+   "sha256": "43fcdebf352373938a1435ec12e0dae5e4dac15f346057098c2d440ce915b445",
+   "date": 1796826058,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Troll.Warlord.Seregapirat.Ult.zip"
   },
   {
    "category": "hero-sounds",
@@ -23535,6 +23565,16 @@
    "sha256": "6a3882d2875a3c065257b4ad4bc50a75e485c8288ec466adaf65fd7174645ea6",
    "date": 1796126419,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Crimson.Hud.zip"
+  },
+  {
+   "category": "huds",
+   "name": "Crystal Hud.zip",
+   "asset": "Crystal.Hud.zip",
+   "tag": "huds",
+   "size": 385602,
+   "sha256": "fa092e3d16decbb92abaf9837971e12d66636e62508e2eab653a8ab821a332ac",
+   "date": 1796826058,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Crystal.Hud.zip"
   },
   {
    "category": "huds",
