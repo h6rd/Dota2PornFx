@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-09T05:38:20+00:00",
+ "generated": "2026-12-09T05:56:56+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -27569,10 +27569,9 @@
    "name": "White Match Finding.zip",
    "asset": "White.Match.Finding.zip",
    "tag": "parts",
-   "size": 89267,
-   "sha256": "4565766d715be441de3edc87090937c7a9da359e0bd2257c8807c80fa71a8f11",
-   "date": 1794775254,
-   "commit": "bbb0cb11d4e43d3f04380b3cb5d979c6fa380c18",
+   "size": 83071,
+   "sha256": "40ab0eaf5faf21ddea31ce7d140988266bdc36c552e9b5390f3aae838603fc7b",
+   "date": 1796795809,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/White.Match.Finding.zip"
   },
   {
