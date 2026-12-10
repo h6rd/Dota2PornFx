@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-10T14:24:16+00:00",
+ "generated": "2026-12-10T14:51:59+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 156
+   "count": 158
   },
   {
    "tag": "couriers",
@@ -1734,6 +1734,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Snow Leopard Christmas Paw.zip",
+   "asset": "Snow.Leopard.Christmas.Paw.zip",
+   "tag": "backgrounds",
+   "size": 1578143,
+   "sha256": "bbd9e2b87d44e4bea5879c370d113099181ea4beeb9eb0616a8567c4976b709e",
+   "date": 1796914311,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Snow.Leopard.Christmas.Paw.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Snowfall In Forest.zip",
    "asset": "Snowfall.In.Forest.zip",
    "tag": "backgrounds",
@@ -1958,6 +1968,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Winter.Forest.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Winter Samurai The Last Battl.zip",
+   "asset": "Winter.Samurai.The.Last.Battl.zip",
+   "tag": "backgrounds",
+   "size": 5445954,
+   "sha256": "972617e12fc38c656f21daf385dd4d5e524929e95b23e649963d6a8edccdd481",
+   "date": 1796914311,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Winter.Samurai.The.Last.Battl.zip"
   },
   {
    "category": "backgrounds",
