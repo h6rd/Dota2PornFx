@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-10T06:17:06+00:00",
+ "generated": "2026-12-10T14:24:16+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 150
+   "count": 156
   },
   {
    "tag": "couriers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 76
+   "count": 77
   },
   {
    "tag": "herofx",
@@ -135,7 +135,7 @@
   {
    "tag": "parts",
    "category": "parts",
-   "count": 73
+   "count": 77
   },
   {
    "tag": "pedestal",
@@ -205,7 +205,7 @@
   {
    "tag": "trees",
    "category": "trees",
-   "count": 38
+   "count": 40
   },
   {
    "tag": "versus-screens",
@@ -956,6 +956,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Jason Voorhees.zip",
+   "asset": "Jason.Voorhees.zip",
+   "tag": "backgrounds",
+   "size": 236702,
+   "sha256": "41eeefabbb6dc9ca86841dc22dcaef8824ca7e3fd4d706763404e66c0bbdddde",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Jason.Voorhees.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Jenna Wallpaper.zip",
    "asset": "Jenna.Wallpaper.zip",
    "tag": "backgrounds",
@@ -1162,6 +1172,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Little Flower.zip",
+   "asset": "Little.Flower.zip",
+   "tag": "backgrounds",
+   "size": 209945,
+   "sha256": "c38819f610c57fd64e59960557cd04d3afbda0244ecc30dfa4cb2d2d1d9aee0f",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Little.Flower.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Lone Tree Meadow.zip",
    "asset": "Lone.Tree.Meadow.zip",
    "tag": "backgrounds",
@@ -1321,6 +1341,16 @@
    "date": 1795161448,
    "commit": "5f5e4c3f13d95db3163451bd22d0cfdc2fe90c70",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Morphling.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Mp3Prayer.zip",
+   "asset": "Mp3Prayer.zip",
+   "tag": "backgrounds",
+   "size": 9007495,
+   "sha256": "6f7a2769a0eb490fcf998843f00eda7a47e23ec334d83c6beda066b90d24893d",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Mp3Prayer.zip"
   },
   {
    "category": "backgrounds",
@@ -1737,6 +1767,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Sssnake.zip",
+   "asset": "Sssnake.zip",
+   "tag": "backgrounds",
+   "size": 3441611,
+   "sha256": "4e86249caf66ddc6926fee761824e0c2bd8b96e5457fdfaea970a3e1caa198b8",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sssnake.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Stars.zip",
    "asset": "Stars.zip",
    "tag": "backgrounds",
@@ -1932,12 +1972,22 @@
   },
   {
    "category": "backgrounds",
+   "name": "Woman Hz Kak Zovut 2.zip",
+   "asset": "Woman.Hz.Kak.Zovut.2.zip",
+   "tag": "backgrounds",
+   "size": 561882,
+   "sha256": "5755c876afb4cb7bf798f05ac8f00dc1998bddb38bc603358ffa5f1582275ac9",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Woman.Hz.Kak.Zovut.2.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Woman Hz Kak Zovut.zip",
    "asset": "Woman.Hz.Kak.Zovut.zip",
    "tag": "backgrounds",
-   "size": 196382,
-   "sha256": "ef5441b5ba7b184909e24e9be8aea5005c3350496835b6a9de97e1fcdb2f5bcf",
-   "date": 1795501252,
+   "size": 196354,
+   "sha256": "a9d024d63f8a5e3533461d9844950e841ac13eba61d67dad1fe0ccb5b12803ef",
+   "date": 1796912640,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Woman.Hz.Kak.Zovut.zip"
   },
   {
@@ -1961,6 +2011,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Yuno.Gasai.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Yuuta Okkotsu.zip",
+   "asset": "Yuuta.Okkotsu.zip",
+   "tag": "backgrounds",
+   "size": 218294,
+   "sha256": "084bb2ab8c6ff0771f96654e2f4337e6621863fdcaeb5cf89bbe97fbd21ae4ff",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Yuuta.Okkotsu.zip"
   },
   {
    "category": "backgrounds",
@@ -7356,6 +7416,16 @@
    "date": 1793767768,
    "commit": "92d57734329b37978b9c0de41342dd01211dd11a",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Arc.Warden.Black.Knight.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Arc Warden Blue Emperor.zip",
+   "asset": "Arc.Warden.Blue.Emperor.zip",
+   "tag": "heroes-4",
+   "size": 3077192,
+   "sha256": "7989d85d9b0c95de42ee5c4c4d1ffa0181d1df4d1bac9bfdcb5b67f42a641f6c",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Arc.Warden.Blue.Emperor.zip"
   },
   {
    "category": "heroes",
@@ -27270,6 +27340,36 @@
   },
   {
    "category": "parts",
+   "name": "Milky Pink Match Accept Popup.zip",
+   "asset": "Milky.Pink.Match.Accept.Popup.zip",
+   "tag": "parts",
+   "size": 27117,
+   "sha256": "fa4432b6c12005c2fe028405a96c45c6c714ceea563ef6d11e6b79f8a33c3343",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Milky.Pink.Match.Accept.Popup.zip"
+  },
+  {
+   "category": "parts",
+   "name": "Milky Pink Match Finding.zip",
+   "asset": "Milky.Pink.Match.Finding.zip",
+   "tag": "parts",
+   "size": 86743,
+   "sha256": "fe2148fd9459013aaed634798da807864861ffa4eefe894ac78801ea45bb4644",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Milky.Pink.Match.Finding.zip"
+  },
+  {
+   "category": "parts",
+   "name": "Milky Pink Play Button.zip",
+   "asset": "Milky.Pink.Play.Button.zip",
+   "tag": "parts",
+   "size": 15684,
+   "sha256": "e4023c6be80906230294751914407331b5c9cebb981e6de1878154e436b55ced",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Milky.Pink.Play.Button.zip"
+  },
+  {
+   "category": "parts",
    "name": "Netgraph Black.zip",
    "asset": "Netgraph.Black.zip",
    "tag": "parts",
@@ -27300,6 +27400,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Netgraph.Red.zip",
    "date": 1792946553,
    "commit": "fa012fb8564c5bd3fb22d8057822fb23533bfb65"
+  },
+  {
+   "category": "parts",
+   "name": "Nobuybackhud.zip",
+   "asset": "Nobuybackhud.zip",
+   "tag": "parts",
+   "size": 4383,
+   "sha256": "251d158d8b20f1f06d3f3185ffb3eef6d48c895c0b07a2147659a6497b27bb27",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Nobuybackhud.zip"
   },
   {
    "category": "parts",
@@ -30236,6 +30346,26 @@
    "sha256": "067b52f61a99812fc331066676082a1543fcc2a2f0c0a5d5aedee67955e54ce9",
    "date": 1796429301,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.Grid.Hedge.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Grid Blocks Trees Radiant Dire Wood.zip",
+   "asset": "Grid.Blocks.Trees.Radiant.Dire.Wood.zip",
+   "tag": "trees",
+   "size": 122031,
+   "sha256": "c690cf5e9ced91069533e67251ae07916e2994c57723a02c27d9fdc4f61118d0",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.Radiant.Dire.Wood.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Grid Blocks Trees Radiant Dire.zip",
+   "asset": "Grid.Blocks.Trees.Radiant.Dire.zip",
+   "tag": "trees",
+   "size": 609477,
+   "sha256": "f6413682162836e6ac07fe34e350e4211646d6683253baf8b6ce1edf6503f914",
+   "date": 1796912640,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.Radiant.Dire.zip"
   },
   {
    "category": "trees",
