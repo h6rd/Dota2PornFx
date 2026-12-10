@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-09T14:21:10+00:00",
+ "generated": "2026-12-10T06:17:06+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 149
+   "count": 150
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 93
+   "count": 94
   },
   {
    "tag": "heroes-1",
@@ -135,7 +135,7 @@
   {
    "tag": "parts",
    "category": "parts",
-   "count": 72
+   "count": 73
   },
   {
    "tag": "pedestal",
@@ -175,7 +175,7 @@
   {
    "tag": "sounds",
    "category": "sounds",
-   "count": 38
+   "count": 39
   },
   {
    "tag": "terrains",
@@ -205,7 +205,7 @@
   {
    "tag": "trees",
    "category": "trees",
-   "count": 35
+   "count": 38
   },
   {
    "tag": "versus-screens",
@@ -1203,6 +1203,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Lye.Batenkaitos.zip",
    "date": 1792860890,
    "commit": "1d674f50ae26267f9dc9889b1dad4c7eb19dfe38"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Madara.zip",
+   "asset": "Madara.zip",
+   "tag": "backgrounds",
+   "size": 7428103,
+   "sha256": "193a2e29c5f9482ebbb98c3a4d4b9bfc8bfbbd48fa56e31739f63000781cfd66",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Madara.zip"
   },
   {
    "category": "backgrounds",
@@ -6327,6 +6337,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Ringmaster.Monokoleso.zip",
    "date": 1792587555,
    "commit": "52c8842828b49d5d5f5cf73c4bb4ee35650dcfe9"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Rubick Arcana Ru.zip",
+   "asset": "Rubick.Arcana.Ru.zip",
+   "tag": "hero-sounds",
+   "size": 11121749,
+   "sha256": "4f85f96878429d4d634a40b6100052fc83f58e90a827e3545593dded915399eb",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Rubick.Arcana.Ru.zip"
   },
   {
    "category": "hero-sounds",
@@ -26970,6 +26990,16 @@
   },
   {
    "category": "parts",
+   "name": "Crystal Game Accept.zip",
+   "asset": "Crystal.Game.Accept.zip",
+   "tag": "parts",
+   "size": 18159,
+   "sha256": "fda5330603cc91e373a8024fa5c77f98c14824f92287c0ecd953e7751c4da8de",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Crystal.Game.Accept.zip"
+  },
+  {
+   "category": "parts",
    "name": "Crystal Interface.zip",
    "asset": "Crystal.Interface.zip",
    "tag": "parts",
@@ -29117,6 +29147,16 @@
   },
   {
    "category": "sounds",
+   "name": "Misolo Manta.zip",
+   "asset": "Misolo.Manta.zip",
+   "tag": "sounds",
+   "size": 304863,
+   "sha256": "d3f822def468d474cf4d9164ca6b5b33c94fb7f321f57c02fa7767e658d1402b",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Misolo.Manta.zip"
+  },
+  {
+   "category": "sounds",
    "name": "Noise Veil Sounds.zip",
    "asset": "Noise.Veil.Sounds.zip",
    "tag": "sounds",
@@ -30196,6 +30236,36 @@
    "sha256": "067b52f61a99812fc331066676082a1543fcc2a2f0c0a5d5aedee67955e54ce9",
    "date": 1796429301,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.Grid.Hedge.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Grid Blocks Trees v2 Blue.zip",
+   "asset": "Grid.Blocks.Trees.v2.Blue.zip",
+   "tag": "trees",
+   "size": 136969,
+   "sha256": "f00aca120f69165cb64b81299e92054239bb85f0e8f97311704311cc38bb201c",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.v2.Blue.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Grid Blocks Trees v2 Green.zip",
+   "asset": "Grid.Blocks.Trees.v2.Green.zip",
+   "tag": "trees",
+   "size": 126981,
+   "sha256": "f835496f22be5179a7d68150591f6e90b06d926f32ca7d011cdf90e959dd98e6",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.v2.Green.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Grid Blocks Trees v2.zip",
+   "asset": "Grid.Blocks.Trees.v2.zip",
+   "tag": "trees",
+   "size": 237567,
+   "sha256": "e4439b5a46eb2fedabb6fa9cccb019b71adbac7360e558cba10f5a39acd68a94",
+   "date": 1796883408,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.v2.zip"
   },
   {
    "category": "trees",
