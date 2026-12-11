@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-11T15:47:33+00:00",
+ "generated": "2026-12-11T16:07:23+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 78
+   "count": 79
   },
   {
    "tag": "herofx",
@@ -8190,6 +8190,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Better.Lycan.zip",
    "date": 1790267695,
    "commit": "8ac7531f50b06228dca2da0e296490404e3c8828"
+  },
+  {
+   "category": "heroes",
+   "name": "Bex Bogg The Midnight Famil.zip",
+   "asset": "Bex.Bogg.The.Midnight.Famil.zip",
+   "tag": "heroes-4",
+   "size": 5416771,
+   "sha256": "e533a6d857a8815abc06389cc3085656057353cc1544374462114fa054cba292",
+   "date": 1797005239,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.The.Midnight.Famil.zip"
   },
   {
    "category": "heroes",
