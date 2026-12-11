@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-10T14:51:59+00:00",
+ "generated": "2026-12-11T06:25:01+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -27222,9 +27222,9 @@
    "name": "Hero Auto Pick.zip",
    "asset": "Hero.Auto.Pick.zip",
    "tag": "parts",
-   "size": 96046,
-   "sha256": "824646a880b06212615e7c3efb8bbaab16e166c47eda8c886a3beb12fdb7f7d8",
-   "date": 1796677219,
+   "size": 97316,
+   "sha256": "b96c221eccc3c328f801194843e8ff533fe3ffdafa96e2fdf1f27f3435dc5304",
+   "date": 1796970295,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Hero.Auto.Pick.zip"
   },
   {
