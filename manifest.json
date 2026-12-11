@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-11T16:07:23+00:00",
+ "generated": "2026-12-11T17:44:22+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 162
+   "count": 163
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 96
+   "count": 97
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 79
+   "count": 81
   },
   {
    "tag": "herofx",
@@ -723,6 +723,16 @@
    "date": 1795162294,
    "commit": "e385522091c89de83aff557764e5f5868900ba3c",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Drow.Ranger.Arcana.Dota.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Drow Ranger.zip",
+   "asset": "Drow.Ranger.zip",
+   "tag": "backgrounds",
+   "size": 19973463,
+   "sha256": "257963b9b0d815ab67f95ca4343e69cb8530326fc2fda912fe4057c6ce30d2fb",
+   "date": 1797011050,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Drow.Ranger.zip"
   },
   {
    "category": "backgrounds",
@@ -6019,6 +6029,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Bex Bogg Serega Pirat.zip",
+   "asset": "Bex.Bogg.Serega.Pirat.zip",
+   "tag": "hero-sounds",
+   "size": 377374,
+   "sha256": "ad342d8baf445b545125a1845cc39ec6ce881ad3852f26a59e9623e97af892a2",
+   "date": 1797011050,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bex.Bogg.Serega.Pirat.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Bloodseeker Ult Ttfd Twice.zip",
    "asset": "Bloodseeker.Ult.Ttfd.Twice.zip",
    "tag": "hero-sounds",
@@ -8190,6 +8210,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Better.Lycan.zip",
    "date": 1790267695,
    "commit": "8ac7531f50b06228dca2da0e296490404e3c8828"
+  },
+  {
+   "category": "heroes",
+   "name": "Bex Bogg Goth no hat.zip",
+   "asset": "Bex.Bogg.Goth.no.hat.zip",
+   "tag": "heroes-4",
+   "size": 8983597,
+   "sha256": "2fa636f4f7e98bf10e10c777abaef90a1a84ebb169174e3182c903d9149f07d7",
+   "date": 1797011050,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.Goth.no.hat.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Bex Bogg Goth.zip",
+   "asset": "Bex.Bogg.Goth.zip",
+   "tag": "heroes-4",
+   "size": 9361319,
+   "sha256": "577a1a63785b3bbf12269a9a8c0ffb523def12f16b2a2e8d2a6cf56569998dee",
+   "date": 1797011050,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.Goth.zip"
   },
   {
    "category": "heroes",
