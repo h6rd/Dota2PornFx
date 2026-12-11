@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-11T06:25:01+00:00",
+ "generated": "2026-12-11T15:47:33+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 158
+   "count": 162
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 94
+   "count": 96
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 77
+   "count": 78
   },
   {
    "tag": "herofx",
@@ -110,7 +110,7 @@
   {
    "tag": "mega-kill",
    "category": "mega-kill",
-   "count": 47
+   "count": 48
   },
   {
    "tag": "music",
@@ -175,7 +175,7 @@
   {
    "tag": "sounds",
    "category": "sounds",
-   "count": 39
+   "count": 40
   },
   {
    "tag": "terrains",
@@ -398,6 +398,16 @@
    "date": 1795162294,
    "commit": "e385522091c89de83aff557764e5f5868900ba3c",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ahegao.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Akame Ga Kill.zip",
+   "asset": "Akame.Ga.Kill.zip",
+   "tag": "backgrounds",
+   "size": 3299634,
+   "sha256": "d2dd8dd0ec7e27b53c49fd9eca9cba4566c121acf7dfb1d911943241e558f5ed",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Akame.Ga.Kill.zip"
   },
   {
    "category": "backgrounds",
@@ -901,6 +911,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Hairu Ihei.zip",
+   "asset": "Hairu.Ihei.zip",
+   "tag": "backgrounds",
+   "size": 11778220,
+   "sha256": "e9c8fe3ccabd8f496b4d3bb0b84dd231854435aa0986a5b8fcbf2cdd6b75c771",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Hairu.Ihei.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Hero Loadout 7 00 Style.zip",
    "asset": "Hero.Loadout.7.00.Style.zip",
    "tag": "backgrounds",
@@ -1006,6 +1026,16 @@
    "sha256": "3f7dcb435bebe2492db0ca4217564296c7457fec08938aaaed09803f1eef798f",
    "date": 1796168815,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.And.Rize.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Kaneki.zip",
+   "asset": "Kaneki.zip",
+   "tag": "backgrounds",
+   "size": 18081086,
+   "sha256": "dede73cf83a092b254679168eb889d8139ae3d0407f8ac5641ba11c3747b8237",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.zip"
   },
   {
    "category": "backgrounds",
@@ -1780,9 +1810,9 @@
    "name": "Sssnake.zip",
    "asset": "Sssnake.zip",
    "tag": "backgrounds",
-   "size": 3441611,
-   "sha256": "4e86249caf66ddc6926fee761824e0c2bd8b96e5457fdfaea970a3e1caa198b8",
-   "date": 1796912640,
+   "size": 2900254,
+   "sha256": "0ae1bd7ea8bb488d98294bd7a2862ec1ebf2cc6138e585ca608057de499c73b6",
+   "date": 1797004033,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sssnake.zip"
   },
   {
@@ -1885,6 +1915,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Tears In The Snow.zip",
+   "asset": "Tears.In.The.Snow.zip",
+   "tag": "backgrounds",
+   "size": 11094620,
+   "sha256": "52149940952cf4f9ce76520041291afd7d05dc981333202ba9578a32cd7dd218",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tears.In.The.Snow.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "The Great Awakening.zip",
    "asset": "The.Great.Awakening.zip",
    "tag": "backgrounds",
@@ -1974,9 +2014,9 @@
    "name": "Winter Samurai The Last Battl.zip",
    "asset": "Winter.Samurai.The.Last.Battl.zip",
    "tag": "backgrounds",
-   "size": 5445954,
-   "sha256": "972617e12fc38c656f21daf385dd4d5e524929e95b23e649963d6a8edccdd481",
-   "date": 1796914311,
+   "size": 16354074,
+   "sha256": "5cba72dd73a77df0578f7c5980c49354a7d6126e545d921f1f25d5fd6776fc4f",
+   "date": 1797004033,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Winter.Samurai.The.Last.Battl.zip"
   },
   {
@@ -6172,6 +6212,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Io Relocate Stariybog.zip",
+   "asset": "Io.Relocate.Stariybog.zip",
+   "tag": "hero-sounds",
+   "size": 66318,
+   "sha256": "fc4ce4c96b4af3a8da31b3daabf80f790609c75fce55b430000cd86432e39b06",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Io.Relocate.Stariybog.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Keeper Of The Light Kotl Taunt Xvi.zip",
    "asset": "Keeper.Of.The.Light.Kotl.Taunt.Xvi.zip",
    "tag": "hero-sounds",
@@ -6353,6 +6403,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Nature.Prophet.Taunt.zip",
    "date": 1784328560,
    "commit": "2764773ca09e7722e0398a595c4166b601d331e6"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Nothing There Rubick.zip",
+   "asset": "Nothing.There.Rubick.zip",
+   "tag": "hero-sounds",
+   "size": 508101,
+   "sha256": "c8289605b4c788f85ba3283bfcf5ad43729949b5aab2fd344afeddb911e5af7b",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Nothing.There.Rubick.zip"
   },
   {
    "category": "hero-sounds",
@@ -13019,6 +13079,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Kez.Zanketzuga.zip",
    "date": 1770378692,
    "commit": "bc86d01095ca947c0334ef5b876362534c2a47d8"
+  },
+  {
+   "category": "heroes",
+   "name": "Kinofthesangstrathfold Ursa.zip",
+   "asset": "Kinofthesangstrathfold.Ursa.zip",
+   "tag": "heroes-4",
+   "size": 383533,
+   "sha256": "3b3119280eece6c6021ad772244f361d3e41084d77196a2b887c0f10bcd7c025",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Kinofthesangstrathfold.Ursa.zip"
   },
   {
    "category": "heroes",
@@ -23906,9 +23976,9 @@
    "name": "Pink Anime Hud.zip",
    "asset": "Pink.Anime.Hud.zip",
    "tag": "huds",
-   "size": 2867774,
-   "sha256": "0e209494a5af621ade1b50048bed7384e16de7fa5506d1ffa138400794eb0f3e",
-   "date": 1795693403,
+   "size": 2874480,
+   "sha256": "7159b51f94e68cace93e60472f2fde5a52b2fbfd60e3fad452d25f3549e12209",
+   "date": 1797004033,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Pink.Anime.Hud.zip"
   },
   {
@@ -25980,6 +26050,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Diretide.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "mega-kill",
+   "name": "Drow Ranger Mega-Kill.zip",
+   "asset": "Drow.Ranger.Mega-Kill.zip",
+   "tag": "mega-kill",
+   "size": 6208949,
+   "sha256": "1c1a7c3713e54bab2eeabb794d1e13045e3e2839c7f553a9918efe6259d8c8a5",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Drow.Ranger.Mega-Kill.zip"
   },
   {
    "category": "mega-kill",
@@ -29241,6 +29321,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Ech.Cat.Sound.Game.Startup.zip",
    "date": 1792330154,
    "commit": "c44599205b70fe44b5f70cf268b825a2d584ccb2"
+  },
+  {
+   "category": "sounds",
+   "name": "Emae Mama Zvoni Game Startup.zip",
+   "asset": "Emae.Mama.Zvoni.Game.Startup.zip",
+   "tag": "sounds",
+   "size": 176220,
+   "sha256": "670ac6951848c0a4ced1de6a93ad6ccacda432669aa9a3e2f109e5f781fc77fd",
+   "date": 1797004033,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Emae.Mama.Zvoni.Game.Startup.zip"
   },
   {
    "category": "sounds",
