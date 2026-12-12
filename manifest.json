@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-12T02:54:09+00:00",
+ "generated": "2026-12-12T12:05:33+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 168
+   "count": 169
   },
   {
    "tag": "couriers",
@@ -510,9 +510,9 @@
    "name": "Bleach Moon.zip",
    "asset": "Bleach.Moon.zip",
    "tag": "backgrounds",
-   "size": 19419713,
-   "sha256": "c39575747db0d58c7b709f2915e7bbb9c70de4ef680d4b33dda1c67cfdb31c78",
-   "date": 1797042961,
+   "size": 17256355,
+   "sha256": "a8d4ed7581a3662708f53fa218728b1c4e40ab1c5b69d984351d63f6af278566",
+   "date": 1797077128,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Bleach.Moon.zip"
   },
   {
@@ -915,6 +915,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girl.Resting.Under.Tree.zip",
    "date": 1792914979,
    "commit": "d8146919a025fa9364d28f440c36b42757904842"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Girls.zip",
+   "asset": "Girls.zip",
+   "tag": "backgrounds",
+   "size": 18774407,
+   "sha256": "338d6a6e2e8e03ef3cfaa8fee766bbcea20e951ba612a6273d90b426a79c0416",
+   "date": 1797077128,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girls.zip"
   },
   {
    "category": "backgrounds",
