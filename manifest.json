@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-12T02:36:07+00:00",
+ "generated": "2026-12-12T02:54:09+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 164
+   "count": 168
   },
   {
    "tag": "couriers",
@@ -110,7 +110,7 @@
   {
    "tag": "mega-kill",
    "category": "mega-kill",
-   "count": 48
+   "count": 49
   },
   {
    "tag": "music",
@@ -130,7 +130,7 @@
   {
    "tag": "other",
    "category": "other",
-   "count": 33
+   "count": 35
   },
   {
    "tag": "parts",
@@ -354,6 +354,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/announcers/Voice.of.The.International.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "113.zip",
+   "asset": "113.zip",
+   "tag": "backgrounds",
+   "size": 6910677,
+   "sha256": "d13c5755be0b4db65ad948c9237bac7191b0c523ff0e21bd542555801703af68",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/113.zip"
   },
   {
    "category": "backgrounds",
@@ -787,6 +797,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Fallen.Paladin.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Fate Stay Night.zip",
+   "asset": "Fate.Stay.Night.zip",
+   "tag": "backgrounds",
+   "size": 4738435,
+   "sha256": "6e5547b5f1014fb8b9849751e17c2dea92bcb233b704ea42f5e795adf609dfc9",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Fate.Stay.Night.zip"
   },
   {
    "category": "backgrounds",
@@ -1337,6 +1357,26 @@
    "sha256": "e512f9bce3d24fc6c9142c5ce773ee536257e566edd64c3402fa37f477f41b7d",
    "date": 1796676396,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Mamulechka.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Manaka Nemu.zip",
+   "asset": "Manaka.Nemu.zip",
+   "tag": "backgrounds",
+   "size": 7204014,
+   "sha256": "6e265dd4cf3d256b5511b4d8239991942e513cc3eb607a63b06787ab53f16105",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Manaka.Nemu.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Megumi Shimizu.zip",
+   "asset": "Megumi.Shimizu.zip",
+   "tag": "backgrounds",
+   "size": 9228133,
+   "sha256": "3873a20515a4a1c244c71a5f734df59afc1743ff5271e8741abf76de0653fda8",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Megumi.Shimizu.zip"
   },
   {
    "category": "backgrounds",
@@ -26166,6 +26206,16 @@
   },
   {
    "category": "mega-kill",
+   "name": "Gothviolence.zip",
+   "asset": "Gothviolence.zip",
+   "tag": "mega-kill",
+   "size": 10642323,
+   "sha256": "497b3d454a5e4856af08572d8e07683c016db3499e267c110dae4a194c796794",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Gothviolence.zip"
+  },
+  {
+   "category": "mega-kill",
    "name": "Hestia.zip",
    "asset": "Hestia.zip",
    "tag": "mega-kill",
@@ -26897,6 +26947,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Light.Brown.Click.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "other",
+   "name": "Milky Pink Click.zip",
+   "asset": "Milky.Pink.Click.zip",
+   "tag": "other",
+   "size": 11510,
+   "sha256": "167145bbd49c7f0f268ce3cd8be3ac00571549b74785e38a91788572746cc9da",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Milky.Pink.Click.zip"
+  },
+  {
+   "category": "other",
+   "name": "Milky Pink Spell Radius.zip",
+   "asset": "Milky.Pink.Spell.Radius.zip",
+   "tag": "other",
+   "size": 75514,
+   "sha256": "3ca5c92c2257be917279c066e5688a066540644b2b80f37e294eaf0bbde69cda",
+   "date": 1797044039,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Milky.Pink.Spell.Radius.zip"
   },
   {
    "category": "other",
