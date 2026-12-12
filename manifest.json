@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-12T01:57:00+00:00",
+ "generated": "2026-12-12T02:36:07+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 163
+   "count": 164
   },
   {
    "tag": "couriers",
@@ -494,6 +494,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Black.Background.zip",
    "date": 1792060612,
    "commit": "1e8f6286b1e590646ae3f1369ea63805c6f352a3"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Bleach Moon.zip",
+   "asset": "Bleach.Moon.zip",
+   "tag": "backgrounds",
+   "size": 19419713,
+   "sha256": "c39575747db0d58c7b709f2915e7bbb9c70de4ef680d4b33dda1c67cfdb31c78",
+   "date": 1797042961,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Bleach.Moon.zip"
   },
   {
    "category": "backgrounds",
