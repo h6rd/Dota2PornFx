@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-12T01:54:29+00:00",
+ "generated": "2026-12-12T01:57:00+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -205,7 +205,7 @@
   {
    "tag": "trees",
    "category": "trees",
-   "count": 40
+   "count": 41
   },
   {
    "tag": "versus-screens",
@@ -30516,6 +30516,16 @@
    "sha256": "067b52f61a99812fc331066676082a1543fcc2a2f0c0a5d5aedee67955e54ce9",
    "date": 1796429301,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.Grid.Hedge.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Grid Blocks Trees Radiant Dire Frame.zip",
+   "asset": "Grid.Blocks.Trees.Radiant.Dire.Frame.zip",
+   "tag": "trees",
+   "size": 638353,
+   "sha256": "55951e7896c808b4d3b39d913cddac4b2fad3fc59f32657eb96dd50127024087",
+   "date": 1797040613,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Grid.Blocks.Trees.Radiant.Dire.Frame.zip"
   },
   {
    "category": "trees",
