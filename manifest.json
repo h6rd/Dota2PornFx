@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-14T06:44:40+00:00",
+ "generated": "2026-12-14T14:07:09+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 87
+   "count": 88
   },
   {
    "tag": "herofx",
@@ -13357,6 +13357,16 @@
    "sha256": "5f0f2a83bd916130b11db554313af4b678bc30cf9136bd83f90cc6ac062a5f77",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Kez.The.Feathered.Monk.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Kez Wrath of the Sun.zip",
+   "asset": "Kez.Wrath.of.the.Sun.zip",
+   "tag": "heroes-4",
+   "size": 134851260,
+   "sha256": "5c3a646728f1f395490cb89722c4f20ea9e5dd36bd64ff0676f0213cf132b4f1",
+   "date": 1797257197,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Kez.Wrath.of.the.Sun.zip"
   },
   {
    "category": "heroes",
