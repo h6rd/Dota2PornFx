@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-12T12:05:33+00:00",
+ "generated": "2026-12-14T05:28:44+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 169
+   "count": 179
   },
   {
    "tag": "couriers",
@@ -50,7 +50,7 @@
   {
    "tag": "hero-icons",
    "category": "hero-icons",
-   "count": 20
+   "count": 21
   },
   {
    "tag": "hero-items",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 97
+   "count": 101
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 82
+   "count": 83
   },
   {
    "tag": "herofx",
@@ -110,7 +110,7 @@
   {
    "tag": "mega-kill",
    "category": "mega-kill",
-   "count": 49
+   "count": 50
   },
   {
    "tag": "music",
@@ -507,6 +507,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Bleach Moon 2.zip",
+   "asset": "Bleach.Moon.2.zip",
+   "tag": "backgrounds",
+   "size": 17205987,
+   "sha256": "6dc82d877925d2e65da3edd196ba8ff562b7679260ad94aa8dbbf2d722c75b7b",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Bleach.Moon.2.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Bleach Moon.zip",
    "asset": "Bleach.Moon.zip",
    "tag": "backgrounds",
@@ -885,6 +895,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Fuwa Aika.zip",
+   "asset": "Fuwa.Aika.zip",
+   "tag": "backgrounds",
+   "size": 4632046,
+   "sha256": "7c23c16dbf5f6b93ec22be389ece79e0b223895c82623fdf482f869556d19959",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Fuwa.Aika.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Garden of Quiet Days.zip",
    "asset": "Garden.of.Quiet.Days.zip",
    "tag": "backgrounds",
@@ -915,6 +935,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girl.Resting.Under.Tree.zip",
    "date": 1792914979,
    "commit": "d8146919a025fa9364d28f440c36b42757904842"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Girl.zip",
+   "asset": "Girl.zip",
+   "tag": "backgrounds",
+   "size": 19638291,
+   "sha256": "a5e70907e563b98a289b1c73df32a0a9900f9a623f881b8677cd0df8e39d303c",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girl.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Girl1.zip",
+   "asset": "Girl1.zip",
+   "tag": "backgrounds",
+   "size": 20413457,
+   "sha256": "b02810a80915ba5e67656aba003c092d0042105bf2c069d355c1f2cedc521258",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girl1.zip"
   },
   {
    "category": "backgrounds",
@@ -990,6 +1030,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ichigo.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Idk.zip",
+   "asset": "Idk.zip",
+   "tag": "backgrounds",
+   "size": 19665490,
+   "sha256": "27a86b011e1cd4ef1bd2593dbb9574646699c010c9503cb700979ea210a94f77",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Idk.zip"
   },
   {
    "category": "backgrounds",
@@ -1076,6 +1126,16 @@
    "sha256": "3f7dcb435bebe2492db0ca4217564296c7457fec08938aaaed09803f1eef798f",
    "date": 1796168815,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.And.Rize.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Kaneki Color.zip",
+   "asset": "Kaneki.Color.zip",
+   "tag": "backgrounds",
+   "size": 13193773,
+   "sha256": "b7b5318a27c98ae57aab309c57c87862533fbb424cd422e04bb6020ba76db15c",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.Color.zip"
   },
   {
    "category": "backgrounds",
@@ -1475,6 +1535,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Nephis.zip",
+   "asset": "Nephis.zip",
+   "tag": "backgrounds",
+   "size": 18249749,
+   "sha256": "abeaabf5d75119ec2ccf4caa322268cb80f5aeb4bbff47d9ea1d4993c829ea39",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Nephis.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Nier Automata.zip",
    "asset": "Nier.Automata.zip",
    "tag": "backgrounds",
@@ -1678,6 +1748,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/River.Vials.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Roses.zip",
+   "asset": "Roses.zip",
+   "tag": "backgrounds",
+   "size": 19973320,
+   "sha256": "07b9aee56c3c7218d02790d13c8ba0b3a3fd52e5e230cd88c45908e8a11db9b7",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Roses.zip"
   },
   {
    "category": "backgrounds",
@@ -1917,6 +1997,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Stylish.Cat.zip",
    "date": 1793227820,
    "commit": "62b8507f726a7e6f726d1bafd373a03ca4d13290"
+  },
+  {
+   "category": "backgrounds",
+   "name": "T0Kyo Ghoul.zip",
+   "asset": "T0Kyo.Ghoul.zip",
+   "tag": "backgrounds",
+   "size": 14251305,
+   "sha256": "850cc3fa3d2bb437c48536552c62f92e1e859044ee215cbfb738b3cf5abebf68",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/T0Kyo.Ghoul.zip"
   },
   {
    "category": "backgrounds",
@@ -2173,6 +2263,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Zero.Two.zip",
    "date": 1793227820,
    "commit": "62b8507f726a7e6f726d1bafd373a03ca4d13290"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Zxc.zip",
+   "asset": "Zxc.zip",
+   "tag": "backgrounds",
+   "size": 8402345,
+   "sha256": "686dcd0bcfd16522701ecefce5b2b44f9a2e61c0a7c411e4b45af08d4521530f",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Zxc.zip"
   },
   {
    "category": "couriers",
@@ -3940,6 +4040,16 @@
    "sha256": "92b60eb71fdb3193faeb4ded7f7e7563ac65d7ac2b70de6fbdfba5331c553467",
    "date": 1795944761,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Arc.Warden.Portrait.zip"
+  },
+  {
+   "category": "hero-icons",
+   "name": "Femmesoul Brewmaster Icon.zip",
+   "asset": "Femmesoul.Brewmaster.Icon.zip",
+   "tag": "hero-icons",
+   "size": 156811,
+   "sha256": "97c52a2e5f719a83fd02f114789334079a6781f56d2bb50138adafa239244dd5",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Femmesoul.Brewmaster.Icon.zip"
   },
   {
    "category": "hero-icons",
@@ -5940,6 +6050,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Alchemist Glamournfc2000.zip",
+   "asset": "Alchemist.Glamournfc2000.zip",
+   "tag": "hero-sounds",
+   "size": 2604752,
+   "sha256": "d9a3528ccb94aa3e9b9ed8fc9aff9adf339a4247022d587b76882562854e65dd",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Alchemist.Glamournfc2000.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Anti Mage Taunt Tt.zip",
    "asset": "Anti.Mage.Taunt.Tt.zip",
    "tag": "hero-sounds",
@@ -6159,6 +6279,16 @@
    "sha256": "e42bb6ec4a14412d738a9f2440f4548feddfc40ad8d42efce2d45cb640b946b1",
    "date": 1795821008,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Chaos.Knight.Without.Steps.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Crystal Maiden Fallen Nighers.zip",
+   "asset": "Crystal.Maiden.Fallen.Nighers.zip",
+   "tag": "hero-sounds",
+   "size": 7543329,
+   "sha256": "834057b9783c04098215c9d9ca703bffec98288749d341576cf30374332b2afa",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Crystal.Maiden.Fallen.Nighers.zip"
   },
   {
    "category": "hero-sounds",
@@ -6486,6 +6616,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "No Homo Largo.zip",
+   "asset": "No.Homo.Largo.zip",
+   "tag": "hero-sounds",
+   "size": 418,
+   "sha256": "e6da23107a882d5ad5186260bc1db8bac06fa18d8ad365793b1332b0dbfb736f",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/No.Homo.Largo.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Nothing There Rubick.zip",
    "asset": "Nothing.There.Rubick.zip",
    "tag": "hero-sounds",
@@ -6589,6 +6729,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Shadow.Fiend.Desire.Requiem.zip",
    "date": 1790424886,
    "commit": "36df0a932f296ad9b9f6bc253534aef620ea85ed"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Shadow Fiend Double Rr.zip",
+   "asset": "Shadow.Fiend.Double.Rr.zip",
+   "tag": "hero-sounds",
+   "size": 683035,
+   "sha256": "c607d2baca44e428184f64a6f916dc380ba9295b2a2089259fefbf5202af1309",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Shadow.Fiend.Double.Rr.zip"
   },
   {
    "category": "hero-sounds",
@@ -8300,6 +8450,16 @@
    "sha256": "e533a6d857a8815abc06389cc3085656057353cc1544374462114fa054cba292",
    "date": 1797005239,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.The.Midnight.Famil.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Bex Bogg Witch Of The Decay.zip",
+   "asset": "Bex.Bogg.Witch.Of.The.Decay.zip",
+   "tag": "heroes-4",
+   "size": 33541233,
+   "sha256": "884a2ea9411ac5987c43ab20044be2aab47846f2e56eec6ef72d4a70b02c13ca",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.Witch.Of.The.Decay.zip"
   },
   {
    "category": "heroes",
@@ -26519,6 +26679,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Waitureally.Mega-Kill.zip",
    "date": 1793424595,
    "commit": "271d3c035dc5684f9ec6a8071e4a812b08e2ba16"
+  },
+  {
+   "category": "mega-kill",
+   "name": "Xectoh.zip",
+   "asset": "Xectoh.zip",
+   "tag": "mega-kill",
+   "size": 653281,
+   "sha256": "0aa8cc2c9a9ecc8ad1dc86eb403246d20e612fdee0712ab031ed53c3bfbdf469",
+   "date": 1797226106,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Xectoh.zip"
   },
   {
    "category": "music",
