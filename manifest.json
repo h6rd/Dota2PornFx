@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-14T14:07:09+00:00",
+ "generated": "2026-12-15T07:06:54+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 179
+   "count": 189
   },
   {
    "tag": "couriers",
@@ -50,7 +50,7 @@
   {
    "tag": "hero-icons",
    "category": "hero-icons",
-   "count": 21
+   "count": 22
   },
   {
    "tag": "hero-items",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 101
+   "count": 104
   },
   {
    "tag": "heroes-1",
@@ -80,12 +80,12 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 88
+   "count": 94
   },
   {
    "tag": "herofx",
    "category": "herofx",
-   "count": 9
+   "count": 10
   },
   {
    "tag": "high-five",
@@ -95,7 +95,7 @@
   {
    "tag": "huds",
    "category": "huds",
-   "count": 36
+   "count": 37
   },
   {
    "tag": "item-effects",
@@ -135,7 +135,7 @@
   {
    "tag": "parts",
    "category": "parts",
-   "count": 77
+   "count": 79
   },
   {
    "tag": "pedestal",
@@ -408,6 +408,16 @@
    "date": 1795162294,
    "commit": "e385522091c89de83aff557764e5f5868900ba3c",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ahegao.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Aizen.zip",
+   "asset": "Aizen.zip",
+   "tag": "backgrounds",
+   "size": 12477456,
+   "sha256": "051abfc0fae496763eaac91a4849a2373d12de8123afc4f7aa2691e59685cb16",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Aizen.zip"
   },
   {
    "category": "backgrounds",
@@ -831,6 +841,26 @@
   },
   {
    "category": "backgrounds",
+   "name": "Final Fantasy Cursed White.zip",
+   "asset": "Final.Fantasy.Cursed.White.zip",
+   "tag": "backgrounds",
+   "size": 17947972,
+   "sha256": "abb91da8e811006e892a7e4e8324fbe0cf5e80322c8466eb48b776f471a983de",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Final.Fantasy.Cursed.White.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Final Fantasy Cursed.zip",
+   "asset": "Final.Fantasy.Cursed.zip",
+   "tag": "backgrounds",
+   "size": 14480988,
+   "sha256": "c1f2508425f38c11afd33be8c4827342a24ebeca8929a3a67a05e79c268f1154",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Final.Fantasy.Cursed.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Floating Dog.zip",
    "asset": "Floating.Dog.zip",
    "tag": "backgrounds",
@@ -961,9 +991,9 @@
    "name": "Girls.zip",
    "asset": "Girls.zip",
    "tag": "backgrounds",
-   "size": 18774407,
-   "sha256": "338d6a6e2e8e03ef3cfaa8fee766bbcea20e951ba612a6273d90b426a79c0416",
-   "date": 1797077128,
+   "size": 19633183,
+   "sha256": "381e7c3f98dd7fee41e33fdf8f6dec3b9b2230353916a7bfd21e6a8ebb8ae762",
+   "date": 1797318391,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girls.zip"
   },
   {
@@ -1040,6 +1070,16 @@
    "sha256": "27a86b011e1cd4ef1bd2593dbb9574646699c010c9503cb700979ea210a94f77",
    "date": 1797226106,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Idk.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Idk1.zip",
+   "asset": "Idk1.zip",
+   "tag": "backgrounds",
+   "size": 17762022,
+   "sha256": "33abd0bf3d8a997f006bfba196141204a440a835d8e9fede3f87318a561602cd",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Idk1.zip"
   },
   {
    "category": "backgrounds",
@@ -1171,6 +1211,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Katana.zip",
+   "asset": "Katana.zip",
+   "tag": "backgrounds",
+   "size": 13978199,
+   "sha256": "855c8477d883dd234d303a1003d2f3b7ad53dcedf4bd5c2f3faae1ef001f330f",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Katana.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ken Kaneki.zip",
    "asset": "Ken.Kaneki.zip",
    "tag": "backgrounds",
@@ -1265,6 +1315,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Last.Match.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Leisault Limbuscompany Menu.zip",
+   "asset": "Leisault.Limbuscompany.Menu.zip",
+   "tag": "backgrounds",
+   "size": 338440,
+   "sha256": "f318335e620e46360e1c213a9afb3429038cdbbf3be8b21e619421740521b4cf",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Leisault.Limbuscompany.Menu.zip"
   },
   {
    "category": "backgrounds",
@@ -1373,6 +1433,16 @@
    "sha256": "193a2e29c5f9482ebbb98c3a4d4b9bfc8bfbbd48fa56e31739f63000781cfd66",
    "date": 1796883408,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Madara.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Madaramisanthropy.zip",
+   "asset": "Madaramisanthropy.zip",
+   "tag": "backgrounds",
+   "size": 37889895,
+   "sha256": "dc697df11dc8d270a7d39953176bef36e62aae8286ab4eeee7ce1b73a2001a36",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Madaramisanthropy.zip"
   },
   {
    "category": "backgrounds",
@@ -1729,6 +1799,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Rika.zip",
+   "asset": "Rika.zip",
+   "tag": "backgrounds",
+   "size": 12719236,
+   "sha256": "27645422349ec1bae7cf966f648f2a598967f0c85957b3abed55f38879045607",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Rika.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ringmaster Background.zip",
    "asset": "Ringmaster.Background.zip",
    "tag": "backgrounds",
@@ -1780,6 +1860,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sajin.Komamura.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Sakura Falls.zip",
+   "asset": "Sakura.Falls.zip",
+   "tag": "backgrounds",
+   "size": 29074835,
+   "sha256": "53255aa55f37ca31180fe17485ed9f317f73f899f22ab5f56f35f565fbdbfe94",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sakura.Falls.zip"
   },
   {
    "category": "backgrounds",
@@ -2113,6 +2203,16 @@
    "sha256": "a4ce72146660d9f0a3b642b19df89a4e1115155b9db5b3ca88a7147a62552b91",
    "date": 1796762486,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Touka.Kirishima.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Tuntuntunsahur.zip",
+   "asset": "Tuntuntunsahur.zip",
+   "tag": "backgrounds",
+   "size": 202383,
+   "sha256": "7bc0cb6df137a43b543f4cec95d3e29b6bbf21c2ca58d63f7ab0447a10a2c871",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tuntuntunsahur.zip"
   },
   {
    "category": "backgrounds",
@@ -4061,6 +4161,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Invoker.Mogg.zip",
    "date": 1792060612,
    "commit": "1e8f6286b1e590646ae3f1369ea63805c6f352a3"
+  },
+  {
+   "category": "hero-icons",
+   "name": "K-On Characters.zip",
+   "asset": "K-On.Characters.zip",
+   "tag": "hero-icons",
+   "size": 1089007,
+   "sha256": "65b71f1ed5290545f63de85673cfdb27b00415916354a5713cf19a17ed4f8886",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/K-On.Characters.zip"
   },
   {
    "category": "hero-icons",
@@ -6209,6 +6319,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Bex Bogg Box.zip",
+   "asset": "Bex.Bogg.Box.zip",
+   "tag": "hero-sounds",
+   "size": 1800918,
+   "sha256": "d19470bb7e30548b1dc5865bbe892381d00f4550bd0612c441d4113ca5e85dd2",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bex.Bogg.Box.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Bex Bogg Serega Pirat.zip",
    "asset": "Bex.Bogg.Serega.Pirat.zip",
    "tag": "hero-sounds",
@@ -6483,6 +6603,16 @@
    "sha256": "29dd0f02dfff7b394f9da818a54932b23b85fc98f877649c6f9a77729d642732",
    "date": 1796400654,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Largo.By.Pirat.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Largo Lag.zip",
+   "asset": "Largo.Lag.zip",
+   "tag": "hero-sounds",
+   "size": 14772129,
+   "sha256": "69c0715841d7acc24c1a789486d08e5f0b9104fed06ba3dc13a6327091cd80d1",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Largo.Lag.zip"
   },
   {
    "category": "hero-sounds",
@@ -6899,6 +7029,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Spirit.Breaker.Beer.zip",
    "date": 1784703279,
    "commit": "f308366c18a7a79db2692d2f4af2b058f306db0b"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Spirit Breaker Byxanter.zip",
+   "asset": "Spirit.Breaker.Byxanter.zip",
+   "tag": "hero-sounds",
+   "size": 1462337,
+   "sha256": "812a052cd5c8304e76a341813c0dbfba2d5682a27b53685cd8d8a586bd3d52dc",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Spirit.Breaker.Byxanter.zip"
   },
   {
    "category": "hero-sounds",
@@ -17176,6 +17316,46 @@
   },
   {
    "category": "heroes",
+   "name": "Princess Luna Mount Princess.zip",
+   "asset": "Princess.Luna.Mount.Princess.zip",
+   "tag": "heroes-4",
+   "size": 2650773,
+   "sha256": "c04617388402ccf7ad452097528097dc8501b03193f4d2d247033c2d216af63c",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Princess.Luna.Mount.Princess.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Princess Luna Mount.zip",
+   "asset": "Princess.Luna.Mount.zip",
+   "tag": "heroes-4",
+   "size": 4426114,
+   "sha256": "f4091e58b161ed29d513ac5d0d1d54e65bcf8e8a75f1fa9411b7dd2ad28042c5",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Princess.Luna.Mount.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Princess Luna Princess.zip",
+   "asset": "Princess.Luna.Princess.zip",
+   "tag": "heroes-4",
+   "size": 2570148,
+   "sha256": "178d2a1330ca4c7b881e68c09cf2ed2947f6e104272aeb5b5bdb68f1653e6223",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Princess.Luna.Princess.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Princess Luna.zip",
+   "asset": "Princess.Luna.zip",
+   "tag": "heroes-4",
+   "size": 4345268,
+   "sha256": "14216ca9e8b7cc2344706189393830573801ceda18a4f0265b4dd131c16813a6",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Princess.Luna.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Princess Naga Siren.zip",
    "asset": "Princess.Naga.Siren.zip",
    "tag": "heroes-2",
@@ -17184,6 +17364,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Princess.Naga.Siren.zip",
    "date": 1790202695,
    "commit": "6ba258a51b3280314ff955f53b9363e6de9c9e61"
+  },
+  {
+   "category": "heroes",
+   "name": "Princess Vice Principal Luna Princess.zip",
+   "asset": "Princess.Vice.Principal.Luna.Princess.zip",
+   "tag": "heroes-4",
+   "size": 4323816,
+   "sha256": "5cdd8125f9a43286429186bec5d8319e62ddcf26c250ae83c86719ef6ce0932d",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Princess.Vice.Principal.Luna.Princess.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Princess Vice Principal Luna.zip",
+   "asset": "Princess.Vice.Principal.Luna.zip",
+   "tag": "heroes-4",
+   "size": 6098577,
+   "sha256": "edc6ab6790bd8eb899f86af16ff92c71b83dd3f6cdf8f6f3713308085e83b844",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Princess.Vice.Principal.Luna.zip"
   },
   {
    "category": "heroes",
@@ -23961,6 +24161,16 @@
   },
   {
    "category": "herofx",
+   "name": "Relocate Timer.zip",
+   "asset": "Relocate.Timer.zip",
+   "tag": "herofx",
+   "size": 18481,
+   "sha256": "06c997904072b189d6c70ad61512f8298dc4de7a7d36483b759f0dfb137f1dcb",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/herofx/Relocate.Timer.zip"
+  },
+  {
+   "category": "herofx",
    "name": "Sniper Ardalan Interdictor.zip",
    "asset": "Sniper.Ardalan.Interdictor.zip",
    "tag": "herofx",
@@ -24383,6 +24593,16 @@
    "sha256": "5e5f9487cd692afd96e8a97f8aabfc0cdc4e1c0db05afe5c82cd184b22a989a6",
    "date": 1796126383,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Twilight.Hud.zip"
+  },
+  {
+   "category": "huds",
+   "name": "Vizor Hud.zip",
+   "asset": "Vizor.Hud.zip",
+   "tag": "huds",
+   "size": 1017693,
+   "sha256": "ffef6d679a21a87896349b4ceb3864ba4d5b27388e55772b72016273b26aa342",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Vizor.Hud.zip"
   },
   {
    "category": "huds",
@@ -27486,6 +27706,16 @@
   },
   {
    "category": "parts",
+   "name": "Black Realistic Minimap.zip",
+   "asset": "Black.Realistic.Minimap.zip",
+   "tag": "parts",
+   "size": 424906,
+   "sha256": "edb4323eddd1d4a6f8a6b78f1469d1c195cfb5f5d6ea9ad59b19c454d8b419eb",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Black.Realistic.Minimap.zip"
+  },
+  {
+   "category": "parts",
    "name": "Black Top Bar 2.zip",
    "asset": "Black.Top.Bar.2.zip",
    "tag": "parts",
@@ -28255,6 +28485,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Windows.Xp.Top.Bar.zip",
    "date": 1790528664,
    "commit": "dfa509ee1b96c5e1ab062f60fea4b8893cc210c3"
+  },
+  {
+   "category": "parts",
+   "name": "Winter Minimap.zip",
+   "asset": "Winter.Minimap.zip",
+   "tag": "parts",
+   "size": 808427,
+   "sha256": "d5b33c5aebf92a747e4aba40aee107b51f38335bc674ee7163431bec2f11436e",
+   "date": 1797318391,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Winter.Minimap.zip"
   },
   {
    "category": "parts",
