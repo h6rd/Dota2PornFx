@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-16T06:50:53+00:00",
+ "generated": "2026-12-16T07:05:12+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 94
+   "count": 95
   },
   {
    "tag": "herofx",
@@ -8680,6 +8680,16 @@
    "sha256": "577a1a63785b3bbf12269a9a8c0ffb523def12f16b2a2e8d2a6cf56569998dee",
    "date": 1797011050,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.Goth.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Bex Bogg Sirius Re Zero.zip",
+   "asset": "Bex.Bogg.Sirius.Re.Zero.zip",
+   "tag": "heroes-4",
+   "size": 87839395,
+   "sha256": "38a23f2bca9ec99685e5ec477a66e78d88e6493a007867bbf8af3736af0dbad4",
+   "date": 1797404667,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.Sirius.Re.Zero.zip"
   },
   {
    "category": "heroes",
