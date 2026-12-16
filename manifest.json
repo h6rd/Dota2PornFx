@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-15T07:06:54+00:00",
+ "generated": "2026-12-16T06:50:53+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 189
+   "count": 198
   },
   {
    "tag": "couriers",
@@ -110,7 +110,7 @@
   {
    "tag": "mega-kill",
    "category": "mega-kill",
-   "count": 50
+   "count": 51
   },
   {
    "tag": "music",
@@ -130,7 +130,7 @@
   {
    "tag": "other",
    "category": "other",
-   "count": 35
+   "count": 36
   },
   {
    "tag": "parts",
@@ -155,7 +155,7 @@
   {
    "tag": "ranks",
    "category": "ranks",
-   "count": 14
+   "count": 15
   },
   {
    "tag": "river",
@@ -175,7 +175,7 @@
   {
    "tag": "sounds",
    "category": "sounds",
-   "count": 40
+   "count": 42
   },
   {
    "tag": "terrains",
@@ -787,6 +787,26 @@
   },
   {
    "category": "backgrounds",
+   "name": "Elfen Lied.zip",
+   "asset": "Elfen.Lied.zip",
+   "tag": "backgrounds",
+   "size": 3396650,
+   "sha256": "71a50fabe5962e30f8e8adaaad70c6cf3f2376c6b64be3f0b9996af0046c2a82",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Elfen.Lied.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Eve.zip",
+   "asset": "Eve.zip",
+   "tag": "backgrounds",
+   "size": 18808161,
+   "sha256": "ca5b4e3c4a30cf24c633e7dd37821004ebe350731689a78d523276e9ecedb386",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Eve.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Everyone Got Banned.zip",
    "asset": "Everyone.Got.Banned.zip",
    "tag": "backgrounds",
@@ -988,6 +1008,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Girl2.zip",
+   "asset": "Girl2.zip",
+   "tag": "backgrounds",
+   "size": 2552952,
+   "sha256": "b3f7606b1102412a4c8890f4fa65d3716be93f39b01cec187c72027f4ba436cd",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Girl2.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Girls.zip",
    "asset": "Girls.zip",
    "tag": "backgrounds",
@@ -1176,6 +1206,16 @@
    "sha256": "b7b5318a27c98ae57aab309c57c87862533fbb424cd422e04bb6020ba76db15c",
    "date": 1797226106,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.Color.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Kaneki Ken.zip",
+   "asset": "Kaneki.Ken.zip",
+   "tag": "backgrounds",
+   "size": 14246377,
+   "sha256": "ba883d39285e958f7bab3ae9d948013d8ceda91576c81ed58eb952e0692c788c",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.Ken.zip"
   },
   {
    "category": "backgrounds",
@@ -1439,9 +1479,9 @@
    "name": "Madaramisanthropy.zip",
    "asset": "Madaramisanthropy.zip",
    "tag": "backgrounds",
-   "size": 37889895,
-   "sha256": "dc697df11dc8d270a7d39953176bef36e62aae8286ab4eeee7ce1b73a2001a36",
-   "date": 1797318391,
+   "size": 15018825,
+   "sha256": "6cc78cd5e772e24c0fc5b72697767262f7ed8b1b6f4e4a98161e91da62693094",
+   "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Madaramisanthropy.zip"
   },
   {
@@ -1591,6 +1631,16 @@
    "sha256": "f1edf55425ef3c7cff1a226c6a61c58d829dbe17130a36395b2d750a5dadb09d",
    "date": 1795501252,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Nailoong.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Nature.zip",
+   "asset": "Nature.zip",
+   "tag": "backgrounds",
+   "size": 15923857,
+   "sha256": "5e85b49d701aa3e1170db65e46566a7e1a24bd3d3807cde3506babfb6ca084a1",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Nature.zip"
   },
   {
    "category": "backgrounds",
@@ -1884,6 +1934,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Satokoandrika.zip",
+   "asset": "Satokoandrika.zip",
+   "tag": "backgrounds",
+   "size": 17001538,
+   "sha256": "f14d00f075155844253bd8980ec0d7fbfcc261b86c060d09854f930eaa3ebf56",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Satokoandrika.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Saya No Uta Cloud.zip",
    "asset": "Saya.No.Uta.Cloud.zip",
    "tag": "backgrounds",
@@ -2047,6 +2107,26 @@
   },
   {
    "category": "backgrounds",
+   "name": "Sssnake V2.zip",
+   "asset": "Sssnake.V2.zip",
+   "tag": "backgrounds",
+   "size": 1928004,
+   "sha256": "3dca82c8145043b6f700151b26a1571219a7102ace53089f6e2347421426308e",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sssnake.V2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Sssnake V3.zip",
+   "asset": "Sssnake.V3.zip",
+   "tag": "backgrounds",
+   "size": 5764240,
+   "sha256": "4d87409a3fbcaf860809271c23252b6418ed7e4b140413dcd6ebbabc3f3c52ce",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sssnake.V3.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Sssnake.zip",
    "asset": "Sssnake.zip",
    "tag": "backgrounds",
@@ -2172,6 +2252,16 @@
    "sha256": "52149940952cf4f9ce76520041291afd7d05dc981333202ba9578a32cd7dd218",
    "date": 1797004033,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tears.In.The.Snow.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "The Coffin.zip",
+   "asset": "The.Coffin.zip",
+   "tag": "backgrounds",
+   "size": 144475,
+   "sha256": "f8d62985f7f9ff54deb5fce94b3a65433aa1523d53a70ec6fa10187b60987ae1",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/The.Coffin.zip"
   },
   {
    "category": "backgrounds",
@@ -26732,6 +26822,16 @@
   },
   {
    "category": "mega-kill",
+   "name": "Mge Status Mega Kill.zip",
+   "asset": "Mge.Status.Mega.Kill.zip",
+   "tag": "mega-kill",
+   "size": 1286041,
+   "sha256": "64842c5f14abaed37ccf3c501c44db8907513481513c84739f29453b0aae224e",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Mge.Status.Mega.Kill.zip"
+  },
+  {
+   "category": "mega-kill",
    "name": "Monkey King.zip",
    "asset": "Monkey.King.zip",
    "tag": "mega-kill",
@@ -27400,6 +27500,16 @@
   },
   {
    "category": "other",
+   "name": "Logo Banda Of The Cat Wife.zip",
+   "asset": "Logo.Banda.Of.The.Cat.Wife.zip",
+   "tag": "other",
+   "size": 813441,
+   "sha256": "85e14fa399a2a1ddb3a4cde4dfcf62afa95ebf9b8780ea7af001f2ff205f788b",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Logo.Banda.Of.The.Cat.Wife.zip"
+  },
+  {
+   "category": "other",
    "name": "Milky Pink Click.zip",
    "asset": "Milky.Pink.Click.zip",
    "tag": "other",
@@ -27881,9 +27991,9 @@
    "name": "Grey Play Button.zip",
    "asset": "Grey.Play.Button.zip",
    "tag": "parts",
-   "size": 15781,
-   "sha256": "bc5a9c78c336f4b18e5154ab4bed65379b5dafb705a639a19573270c530b1319",
-   "date": 1796303807,
+   "size": 15440,
+   "sha256": "8fecf36609032b76e9693bf54866767b3ba3e9bef7ffa90b2cc112ec5a76bd2c",
+   "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Grey.Play.Button.zip"
   },
   {
@@ -28138,9 +28248,9 @@
    "name": "Pink Play Button.zip",
    "asset": "Pink.Play.Button.zip",
    "tag": "parts",
-   "size": 15765,
-   "sha256": "ed940f00a909cbc797e1e399eb5589baa8e1475bf286ece1863e1c0c225650b8",
-   "date": 1796303782,
+   "size": 15417,
+   "sha256": "570f4fc11c6f1c3b79a6425964c264c1caf2a2bd53aec07f4b812b3337c0047d",
+   "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Pink.Play.Button.zip"
   },
   {
@@ -28199,9 +28309,9 @@
    "name": "Purple Play Button.zip",
    "asset": "Purple.Play.Button.zip",
    "tag": "parts",
-   "size": 15738,
-   "sha256": "015afdab256ceada7176e4cb5db5762bd2a6618f33613df7f917aa2f1ce64163",
-   "date": 1796303895,
+   "size": 15397,
+   "sha256": "c5498530574e5c8859b484bb42e933f59eef6e952b8a05e96a872c8235b86c57",
+   "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Purple.Play.Button.zip"
   },
   {
@@ -28296,9 +28406,9 @@
    "name": "Sky Play Button.zip",
    "asset": "Sky.Play.Button.zip",
    "tag": "parts",
-   "size": 31390,
-   "sha256": "93d806235d0edef03fb7d1f8b6daf5593cb391d3680017c423b5bb397408b43c",
-   "date": 1796303927,
+   "size": 30872,
+   "sha256": "fba3d31a179ce4ac30f531ff9e49084c030d3f539634068ae23403279ec25c39",
+   "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Sky.Play.Button.zip"
   },
   {
@@ -29012,6 +29122,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/ranks/Slates.of.the.Damned.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "ranks",
+   "name": "Tiktok Comment Medals.zip",
+   "asset": "Tiktok.Comment.Medals.zip",
+   "tag": "ranks",
+   "size": 1035468,
+   "sha256": "c5f56c71dcb3f14d6c8ca195a22b14dcfd983ad87752d4d9542186d79a4fcae7",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/ranks/Tiktok.Comment.Medals.zip"
   },
   {
    "category": "ranks",
@@ -29824,6 +29944,16 @@
   },
   {
    "category": "sounds",
+   "name": "Beer Sounds.zip",
+   "asset": "Beer.Sounds.zip",
+   "tag": "sounds",
+   "size": 6186952,
+   "sha256": "30e32b294de795def5a33ee383087f6051e38540de359205e3ee0ac9315dd455",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Beer.Sounds.zip"
+  },
+  {
+   "category": "sounds",
    "name": "Dagon Awp From Cs 1.6.zip",
    "asset": "Dagon.Awp.From.Cs.1.6.zip",
    "tag": "sounds",
@@ -30027,6 +30157,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/ReZero.Subaru.Phone.Horn.zip",
    "date": 1780816909,
    "commit": "537c343d41b08439f0d4bb5eb78638be72816ab5"
+  },
+  {
+   "category": "sounds",
+   "name": "Roshan Ryk Zverya Bogdana.zip",
+   "asset": "Roshan.Ryk.Zverya.Bogdana.zip",
+   "tag": "sounds",
+   "size": 243891,
+   "sha256": "2e0b7f9eded9f0bb9e8093b5fa995775068133c61de4448f11620f90d3280321",
+   "date": 1797403831,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Roshan.Ryk.Zverya.Bogdana.zip"
   },
   {
    "category": "sounds",
