@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-16T07:23:34+00:00",
+ "generated": "2026-12-17T09:04:21+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 198
+   "count": 201
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 104
+   "count": 108
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 95
+   "count": 97
   },
   {
    "tag": "herofx",
@@ -622,6 +622,36 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Cat.Under.Rain.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Cineris Somnia 2.zip",
+   "asset": "Cineris.Somnia.2.zip",
+   "tag": "backgrounds",
+   "size": 6927732,
+   "sha256": "b63e0f8bd534a37f75ce01fd7c71fc74d305ab0f525830a582b6fc7a6172ad7e",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Cineris.Somnia.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Cineris Somnia 3.zip",
+   "asset": "Cineris.Somnia.3.zip",
+   "tag": "backgrounds",
+   "size": 17183066,
+   "sha256": "e75274a86fdf8d9298c5a2fa7e00c3f89461cf7ff3f179f3d57f470d21020bb5",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Cineris.Somnia.3.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Cineris Somnia.zip",
+   "asset": "Cineris.Somnia.zip",
+   "tag": "backgrounds",
+   "size": 16989808,
+   "sha256": "255798ffcdde263df16a0483764c8924035f56f35c9e4d64f34708d08050135d",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Cineris.Somnia.zip"
   },
   {
    "category": "backgrounds",
@@ -6412,9 +6442,9 @@
    "name": "Bex Bogg Box.zip",
    "asset": "Bex.Bogg.Box.zip",
    "tag": "hero-sounds",
-   "size": 1800918,
-   "sha256": "d19470bb7e30548b1dc5865bbe892381d00f4550bd0612c441d4113ca5e85dd2",
-   "date": 1797318391,
+   "size": 338561,
+   "sha256": "ce9a1bf71264d89cd4bb31d01122d30bd931711af5b64be37873cdba7963c092",
+   "date": 1797498245,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bex.Bogg.Box.zip"
   },
   {
@@ -6499,6 +6529,16 @@
    "sha256": "834057b9783c04098215c9d9ca703bffec98288749d341576cf30374332b2afa",
    "date": 1797226106,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Crystal.Maiden.Fallen.Nighers.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Dark Willow Fanat Vocaloidov.zip",
+   "asset": "Dark.Willow.Fanat.Vocaloidov.zip",
+   "tag": "hero-sounds",
+   "size": 3006376,
+   "sha256": "9153505658c3970292e32da7ab46e18e103721d9b7c7523d319006ae4ae90fdb",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Dark.Willow.Fanat.Vocaloidov.zip"
   },
   {
    "category": "hero-sounds",
@@ -6778,6 +6818,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Magnus.Collapse.Rp.zip",
    "date": 1792764215,
    "commit": "03a0e2ad5e216fb920d92f5e38c6cf48677d6047"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Marci Jotaro.zip",
+   "asset": "Marci.Jotaro.zip",
+   "tag": "hero-sounds",
+   "size": 3108102,
+   "sha256": "9c3eae50ee6afb5d59861b6c3e1255e6697fcd7354054a0af22f62eab896ee73",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Marci.Jotaro.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Mars Gladiator.zip",
+   "asset": "Mars.Gladiator.zip",
+   "tag": "hero-sounds",
+   "size": 1681907,
+   "sha256": "4d0117871ec98de86d99922bcc43fd920f7db6c3c4471e6c0eade53f476416ea",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Mars.Gladiator.zip"
   },
   {
    "category": "hero-sounds",
@@ -7172,6 +7232,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Techies.Chance.Allahu.Akbar.zip",
    "date": 1792151800,
    "commit": "4ee1cd716642148f38e0c2144e781659441e3ed2"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Techies Fart.zip",
+   "asset": "Techies.Fart.zip",
+   "tag": "hero-sounds",
+   "size": 1655815,
+   "sha256": "3c6fcd1632a2e79e8bd2fa3ca4f37d82ad4085a5066de47017b88a8530fe0a94",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Techies.Fart.zip"
   },
   {
    "category": "hero-sounds",
@@ -13430,6 +13500,16 @@
   },
   {
    "category": "heroes",
+   "name": "Keeper Of The Light Kinetic Gem.zip",
+   "asset": "Keeper.Of.The.Light.Kinetic.Gem.zip",
+   "tag": "heroes-4",
+   "size": 3008153,
+   "sha256": "dab8542396763af505cbdb683423c4f5da89fa3493a3f60ccd20df40ccbd4947",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Keeper.Of.The.Light.Kinetic.Gem.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Keeper of the Light Professor Lucien Brightmoor.zip",
    "asset": "Keeper.of.the.Light.Professor.Lucien.Brightmoor.zip",
    "tag": "heroes-3",
@@ -13914,6 +13994,16 @@
    "sha256": "5f76db5bff95122e6f493f94dd16ac2ba19258734ee9c054e962993248a0e9ed",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Legion.Commander.Satanic.Dualist.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Legion Commander Skin.zip",
+   "asset": "Legion.Commander.Skin.zip",
+   "tag": "heroes-4",
+   "size": 2370007,
+   "sha256": "77038af8745a4e73fe91d5bbc42a865f6d95e986a2aefa25b0126512d9eff171",
+   "date": 1797498245,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Legion.Commander.Skin.zip"
   },
   {
    "category": "heroes",
@@ -27913,9 +28003,9 @@
    "name": "Cursed Play Button.zip",
    "asset": "Cursed.Play.Button.zip",
    "tag": "parts",
-   "size": 27688,
-   "sha256": "210cebc4ada4c3df3156a673aad73abba2820e72705439898e936ecb7ae16527",
-   "date": 1796303910,
+   "size": 27120,
+   "sha256": "3397bad787b03983e121fc9f6a8d8d8a8c19d4ec6294bc36e86a4258948254d6",
+   "date": 1797498245,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Cursed.Play.Button.zip"
   },
   {
@@ -28578,9 +28668,9 @@
    "name": "White Play Button.zip",
    "asset": "White.Play.Button.zip",
    "tag": "parts",
-   "size": 15759,
-   "sha256": "d40cb5037a6ffbcf3f94e0b76104d0738f382cf98f27dff953b22915b1dbccb2",
-   "date": 1796303944,
+   "size": 15395,
+   "sha256": "b8d99e942bb97e69b4749c326d05f2456a1cac4bb1ef343837201d2db7b5c70c",
+   "date": 1797498245,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/White.Play.Button.zip"
   },
   {
