@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-19T08:48:12+00:00",
+ "generated": "2026-12-19T09:54:23+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 201
+   "count": 216
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 110
+   "count": 111
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 97
+   "count": 100
   },
   {
    "tag": "herofx",
@@ -431,6 +431,56 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 10.zip",
+   "asset": "Ambient.10.zip",
+   "tag": "backgrounds",
+   "size": 19390125,
+   "sha256": "3c5a8402228411a9af749c039189fbd11532110f30dbced37665b2e599602ff5",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.10.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 8.zip",
+   "asset": "Ambient.8.zip",
+   "tag": "backgrounds",
+   "size": 10790286,
+   "sha256": "a0dc5769da7855f0eb98715e47355d3c5f7bfc4bbf445bee8747b4ed3443bfeb",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.8.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 9.zip",
+   "asset": "Ambient.9.zip",
+   "tag": "backgrounds",
+   "size": 12365990,
+   "sha256": "6ac133c42cd8ad8d5d5f1d0c2ad8649fa168df16c187f5c8b033ba0d2dfecf5c",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.9.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient1.zip",
+   "asset": "Ambient1.zip",
+   "tag": "backgrounds",
+   "size": 13615819,
+   "sha256": "c40fcd78943f28957e3b2cc3b95e45fb47ac2dfab7a3f18e620acc09e2a46ea5",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient1.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient2.zip",
+   "asset": "Ambient2.zip",
+   "tag": "backgrounds",
+   "size": 13036358,
+   "sha256": "cc19d8ba70416348c5019952fbf519edbba32d77a68d7409c215bd6f1bc0553c",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient2.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Amor Endscreen.zip",
    "asset": "Amor.Endscreen.zip",
    "tag": "backgrounds",
@@ -548,6 +598,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Blood-C.zip",
+   "asset": "Blood-C.zip",
+   "tag": "backgrounds",
+   "size": 6360158,
+   "sha256": "6c9b3c45958daa01b94717fb52a7d1e627b2d032ff8fddc8f94647d15dc6109b",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Blood-C.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Blossom Rem.zip",
    "asset": "Blossom.Rem.zip",
    "tag": "backgrounds",
@@ -589,6 +649,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Blue.Archive.Hina.Summer.zip",
    "date": 1792860890,
    "commit": "1d674f50ae26267f9dc9889b1dad4c7eb19dfe38"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Bonfire.zip",
+   "asset": "Bonfire.zip",
+   "tag": "backgrounds",
+   "size": 17680735,
+   "sha256": "8b97c771dbcc602aa99cfedf5e8ef47ee290f0400d316eb88eb7f93d3f4628c3",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Bonfire.zip"
   },
   {
    "category": "backgrounds",
@@ -993,6 +1063,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Garden.of.Quiet.Days.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ghost Of Yotei.zip",
+   "asset": "Ghost.Of.Yotei.zip",
+   "tag": "backgrounds",
+   "size": 20120872,
+   "sha256": "9cb214ca2f338389139fdcaa3ed268126337076a7921a90fdb17430b76e28b42",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ghost.Of.Yotei.zip"
   },
   {
    "category": "backgrounds",
@@ -1452,6 +1532,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ll D V2.zip",
+   "asset": "Ll.D.V2.zip",
+   "tag": "backgrounds",
+   "size": 8528841,
+   "sha256": "e6c746a78c344a9173456c7a4a1ca323b040dd100acd02f592e84106e8ffe772",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ll.D.V2.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Lone Tree Meadow.zip",
    "asset": "Lone.Tree.Meadow.zip",
    "tag": "backgrounds",
@@ -1482,6 +1572,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Lunar.Tears.Flowers.zip",
    "date": 1793862465,
    "commit": "035f9691b4fd45d2346c453427864657b8d0ea6b"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Lycoris White.zip",
+   "asset": "Lycoris.White.zip",
+   "tag": "backgrounds",
+   "size": 11778149,
+   "sha256": "2f6e1c7e623faad855324f5cedabcc01174c98de6cbd6cc69b9e113036b67edd",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Lycoris.White.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Lycoris.zip",
+   "asset": "Lycoris.zip",
+   "tag": "backgrounds",
+   "size": 13728347,
+   "sha256": "c16fdf18177a418bc5186a4a4d3013528e603b2070d8d0741019fe956663a325",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Lycoris.zip"
   },
   {
    "category": "backgrounds",
@@ -1946,10 +2056,20 @@
    "name": "Sakura Falls.zip",
    "asset": "Sakura.Falls.zip",
    "tag": "backgrounds",
-   "size": 29074835,
-   "sha256": "53255aa55f37ca31180fe17485ed9f317f73f899f22ab5f56f35f565fbdbfe94",
-   "date": 1797318391,
+   "size": 19964554,
+   "sha256": "1c228c3ccec301bdac2800a611ae582c67d563eb9d867bc5ac827a4a74466151",
+   "date": 1797674044,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sakura.Falls.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Sakura Tree.zip",
+   "asset": "Sakura.Tree.zip",
+   "tag": "backgrounds",
+   "size": 18302221,
+   "sha256": "3afd2956db719619dd9c777e27c1f124e34115f7dc7598c055dc728069826b51",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Sakura.Tree.zip"
   },
   {
    "category": "backgrounds",
@@ -2134,6 +2254,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Spectaclcore.Blue.Girl.zip",
    "date": 1792286060,
    "commit": "0689d9468fba3a00bc1c06025562bd5efd9dea23"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Spirit Tree 2.zip",
+   "asset": "Spirit.Tree.2.zip",
+   "tag": "backgrounds",
+   "size": 19120720,
+   "sha256": "7ed471247414431b3ae4a9952de1002e5ad1f12b21f74f7e0e5c9fe537bfaa83",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Spirit.Tree.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Spirit Tree.zip",
+   "asset": "Spirit.Tree.zip",
+   "tag": "backgrounds",
+   "size": 19497559,
+   "sha256": "79293e0c9ad744ef23fd3e614cf9424095fa102a73ea135d7d334c6a675ae79b",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Spirit.Tree.zip"
   },
   {
    "category": "backgrounds",
@@ -2377,6 +2517,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Windranger.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Winter Forest V2.zip",
+   "asset": "Winter.Forest.V2.zip",
+   "tag": "backgrounds",
+   "size": 15137095,
+   "sha256": "6495d5dcf39fe510dff35a71fc3e4ca0ac0eee46a26f72e34a85969e37b83dce",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Winter.Forest.V2.zip"
   },
   {
    "category": "backgrounds",
@@ -6459,6 +6609,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Bexbogg Where Is.zip",
+   "asset": "Bexbogg.Where.Is.zip",
+   "tag": "hero-sounds",
+   "size": 6575690,
+   "sha256": "ad6eeb4884dfefbaf55d1f19700879a521f633a88c292b7ae369b2ba849f66ef",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bexbogg.Where.Is.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Bloodseeker Ult Ttfd Twice.zip",
    "asset": "Bloodseeker.Ult.Ttfd.Twice.zip",
    "tag": "hero-sounds",
@@ -10003,6 +10163,16 @@
   },
   {
    "category": "heroes",
+   "name": "Cosmic Tinker And Immortal.zip",
+   "asset": "Cosmic.Tinker.And.Immortal.zip",
+   "tag": "heroes-4",
+   "size": 4649745,
+   "sha256": "d9296f8fb8012ad834bd940c21451cf93b64a80dd080d6cb32f4c3bdba64927a",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Cosmic.Tinker.And.Immortal.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Cosmic Tinker.zip",
    "asset": "Cosmic.Tinker.zip",
    "tag": "heroes-1",
@@ -12442,6 +12612,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Hoodwink.Tomokan.Footsoldier.zip",
    "date": 1772755574,
    "commit": "12bd65de286392a3cfd7f78cd849059d083edb53"
+  },
+  {
+   "category": "heroes",
+   "name": "Hoodwink Zxc.zip",
+   "asset": "Hoodwink.Zxc.zip",
+   "tag": "heroes-4",
+   "size": 10470977,
+   "sha256": "68f894672ae1be51987d2990d83873c106286339f7699755a8badf7b7dd0be2d",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Hoodwink.Zxc.zip"
   },
   {
    "category": "heroes",
@@ -20343,6 +20523,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Sven.Yatogami.Tohka.zip",
    "date": 1767093656,
    "commit": "cc202d755cc2ed963f00cb0f04388dd06036c196"
+  },
+  {
+   "category": "heroes",
+   "name": "Tanjiro Kez.zip",
+   "asset": "Tanjiro.Kez.zip",
+   "tag": "heroes-4",
+   "size": 4006789,
+   "sha256": "284da085aba076a9d703d411077f338d47d4cfebd5f842f73dccfe8ab31907dd",
+   "date": 1797674044,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Tanjiro.Kez.zip"
   },
   {
    "category": "heroes",
