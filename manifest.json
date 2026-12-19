@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-17T09:04:21+00:00",
+ "generated": "2026-12-19T08:48:12+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 108
+   "count": 110
   },
   {
    "tag": "heroes-1",
@@ -6980,6 +6980,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Ringmaster Prosti Ya Siyau.zip",
+   "asset": "Ringmaster.Prosti.Ya.Siyau.zip",
+   "tag": "hero-sounds",
+   "size": 831041,
+   "sha256": "453655713a7b1d27de6b31c41e927d38727b440c8f423d2a059cf16a881b8602",
+   "date": 1797670085,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Ringmaster.Prosti.Ya.Siyau.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Rubick Arcana Ru.zip",
    "asset": "Rubick.Arcana.Ru.zip",
    "tag": "hero-sounds",
@@ -7285,6 +7295,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Tinker.Taunt.92.zip",
    "date": 1793129686,
    "commit": "9233af8dcc48725bf6da8b8dfcc456ec26fb84a2"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Troll Warlord Ded Oret.zip",
+   "asset": "Troll.Warlord.Ded.Oret.zip",
+   "tag": "hero-sounds",
+   "size": 1712102,
+   "sha256": "974bbe3a3ce4241759cd947113316549c90554a3c9c39e6e90d1cea64b651e90",
+   "date": 1797670085,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Troll.Warlord.Ded.Oret.zip"
   },
   {
    "category": "hero-sounds",
@@ -28242,9 +28262,9 @@
    "name": "Material You Interface.zip",
    "asset": "Material.You.Interface.zip",
    "tag": "parts",
-   "size": 1194363,
-   "sha256": "f0d1887a1a0b44747ef2e517024d90e2e1efd699513cf562231f8a0613fcd4cb",
-   "date": 1796400654,
+   "size": 1187506,
+   "sha256": "f9f1bc14fd1ed553124e88336f2edc037a5e59405640086308e27fb6ae00cbdd",
+   "date": 1797670085,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/parts/Material.You.Interface.zip"
   },
   {
