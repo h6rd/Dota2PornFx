@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-21T08:50:58+00:00",
+ "generated": "2026-12-21T19:11:06+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 244
+   "count": 247
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 113
+   "count": 121
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 102
+   "count": 105
   },
   {
    "tag": "herofx",
@@ -95,7 +95,7 @@
   {
    "tag": "huds",
    "category": "huds",
-   "count": 37
+   "count": 39
   },
   {
    "tag": "item-effects",
@@ -130,7 +130,7 @@
   {
    "tag": "other",
    "category": "other",
-   "count": 37
+   "count": 38
   },
   {
    "tag": "parts",
@@ -441,6 +441,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 3.zip",
+   "asset": "Ambient.3.zip",
+   "tag": "backgrounds",
+   "size": 18545658,
+   "sha256": "1b7754d0add29914055eef87d9181d61ff4d86b6385354936740417eda61fab9",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.3.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 5.zip",
    "asset": "Ambient.5.zip",
    "tag": "backgrounds",
@@ -710,6 +720,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Brewmaster.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Brooklyn Bridge.zip",
+   "asset": "Brooklyn.Bridge.zip",
+   "tag": "backgrounds",
+   "size": 17693441,
+   "sha256": "2b54c4f42addff194fd3dfdaf2b4d807b8e2df02b60828e10656191aac87d3c1",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Brooklyn.Bridge.zip"
   },
   {
    "category": "backgrounds",
@@ -1330,6 +1350,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ichigo.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Idk Cathedral.zip",
+   "asset": "Idk.Cathedral.zip",
+   "tag": "backgrounds",
+   "size": 18132775,
+   "sha256": "92d33f3e458087f251617300a82cba239cc26f19b26b825e498dfe258ed3fee8",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Idk.Cathedral.zip"
   },
   {
    "category": "backgrounds",
@@ -6720,6 +6750,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Alchemist Leavemsg.zip",
+   "asset": "Alchemist.Leavemsg.zip",
+   "tag": "hero-sounds",
+   "size": 2532358,
+   "sha256": "64b297b2d8c9eef06b1db7d89ebe68f907fc67d45e7cb085785ecc554386273d",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Alchemist.Leavemsg.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Anti Mage Serega Chapalov.zip",
    "asset": "Anti.Mage.Serega.Chapalov.zip",
    "tag": "hero-sounds",
@@ -7068,6 +7108,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Enigma Black Hole Sun.zip",
+   "asset": "Enigma.Black.Hole.Sun.zip",
+   "tag": "hero-sounds",
+   "size": 1796181,
+   "sha256": "39ffd50e79aedf648f7c9e3a928e15f67d2330d17a593f98a4aba5890f96eb23",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Enigma.Black.Hole.Sun.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Enigma Blackhole Codered.zip",
    "asset": "Enigma.Blackhole.Codered.zip",
    "tag": "hero-sounds",
@@ -7085,6 +7135,16 @@
    "sha256": "49113f35cd5255c1210cd7c19c3023696b0a8a589d5a4995b4d9d6443027ef29",
    "date": 1796168815,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Faceless.Void.Dioo.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Gyrocopter Hoi4 German Voices.zip",
+   "asset": "Gyrocopter.Hoi4.German.Voices.zip",
+   "tag": "hero-sounds",
+   "size": 6900638,
+   "sha256": "f81cdc7a81906512255cb987096b4099e2ea48106a4f42467e7f6de35f62b63c",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Gyrocopter.Hoi4.German.Voices.zip"
   },
   {
    "category": "hero-sounds",
@@ -7599,6 +7659,26 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Silencer 3 Skill Stariy Bog.zip",
+   "asset": "Silencer.3.Skill.Stariy.Bog.zip",
+   "tag": "hero-sounds",
+   "size": 474969,
+   "sha256": "f7c544fb4e3195ee7602761b9de671ecaebb04d7061d3ff52b549505d783ceac",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Silencer.3.Skill.Stariy.Bog.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Silencer Ishy Devyshky Ult.zip",
+   "asset": "Silencer.Ishy.Devyshky.Ult.zip",
+   "tag": "hero-sounds",
+   "size": 589106,
+   "sha256": "56b352ac7a6ea17d49614b054ed6204f98f4b5b26acb395f09d8ce2392bfbe06",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Silencer.Ishy.Devyshky.Ult.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Sniper Assasinate Dravaya.zip",
    "asset": "Sniper.Assasinate.Dravaya.zip",
    "tag": "hero-sounds",
@@ -7606,6 +7686,16 @@
    "sha256": "ad8d051378269840b098b2f077d670e8a97b84575c9261161a9054620259657d",
    "date": 1795821008,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Sniper.Assasinate.Dravaya.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Sniper Sistema Poiska Pido.zip",
+   "asset": "Sniper.Sistema.Poiska.Pido.zip",
+   "tag": "hero-sounds",
+   "size": 316597,
+   "sha256": "a5af7bac9cb3e91108f9d31041c41dd8c3bc42c4786ef10c285c00dc6512480f",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Sniper.Sistema.Poiska.Pido.zip"
   },
   {
    "category": "hero-sounds",
@@ -7662,6 +7752,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Storm Spirit Sound Pack.zip",
+   "asset": "Storm.Spirit.Sound.Pack.zip",
+   "tag": "hero-sounds",
+   "size": 2192986,
+   "sha256": "a94ddda5c71b9124c3f67efd215ab09c32dd2742c17832239635e4a4454f7192",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Storm.Spirit.Sound.Pack.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Sven Already Red.zip",
    "asset": "Sven.Already.Red.zip",
    "tag": "hero-sounds",
@@ -7680,6 +7780,16 @@
    "sha256": "bf69a21e20dfc567d915c7951fd66aa77274d86ce49fb2ed7b6d7df3c790d4ba",
    "date": 1796429301,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Sven.Automaton.Ru.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Sven Mellstroy.zip",
+   "asset": "Sven.Mellstroy.zip",
+   "tag": "hero-sounds",
+   "size": 1169445,
+   "sha256": "309325f9a76db27ec5c7789f3a3eae7823ae5f4b936c56a7dfeecd5241f1fcff",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Sven.Mellstroy.zip"
   },
   {
    "category": "hero-sounds",
@@ -18828,6 +18938,16 @@
   },
   {
    "category": "heroes",
+   "name": "Razor Arima Kisho.zip",
+   "asset": "Razor.Arima.Kisho.zip",
+   "tag": "heroes-4",
+   "size": 18648481,
+   "sha256": "857e2b76c06f7e984632d0252b2aa52a6e5b725f9bfd7f3db945e22ba31b6da5",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Razor.Arima.Kisho.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Razor Iron Martyr.zip",
    "asset": "Razor.Iron.Martyr.zip",
    "tag": "heroes-3",
@@ -19346,8 +19466,8 @@
    "asset": "Shadow.Demon.Devil.Shaman.zip",
    "tag": "heroes-4",
    "size": 3668949,
-   "sha256": "cffda06fed35475b6dd826b1d37ee35028d5f10c8154474803019c40ad745915",
-   "date": 1797762246,
+   "sha256": "6c088ab6b77dc8f62c55967f20f337196ee12515ee5fd7baa98b037645891d69",
+   "date": 1797880256,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Shadow.Demon.Devil.Shaman.zip"
   },
   {
@@ -20469,6 +20589,16 @@
    "sha256": "12f3c791761253a179588d8af4929b17cf8723b606a3a6dbd022ba2fe535ae0f",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Spirit.Breaker.Reality.Piercer.2.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Spirit Breaker Zhiguli.zip",
+   "asset": "Spirit.Breaker.Zhiguli.zip",
+   "tag": "heroes-4",
+   "size": 5494204,
+   "sha256": "eb785d35d6eb1bda9f7fd8a02ac239cb99514134de70727750bab494270be297",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Spirit.Breaker.Zhiguli.zip"
   },
   {
    "category": "heroes",
@@ -22771,6 +22901,16 @@
    "sha256": "0f7c7abc18eccc15cc88e02b0cf74c534a219429579b60983180720b804223f6",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Void.Spirit.Dragon.Soul.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Void Spirit Ghoul.zip",
+   "asset": "Void.Spirit.Ghoul.zip",
+   "tag": "heroes-4",
+   "size": 769643,
+   "sha256": "f56831fbca7b7a141a5d739480a543b9f86d150c27553d8f6452e66779058eb9",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Void.Spirit.Ghoul.zip"
   },
   {
    "category": "heroes",
@@ -25200,6 +25340,16 @@
   },
   {
    "category": "huds",
+   "name": "Monster Energy Hud.zip",
+   "asset": "Monster.Energy.Hud.zip",
+   "tag": "huds",
+   "size": 3153115,
+   "sha256": "9b673463def5677abb848bf8dd8fb7cb2784c0e12de1ab182b0efe63cc74358d",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Monster.Energy.Hud.zip"
+  },
+  {
+   "category": "huds",
    "name": "Noir Rose Hud.zip",
    "asset": "Noir.Rose.Hud.zip",
    "tag": "huds",
@@ -25332,6 +25482,16 @@
    "sha256": "840597b02068ef298db22e8db9aa978f3c23737ebb66f3544246e640685333d2",
    "date": 1796126441,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Void.Hud.zip"
+  },
+  {
+   "category": "huds",
+   "name": "White Candy Hud.zip",
+   "asset": "White.Candy.Hud.zip",
+   "tag": "huds",
+   "size": 2752185,
+   "sha256": "d31e852ef2a7b5a5951d6ed6155fdfa0f77c5409ba12559fbfad05e17431e4bd",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/White.Candy.Hud.zip"
   },
   {
    "category": "huds",
@@ -28383,6 +28543,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Techies.Minimap-Hero.Mine.Icon.zip",
    "date": 1790818573,
    "commit": "47054deb747d23b2ef090905c454a3dcb1267a5c"
+  },
+  {
+   "category": "other",
+   "name": "Tiers Koma.zip",
+   "asset": "Tiers.Koma.zip",
+   "tag": "other",
+   "size": 46179,
+   "sha256": "cbfe24908b0e54be27f80d9c08006813f82129ce3785692e993ff56ad885d0e4",
+   "date": 1797880241,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Tiers.Koma.zip"
   },
   {
    "category": "other",
