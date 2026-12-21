@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-21T08:47:44+00:00",
+ "generated": "2026-12-21T08:50:58+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -115,7 +115,7 @@
   {
    "tag": "music",
    "category": "music",
-   "count": 24
+   "count": 25
   },
   {
    "tag": "neutral-creeps",
@@ -27806,6 +27806,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/music/JJ.Lin.Timekeeper.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "music",
+   "name": "LImbus Music Pack.zip",
+   "asset": "LImbus.Music.Pack.zip",
+   "tag": "music",
+   "size": 90872098,
+   "sha256": "046b6992bf9b99f68db1fdfdd4be34573f7f2cd1b8d9f2461b069279a3fec63a",
+   "date": 1797843030,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/music/LImbus.Music.Pack.zip"
   },
   {
    "category": "music",
