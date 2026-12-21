@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-21T19:11:06+00:00",
+ "generated": "2026-12-21T19:16:42+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 105
+   "count": 106
   },
   {
    "tag": "herofx",
@@ -13425,6 +13425,16 @@
    "date": 1794708399,
    "commit": "ff6bd9f90d1e74fd2936cc0120659a7376c37e3d",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Inbossik.Invoker.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Invoker Adidas Red.zip",
+   "asset": "Invoker.Adidas.Red.zip",
+   "tag": "heroes-4",
+   "size": 346032,
+   "sha256": "e45e9d8fcd23f38cc72dfd47c812bb954f5bb8db2d88d34615e668ccc4d9b636",
+   "date": 1797880594,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Invoker.Adidas.Red.zip"
   },
   {
    "category": "heroes",
