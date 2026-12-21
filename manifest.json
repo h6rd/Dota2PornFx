@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-21T08:45:28+00:00",
+ "generated": "2026-12-21T08:47:44+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 101
+   "count": 102
   },
   {
    "tag": "herofx",
@@ -24709,6 +24709,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Zeus.Arcana.zip",
    "date": 1780143296,
    "commit": "b53567c025b34f1faed824779ffbd6e3e641be65"
+  },
+  {
+   "category": "heroes",
+   "name": "Zeus Electro.zip",
+   "asset": "Zeus.Electro.zip",
+   "tag": "heroes-4",
+   "size": 11347185,
+   "sha256": "ad4cb95eb1aa0f0c58f07ddf0e4967fe5603131c361ff7d0d082998ed43582c6",
+   "date": 1797842850,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Zeus.Electro.zip"
   },
   {
    "category": "heroes",
