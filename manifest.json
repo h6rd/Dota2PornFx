@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-20T10:24:41+00:00",
+ "generated": "2026-12-21T08:45:28+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -130,7 +130,7 @@
   {
    "tag": "other",
    "category": "other",
-   "count": 36
+   "count": 37
   },
   {
    "tag": "parts",
@@ -28037,6 +28037,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/All.Grandmasters.zip",
    "date": 1792947904,
    "commit": "6eb0c7c6706fe9251cf51e53a466b82a5897ebd8"
+  },
+  {
+   "category": "other",
+   "name": "Any Hero Dotaplus Phrases.zip",
+   "asset": "Any.Hero.Dotaplus.Phrases.zip",
+   "tag": "other",
+   "size": 102688,
+   "sha256": "cb88da3476791cf22b094cbccdf0985c472003fea1548862b270c8faf1a47adb",
+   "date": 1797842720,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Any.Hero.Dotaplus.Phrases.zip"
   },
   {
    "category": "other",
