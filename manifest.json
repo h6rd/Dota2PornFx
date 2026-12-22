@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-21T19:16:42+00:00",
+ "generated": "2026-12-22T13:00:52+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 247
+   "count": 257
   },
   {
    "tag": "couriers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 106
+   "count": 108
   },
   {
    "tag": "herofx",
@@ -441,6 +441,26 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 11.zip",
+   "asset": "Ambient.11.zip",
+   "tag": "backgrounds",
+   "size": 3924000,
+   "sha256": "a17859cd562608ff72730965e03511e3eca7e7e3320215d83b471d9c5bdc4b8d",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.11.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 23.zip",
+   "asset": "Ambient.23.zip",
+   "tag": "backgrounds",
+   "size": 19985188,
+   "sha256": "f76b6de3365a667801caea30ce9354ba83572b74ec0abbc0d422ef8f8dbaf01a",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.23.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 3.zip",
    "asset": "Ambient.3.zip",
    "tag": "backgrounds",
@@ -448,6 +468,16 @@
    "sha256": "1b7754d0add29914055eef87d9181d61ff4d86b6385354936740417eda61fab9",
    "date": 1797880241,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.3.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 4.zip",
+   "asset": "Ambient.4.zip",
+   "tag": "backgrounds",
+   "size": 17924205,
+   "sha256": "0e5d78571cce328ba7a201739d4d3943e1620a60da3f7b699ee92f481345bc2f",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.4.zip"
   },
   {
    "category": "backgrounds",
@@ -498,6 +528,16 @@
    "sha256": "6ac133c42cd8ad8d5d5f1d0c2ad8649fa168df16c187f5c8b033ba0d2dfecf5c",
    "date": 1797674044,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.9.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient.zip",
+   "asset": "Ambient.zip",
+   "tag": "backgrounds",
+   "size": 19320427,
+   "sha256": "cf35dc5afed220811602ad4e7592e6ee1b417bcb21d2a4fc1503edc6eb1fa58e",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.zip"
   },
   {
    "category": "backgrounds",
@@ -572,6 +612,16 @@
    "date": 1795162294,
    "commit": "e385522091c89de83aff557764e5f5868900ba3c",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Arc.Wardenv2.Dota.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ash Blossom Katana.zip",
+   "asset": "Ash.Blossom.Katana.zip",
+   "tag": "backgrounds",
+   "size": 25928340,
+   "sha256": "c7ea5682c4128f76d5f35238ac689540c9316b1abc9eda3d35041dc3c5e51342",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ash.Blossom.Katana.zip"
   },
   {
    "category": "backgrounds",
@@ -762,6 +812,26 @@
    "sha256": "1f74c9bace0bbc1e8902dee645ca0a23cdbdeb3699c29c3ee2a18e29a27f5b0e",
    "date": 1797762246,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Cc.Code.Geass.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Chrome Crown.zip",
+   "asset": "Chrome.Crown.zip",
+   "tag": "backgrounds",
+   "size": 21440855,
+   "sha256": "b6b7962088d7a401fe1dea8b7fe88c30eba42f1a6416f6ea9e5c457274b1801c",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Chrome.Crown.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Church.zip",
+   "asset": "Church.zip",
+   "tag": "backgrounds",
+   "size": 18275317,
+   "sha256": "c8cab19612d91d61ccc3d039ed59ad25a28c38482f2fcfc68b816f5081a290fe",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Church.zip"
   },
   {
    "category": "backgrounds",
@@ -1066,6 +1136,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Experiments.Lain.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Eyes Only For You.zip",
+   "asset": "Eyes.Only.For.You.zip",
+   "tag": "backgrounds",
+   "size": 8707777,
+   "sha256": "ff7a690fe3d16908f683b934ffcf6755ccef55b8d924ed2daa37834f0f7da140",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Eyes.Only.For.You.zip"
   },
   {
    "category": "backgrounds",
@@ -2344,6 +2424,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Santa Claus.zip",
+   "asset": "Santa.Claus.zip",
+   "tag": "backgrounds",
+   "size": 13336172,
+   "sha256": "c789416ba735af2ddb85abe2af9378a4ab6181918de4d0685aa96ce54b347b8f",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Santa.Claus.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Satokoandrika.zip",
    "asset": "Satokoandrika.zip",
    "tag": "backgrounds",
@@ -2805,6 +2895,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ulquiorra.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Unrivaled Blade.zip",
+   "asset": "Unrivaled.Blade.zip",
+   "tag": "backgrounds",
+   "size": 20121153,
+   "sha256": "95ace414403363c0a70017a36819e6b1416e16938b41099f04134eb7410d03d5",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Unrivaled.Blade.zip"
   },
   {
    "category": "backgrounds",
@@ -9320,6 +9420,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Better.Lycan.zip",
    "date": 1790267695,
    "commit": "8ac7531f50b06228dca2da0e296490404e3c8828"
+  },
+  {
+   "category": "heroes",
+   "name": "Bex Bogg Chell N Wheatley.zip",
+   "asset": "Bex.Bogg.Chell.N.Wheatley.zip",
+   "tag": "heroes-4",
+   "size": 37522925,
+   "sha256": "524386aea08210cbee1c9a1d16edc1f9e234cd41e579e17e047e2860678a8197",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Bex.Bogg.Chell.N.Wheatley.zip"
   },
   {
    "category": "heroes",
@@ -19630,6 +19740,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Shadow.Fiend.Fire.zip",
    "date": 1791374590,
    "commit": "026439e10b1e5e5b124395e12942077e3a9f0589"
+  },
+  {
+   "category": "heroes",
+   "name": "Shadow Fiend Harvest Red.zip",
+   "asset": "Shadow.Fiend.Harvest.Red.zip",
+   "tag": "heroes-4",
+   "size": 1751888,
+   "sha256": "864f6c0d8bdff8c0b2eca3e7cbb832ed648aa5aec30ccd083e9733f6f5942bba",
+   "date": 1797944432,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Shadow.Fiend.Harvest.Red.zip"
   },
   {
    "category": "heroes",
