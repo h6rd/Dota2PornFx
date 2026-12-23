@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-23T20:59:17+00:00",
+ "generated": "2026-12-23T20:59:54+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 115
+   "count": 116
   },
   {
    "tag": "herofx",
@@ -20916,6 +20916,16 @@
    "sha256": "71e9f1636f4fb3183a0c7e193f064ac78e9feb6ede1f946277589898f8eb06b4",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Storm.Spirit.Of.Yokai.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Storm Spirit Raiden.zip",
+   "asset": "Storm.Spirit.Raiden.zip",
+   "tag": "heroes-4",
+   "size": 10360884,
+   "sha256": "47204915eb7d29a5663a2188ad72ecaffdf3ff857c499f8a6692a07bb75dd284",
+   "date": 1798059585,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Storm.Spirit.Raiden.zip"
   },
   {
    "category": "heroes",
