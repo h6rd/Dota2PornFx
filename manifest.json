@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-23T20:37:56+00:00",
+ "generated": "2026-12-23T20:59:17+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 113
+   "count": 115
   },
   {
    "tag": "herofx",
@@ -18018,6 +18018,16 @@
   },
   {
    "category": "heroes",
+   "name": "Phantom Lancer Chef.zip",
+   "asset": "Phantom.Lancer.Chef.zip",
+   "tag": "heroes-4",
+   "size": 6695626,
+   "sha256": "8ab0838f8f96d1639c3e7d07f4841ce4febe8a5e020c4788c6e3ab6b102b8916",
+   "date": 1798059540,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Phantom.Lancer.Chef.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Phantom Lancer Crimson Furry.zip",
    "asset": "Phantom.Lancer.Crimson.Furry.zip",
    "tag": "heroes-2",
@@ -22723,6 +22733,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Ursa.Immortal.Hallowed.Hunt.zip",
    "date": 1779436367,
    "commit": "c1176360888b454d3ca50c3ec96a59caa9668f97"
+  },
+  {
+   "category": "heroes",
+   "name": "Ursa Nevesta.zip",
+   "asset": "Ursa.Nevesta.zip",
+   "tag": "heroes-4",
+   "size": 2602280,
+   "sha256": "d7387bb334f7bc2d13000730565ec6ce777d45c2733eb3e8d808136d52732047",
+   "date": 1798059540,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Ursa.Nevesta.zip"
   },
   {
    "category": "heroes",
