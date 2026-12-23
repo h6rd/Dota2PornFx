@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-23T20:59:54+00:00",
+ "generated": "2026-12-23T21:01:42+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 116
+   "count": 117
   },
   {
    "tag": "herofx",
@@ -14374,6 +14374,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Kez.Chickez.zip",
    "date": 1790709328,
    "commit": "c4b50f745f2301852d6a8e4f17467298167a5a95"
+  },
+  {
+   "category": "heroes",
+   "name": "Kez Guts.zip",
+   "asset": "Kez.Guts.zip",
+   "tag": "heroes-4",
+   "size": 20872708,
+   "sha256": "af16f33bf13fd96b8e97a2b965d5c99f91a409d3f4974b9d29f778ad07086d70",
+   "date": 1798059683,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Kez.Guts.zip"
   },
   {
    "category": "heroes",
