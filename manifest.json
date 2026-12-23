@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-23T06:55:53+00:00",
+ "generated": "2026-12-23T20:37:56+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -55,7 +55,7 @@
   {
    "tag": "hero-items",
    "category": "hero-items",
-   "count": 164
+   "count": 165
   },
   {
    "tag": "hero-sounds",
@@ -6399,6 +6399,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Shadow.Fiend.Eternal.Harvest.zip",
    "date": 1780692007,
    "commit": "8d6fe123dcfca13ac4d2a7609e8748c40b941996"
+  },
+  {
+   "category": "hero-items",
+   "name": "Shadow Fiend Harvest Red.zip",
+   "asset": "Shadow.Fiend.Harvest.Red.zip",
+   "tag": "hero-items",
+   "size": 1453198,
+   "sha256": "d3ebf9bc43fb28c19f54ff220defd07aa01d0844669197eebdf69937f835abb9",
+   "date": 1798058265,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Shadow.Fiend.Harvest.Red.zip"
   },
   {
    "category": "hero-items",
