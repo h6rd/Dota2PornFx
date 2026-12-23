@@ -1,11 +1,11 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-22T14:14:54+00:00",
+ "generated": "2026-12-23T06:55:53+00:00",
  "releases": [
   {
    "tag": "ancient",
    "category": "ancient",
-   "count": 5
+   "count": 4
   },
   {
    "tag": "announcers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 109
+   "count": 113
   },
   {
    "tag": "herofx",
@@ -110,7 +110,7 @@
   {
    "tag": "mega-kill",
    "category": "mega-kill",
-   "count": 52
+   "count": 54
   },
   {
    "tag": "music",
@@ -220,7 +220,7 @@
   {
    "tag": "wards",
    "category": "wards",
-   "count": 16
+   "count": 17
   }
  ],
  "files": [
@@ -245,16 +245,6 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/ancient/Frostivus.Ancient.zip",
    "date": 1784792710,
    "commit": "f1947a618d214ee857fa6529214507b29d41becb"
-  },
-  {
-   "category": "heroes",
-   "name": "Marci Mikey.zip",
-   "asset": "Marci.Mikey.zip",
-   "tag": "heroes-4",
-   "size": 49974444,
-   "sha256": "4dd61f80c9b4ccb7498bcd9518d5b4f2be3fdc5f4a95ef2256ac4fa022b17dbc",
-   "date": 1797948825,
-   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Marci.Mikey.zip"
   },
   {
    "category": "ancient",
@@ -13854,6 +13844,26 @@
   },
   {
    "category": "heroes",
+   "name": "Io Yuno Gasai-a91dcd.zip",
+   "asset": "Io.Yuno.Gasai-a91dcd.zip",
+   "tag": "heroes-4",
+   "size": 36985057,
+   "sha256": "c8371dd9de6a35d1cc090fba5f577f921fabb857094846c900d16a950c832683",
+   "date": 1798008939,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Io.Yuno.Gasai-a91dcd.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Io Yuno Gasai.zip",
+   "asset": "Io.Yuno.Gasai.zip",
+   "tag": "heroes-4",
+   "size": 36985057,
+   "sha256": "a41857fdfaeb771405d6f5d3b76d788d71b05f89694a12ab706a6dd57c2a8933",
+   "date": 1798008939,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Io.Yuno.Gasai.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Jakiro Elemental Chimera.zip",
    "asset": "Jakiro.Elemental.Chimera.zip",
    "tag": "heroes-3",
@@ -15718,6 +15728,16 @@
   },
   {
    "category": "heroes",
+   "name": "Marci Mikey.zip",
+   "asset": "Marci.Mikey.zip",
+   "tag": "heroes-4",
+   "size": 49974444,
+   "sha256": "4dd61f80c9b4ccb7498bcd9518d5b4f2be3fdc5f4a95ef2256ac4fa022b17dbc",
+   "date": 1797948825,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Marci.Mikey.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Marci Muse of Nightsilver.zip",
    "asset": "Marci.Muse.of.Nightsilver.zip",
    "tag": "heroes-3",
@@ -16121,6 +16141,16 @@
    "sha256": "ad84462d71b7de0b9c736f97503819f07695e89599d06ab57e139af674af443d",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Meepo.Voodoo.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Meepo Zxc.zip",
+   "asset": "Meepo.Zxc.zip",
+   "tag": "heroes-4",
+   "size": 4670561,
+   "sha256": "9e850670a7aa967d90369cc08e863880e02abc186dd9974b84b15996eda88909",
+   "date": 1798008939,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Meepo.Zxc.zip"
   },
   {
    "category": "heroes",
@@ -27642,6 +27672,16 @@
   },
   {
    "category": "mega-kill",
+   "name": "Don Quixote Limbus Mega-Kill.zip",
+   "asset": "Don.Quixote.Limbus.Mega-Kill.zip",
+   "tag": "mega-kill",
+   "size": 1571747,
+   "sha256": "58e055bb002c054c18d74c68394123e72edafb4f7a0e0fb601c28b08a61f6835",
+   "date": 1798008939,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Don.Quixote.Limbus.Mega-Kill.zip"
+  },
+  {
+   "category": "mega-kill",
    "name": "Drow Ranger Mega-Kill.zip",
    "asset": "Drow.Ranger.Mega-Kill.zip",
    "tag": "mega-kill",
@@ -27778,6 +27818,16 @@
    "sha256": "64842c5f14abaed37ccf3c501c44db8907513481513c84739f29453b0aae224e",
    "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Mge.Status.Mega.Kill.zip"
+  },
+  {
+   "category": "mega-kill",
+   "name": "Mld8Nk Megakill.zip",
+   "asset": "Mld8Nk.Megakill.zip",
+   "tag": "mega-kill",
+   "size": 8289738,
+   "sha256": "6c6b93bf795953f4b1a3987e32f2aefa4c91b3c5b1af024cc31ab6f8e4abb851",
+   "date": 1798008939,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Mld8Nk.Megakill.zip"
   },
   {
    "category": "mega-kill",
@@ -32572,6 +32622,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/wards/Aura.2012.Neokin.Faierie.zip",
    "date": 1793227820,
    "commit": "62b8507f726a7e6f726d1bafd373a03ca4d13290"
+  },
+  {
+   "category": "wards",
+   "name": "Centipedes Wards Zxc 1000-7.zip",
+   "asset": "Centipedes.Wards.Zxc.1000-7.zip",
+   "tag": "wards",
+   "size": 432788,
+   "sha256": "52b4c2594877e42fbc34bd8a144706d1625ca74ff611bd3eb1a461d6d803a13f",
+   "date": 1798008939,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/wards/Centipedes.Wards.Zxc.1000-7.zip"
   },
   {
    "category": "wards",
