@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-23T21:01:42+00:00",
+ "generated": "2026-12-25T03:57:15+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 257
+   "count": 265
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 121
+   "count": 123
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 117
+   "count": 120
   },
   {
    "tag": "herofx",
@@ -451,6 +451,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 20.zip",
+   "asset": "Ambient.20.zip",
+   "tag": "backgrounds",
+   "size": 19840947,
+   "sha256": "bbe745efd1991a9bc3f91b3d6824a17e615ab5db76a7d54042eba5893aeabde5",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.20.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 23.zip",
    "asset": "Ambient.23.zip",
    "tag": "backgrounds",
@@ -471,6 +481,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 37.zip",
+   "asset": "Ambient.37.zip",
+   "tag": "backgrounds",
+   "size": 18400474,
+   "sha256": "311c43a317dd684170bd5279b2a28abddf7591791ceb98860ba25a9e2c83a13d",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.37.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 4.zip",
    "asset": "Ambient.4.zip",
    "tag": "backgrounds",
@@ -481,6 +501,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 48.zip",
+   "asset": "Ambient.48.zip",
+   "tag": "backgrounds",
+   "size": 7234021,
+   "sha256": "b50823f7f44ef0cdabd7f96ada83d8799b4c091221e2b8d266ae7179d415bdee",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.48.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 5.zip",
    "asset": "Ambient.5.zip",
    "tag": "backgrounds",
@@ -488,6 +518,16 @@
    "sha256": "7802ef6474d6a1688df81bba520238cd7d67746ca1512bc5963b7a64fa5d3bf2",
    "date": 1797762246,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.5.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 50.zip",
+   "asset": "Ambient.50.zip",
+   "tag": "backgrounds",
+   "size": 20038127,
+   "sha256": "41f7d360e148fb31720a631a37b5d70ef13832021971925339cae921bd14506b",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.50.zip"
   },
   {
    "category": "backgrounds",
@@ -1209,6 +1249,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Floating.Dog.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Forest V2 2.zip",
+   "asset": "Forest.V2.2.zip",
+   "tag": "backgrounds",
+   "size": 17217587,
+   "sha256": "8ebfb90f1b86e1ca1f830e260617e00f3d0b2f08ca2b6252ffb1e8bf98f80492",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Forest.V2.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Forest V2.zip",
+   "asset": "Forest.V2.zip",
+   "tag": "backgrounds",
+   "size": 17778661,
+   "sha256": "b1d50f3c896d20af7a5b08cabe0d84101d202a8b6048092d515b5a41c75c297d",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Forest.V2.zip"
   },
   {
    "category": "backgrounds",
@@ -2699,6 +2759,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Stephansdom.zip",
+   "asset": "Stephansdom.zip",
+   "tag": "backgrounds",
+   "size": 17544145,
+   "sha256": "be1d12674df22fec2787830f8871a85261136b743ca4fede3c5a973677431feb",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Stephansdom.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Stylish Cat.zip",
    "asset": "Stylish.Cat.zip",
    "tag": "backgrounds",
@@ -2813,6 +2883,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/The.Great.Awakening.zip",
    "date": 1790709328,
    "commit": "c4b50f745f2301852d6a8e4f17467298167a5a95"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Tokyo Ghoul City.zip",
+   "asset": "Tokyo.Ghoul.City.zip",
+   "tag": "backgrounds",
+   "size": 9905027,
+   "sha256": "10a0bf28ac7ddaca906d091c4786cdeb655b2e526866cd3c7212a20601c22b59",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Tokyo.Ghoul.City.zip"
   },
   {
    "category": "backgrounds",
@@ -7398,6 +7478,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Largo Ult A Ya Ebu Y Ne Potey.zip",
+   "asset": "Largo.Ult.A.Ya.Ebu.Y.Ne.Potey.zip",
+   "tag": "hero-sounds",
+   "size": 14563953,
+   "sha256": "daa9b68af3510cf6a317a248b917ae01ba95fe8859bc8d396fe94e2eab47c217",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Largo.Ult.A.Ya.Ebu.Y.Ne.Potey.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Largo Ult Kekht Arakh Sorrow.zip",
    "asset": "Largo.Ult.Kekht.Arakh.Sorrow.zip",
    "tag": "hero-sounds",
@@ -7565,6 +7655,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Pangolier.Barkfart.zip",
    "date": 1791366544,
    "commit": "bebbbb7736f4c52361ad0f49c2bb1d2662425123"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Pudge Chotkiy Voice Pack.zip",
+   "asset": "Pudge.Chotkiy.Voice.Pack.zip",
+   "tag": "hero-sounds",
+   "size": 11766466,
+   "sha256": "f0e865fd68fe21c9bd66c2d8d3eecadd58d71ae530ad2d503ed6019896b2b198",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Pudge.Chotkiy.Voice.Pack.zip"
   },
   {
    "category": "hero-sounds",
@@ -9853,6 +9953,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Brewmaster.Snowdrift.Pirat.zip",
    "date": 1790809354,
    "commit": "f05eee91685f88f36f57e612f6e0b0ea86bc0d45"
+  },
+  {
+   "category": "heroes",
+   "name": "Brewmaster The Four Ronin.zip",
+   "asset": "Brewmaster.The.Four.Ronin.zip",
+   "tag": "heroes-4",
+   "size": 13299750,
+   "sha256": "2da0852cc785789672fd7fe1700b54ac31d063473031d295815d781cbf5cfc68",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Brewmaster.The.Four.Ronin.zip"
   },
   {
    "category": "heroes",
@@ -14429,6 +14539,16 @@
   },
   {
    "category": "heroes",
+   "name": "Kez Samurai Katana.zip",
+   "asset": "Kez.Samurai.Katana.zip",
+   "tag": "heroes-4",
+   "size": 4344982,
+   "sha256": "66ba30d9d06c29fa1e6dfb8fc82ff0ca5acce4b0db1a1a0ca6561ec324b264e2",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Kez.Samurai.Katana.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Kez Tensura.zip",
    "asset": "Kez.Tensura.zip",
    "tag": "heroes-1",
@@ -16483,6 +16603,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Morphling.Immortal.Electro.Gem.zip",
    "date": 1786760922,
    "commit": "81bb2189f8c26049b0b2922cd5cb4794ebf4730a"
+  },
+  {
+   "category": "heroes",
+   "name": "Morphling Lowpoly Morpling.zip",
+   "asset": "Morphling.Lowpoly.Morpling.zip",
+   "tag": "heroes-4",
+   "size": 152602,
+   "sha256": "c87eeca8fe6670def6c753d74bf4bfee6c20fa81cf69c1f856f5f86c128ab656",
+   "date": 1798170988,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Morphling.Lowpoly.Morpling.zip"
   },
   {
    "category": "heroes",
