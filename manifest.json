@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-26T17:12:27+00:00",
+ "generated": "2026-12-26T17:15:37+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 126
+   "count": 127
   },
   {
    "tag": "herofx",
@@ -14676,6 +14676,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Kez.Peacock.zip",
    "date": 1770119477,
    "commit": "7b20fa377b81846210987ef07f64abe0dc373866"
+  },
+  {
+   "category": "heroes",
+   "name": "Kez Rimuru Tempest.zip",
+   "asset": "Kez.Rimuru.Tempest.zip",
+   "tag": "heroes-4",
+   "size": 7977758,
+   "sha256": "e76a9cee8730bc3c17a0e96311c3fe34fda6f82b1cc3c69b43157046a251a283",
+   "date": 1798305328,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Kez.Rimuru.Tempest.zip"
   },
   {
    "category": "heroes",
