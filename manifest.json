@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-26T16:56:59+00:00",
+ "generated": "2026-12-26T17:12:27+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 125
+   "count": 126
   },
   {
    "tag": "heroes-1",
@@ -7216,6 +7216,16 @@
    "sha256": "ce9a1bf71264d89cd4bb31d01122d30bd931711af5b64be37873cdba7963c092",
    "date": 1797498245,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bex.Bogg.Box.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Bex Bogg Dynasty.zip",
+   "asset": "Bex.Bogg.Dynasty.zip",
+   "tag": "hero-sounds",
+   "size": 2366272,
+   "sha256": "40f68d564cb376d2e1ff127b8a8a85f23372b5b5cf5dfebc1571ff3558d5af39",
+   "date": 1798305136,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bex.Bogg.Dynasty.zip"
   },
   {
    "category": "hero-sounds",
