@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-26T17:15:37+00:00",
+ "generated": "2026-12-26T18:21:55+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 127
+   "count": 128
   },
   {
    "tag": "herofx",
@@ -10259,6 +10259,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Broodmother.Epoch.of.the.Abysm.zip",
    "date": 1766145785,
    "commit": "a97cef58a305f3caa086068c9297bd15821b624a"
+  },
+  {
+   "category": "heroes",
+   "name": "Broodmother Gofren.zip",
+   "asset": "Broodmother.Gofren.zip",
+   "tag": "heroes-4",
+   "size": 15166363,
+   "sha256": "83b4474356b38dfae088aade28821c86df61013ceb1db257d6a7a988cc5c3cde",
+   "date": 1798309297,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Broodmother.Gofren.zip"
   },
   {
    "category": "heroes",
