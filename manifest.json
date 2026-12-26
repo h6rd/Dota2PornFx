@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-25T19:33:47+00:00",
+ "generated": "2026-12-26T16:56:59+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 265
+   "count": 268
   },
   {
    "tag": "couriers",
@@ -40,7 +40,7 @@
   {
    "tag": "emblems",
    "category": "emblems",
-   "count": 17
+   "count": 21
   },
   {
    "tag": "fonts",
@@ -50,17 +50,17 @@
   {
    "tag": "hero-icons",
    "category": "hero-icons",
-   "count": 22
+   "count": 23
   },
   {
    "tag": "hero-items",
    "category": "hero-items",
-   "count": 165
+   "count": 167
   },
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 123
+   "count": 125
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 124
+   "count": 126
   },
   {
    "tag": "herofx",
@@ -95,7 +95,7 @@
   {
    "tag": "huds",
    "category": "huds",
-   "count": 39
+   "count": 40
   },
   {
    "tag": "item-effects",
@@ -105,12 +105,12 @@
   {
    "tag": "item-icons",
    "category": "item-icons",
-   "count": 16
+   "count": 17
   },
   {
    "tag": "mega-kill",
    "category": "mega-kill",
-   "count": 56
+   "count": 57
   },
   {
    "tag": "music",
@@ -145,7 +145,7 @@
   {
    "tag": "pings",
    "category": "pings",
-   "count": 6
+   "count": 8
   },
   {
    "tag": "ranged-attack",
@@ -498,6 +498,16 @@
    "sha256": "0e5d78571cce328ba7a201739d4d3943e1620a60da3f7b699ee92f481345bc2f",
    "date": 1797944432,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.4.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 41.zip",
+   "asset": "Ambient.41.zip",
+   "tag": "backgrounds",
+   "size": 17248994,
+   "sha256": "b667be64c5dd4f127a33f912cc3f326fbad5a76054840f358c6279a6c0b61d82",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.41.zip"
   },
   {
    "category": "backgrounds",
@@ -1207,6 +1217,16 @@
    "sha256": "6e5547b5f1014fb8b9849751e17c2dea92bcb233b704ea42f5e795adf609dfc9",
    "date": 1797044039,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Fate.Stay.Night.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Feitan Portor Background.zip",
+   "asset": "Feitan.Portor.Background.zip",
+   "tag": "backgrounds",
+   "size": 70289,
+   "sha256": "68164d234b6abd7dce4f2387a4b583d8fdd53adda21b6fb88e8d5f2e4d3cb926",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Feitan.Portor.Background.zip"
   },
   {
    "category": "backgrounds",
@@ -2988,6 +3008,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Votivkirche.zip",
+   "asset": "Votivkirche.zip",
+   "tag": "backgrounds",
+   "size": 20051075,
+   "sha256": "d0c88a20b3fc3ba6fb32f2fd4c3ec3ee00207a8779081933806cbe86231d2c59",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Votivkirche.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Watermelons.zip",
    "asset": "Watermelons.zip",
    "tag": "backgrounds",
@@ -4740,6 +4770,16 @@
   },
   {
    "category": "emblems",
+   "name": "Flower Emblem.zip",
+   "asset": "Flower.Emblem.zip",
+   "tag": "emblems",
+   "size": 852490,
+   "sha256": "aff82d35d935f28f4c836bda85ce8d07470f175a309beb6862c5097483799a7b",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Flower.Emblem.zip"
+  },
+  {
+   "category": "emblems",
    "name": "Nemestice Emblem.zip",
    "asset": "Nemestice.Emblem.zip",
    "tag": "emblems",
@@ -4762,6 +4802,26 @@
   },
   {
    "category": "emblems",
+   "name": "Pink Emblem.zip",
+   "asset": "Pink.Emblem.zip",
+   "tag": "emblems",
+   "size": 852477,
+   "sha256": "1875f27bf2c5733af42ee5905813e79857956796557cd5b3863de89738c943b6",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Pink.Emblem.zip"
+  },
+  {
+   "category": "emblems",
+   "name": "Sora Emblem.zip",
+   "asset": "Sora.Emblem.zip",
+   "tag": "emblems",
+   "size": 852490,
+   "sha256": "e621a6881cf5939bddb4e0f430fc4f7e1dbf4886cdd1cc53c38bc41cc08c1b22",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Sora.Emblem.zip"
+  },
+  {
+   "category": "emblems",
    "name": "Sunken Emblem.zip",
    "asset": "Sunken.Emblem.zip",
    "tag": "emblems",
@@ -4770,6 +4830,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Sunken.Emblem.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "emblems",
+   "name": "Toxic Emblem.zip",
+   "asset": "Toxic.Emblem.zip",
+   "tag": "emblems",
+   "size": 852490,
+   "sha256": "a34b567ecd1129974ff00a423fbe9a790e8610ce840b07fb56d6d287b6b08f40",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Toxic.Emblem.zip"
   },
   {
    "category": "fonts",
@@ -4880,6 +4950,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/fonts/Warcraft.III.Font.zip",
    "date": 1778224820,
    "commit": "0e8c8b739f818497c7cab46bd675ea98bc0e910e"
+  },
+  {
+   "category": "hero-icons",
+   "name": "Animated Rain Portrait.zip",
+   "asset": "Animated.Rain.Portrait.zip",
+   "tag": "hero-icons",
+   "size": 166028,
+   "sha256": "6afc84f9a72f3a7126b14efc1ce920655f42150fd243221ae0647690874d3c5b",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Animated.Rain.Portrait.zip"
   },
   {
    "category": "hero-icons",
@@ -5117,6 +5197,16 @@
    "sha256": "c367cb2321b1134a03b5a670b12bfa62f235f4bbcab6499b6a149dabb068fabf",
    "date": 1795821008,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-icons/Tinker.True.Spellstechies.zip"
+  },
+  {
+   "category": "hero-items",
+   "name": "Abaddon Dark Souls Like.zip",
+   "asset": "Abaddon.Dark.Souls.Like.zip",
+   "tag": "hero-items",
+   "size": 579972,
+   "sha256": "3f7dbdc801c88be2f6f6304ac6e9696a35ab743f59115cfd3bad9fda808a54ee",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Abaddon.Dark.Souls.Like.zip"
   },
   {
    "category": "hero-items",
@@ -6471,6 +6561,16 @@
   },
   {
    "category": "hero-items",
+   "name": "Shadow Fiend Desolation Gold.zip",
+   "asset": "Shadow.Fiend.Desolation.Gold.zip",
+   "tag": "hero-items",
+   "size": 2176738,
+   "sha256": "199cedb610d2d135b61593780960b4c993e55a052bafac7eaaf2f141c9cc2483",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Shadow.Fiend.Desolation.Gold.zip"
+  },
+  {
+   "category": "hero-items",
    "name": "Shadow Fiend Eternal Harvest.zip",
    "asset": "Shadow.Fiend.Eternal.Harvest.zip",
    "tag": "hero-items",
@@ -7414,6 +7514,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Keeper Of The Light Ult Rammstein.zip",
+   "asset": "Keeper.Of.The.Light.Ult.Rammstein.zip",
+   "tag": "hero-sounds",
+   "size": 1037657,
+   "sha256": "c222e3258037d52205a6eaa5626b352c55a7b6fcf131fd2e601f09348b0d5abd",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Keeper.Of.The.Light.Ult.Rammstein.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Kotl Spirit Form Litvin Sound.zip",
    "asset": "Kotl.Spirit.Form.Litvin.Sound.zip",
    "tag": "hero-sounds",
@@ -7506,6 +7616,16 @@
    "sha256": "0077921996f02f9d6f236af545d50553fa11f09d8d23da7103e80ed2d6d4aef4",
    "date": 1796429301,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Legion.Commander.Automaton.Ru.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Legion Commander Expedition.zip",
+   "asset": "Legion.Commander.Expedition.zip",
+   "tag": "hero-sounds",
+   "size": 7319984,
+   "sha256": "cce525c7dbbf4abc872ca24c05897411298d8fce35c3ed1729c19c8ad0aa2c9b",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Legion.Commander.Expedition.zip"
   },
   {
    "category": "hero-sounds",
@@ -12268,6 +12388,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Earthshaker.Tectonic.zip",
    "date": 1791253117,
    "commit": "949bcf40cd038aef70a7e584c0670c821dcb24a5"
+  },
+  {
+   "category": "heroes",
+   "name": "Eiooossrt Enchantress.zip",
+   "asset": "Eiooossrt.Enchantress.zip",
+   "tag": "heroes-4",
+   "size": 7528686,
+   "sha256": "4d17cbe096d9b9fedf44e0e4808c1decc978c1ca50f8407bc1980b86a4af01b7",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Eiooossrt.Enchantress.zip"
   },
   {
    "category": "heroes",
@@ -22274,6 +22404,16 @@
   },
   {
    "category": "heroes",
+   "name": "Tinker Iron-Man V2.zip",
+   "asset": "Tinker.Iron-Man.V2.zip",
+   "tag": "heroes-4",
+   "size": 7225027,
+   "sha256": "aefce182a538072c130e3a1c766f74517864e2df5903d8f17918e400bd31c7e0",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Tinker.Iron-Man.V2.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Tinker Og Icons.zip",
    "asset": "Tinker.Og.Icons.zip",
    "tag": "heroes-2",
@@ -25538,6 +25678,16 @@
   },
   {
    "category": "huds",
+   "name": "Citrus Anime Hud.zip",
+   "asset": "Citrus.Anime.Hud.zip",
+   "tag": "huds",
+   "size": 5268373,
+   "sha256": "1eb67a2fe91f9b097bd11fc276a93f32165da829929c540c1ea88da4920ce1c4",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/huds/Citrus.Anime.Hud.zip"
+  },
+  {
+   "category": "huds",
    "name": "Crimson Hud.zip",
    "asset": "Crimson.Hud.zip",
    "tag": "huds",
@@ -27598,6 +27748,16 @@
   },
   {
    "category": "item-icons",
+   "name": "Glow.zip",
+   "asset": "Glow.zip",
+   "tag": "item-icons",
+   "size": 5518,
+   "sha256": "579b2433a61b79b2bb40f0252fa60355d36f26561caf45f131059b547d9d3386",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/item-icons/Glow.zip"
+  },
+  {
+   "category": "item-icons",
    "name": "Meme Media Items.zip",
    "asset": "Meme.Media.Items.zip",
    "tag": "item-icons",
@@ -28102,6 +28262,16 @@
    "date": 1795162294,
    "commit": "e385522091c89de83aff557764e5f5868900ba3c",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Onda.Andar.zip"
+  },
+  {
+   "category": "mega-kill",
+   "name": "Original Quake.zip",
+   "asset": "Original.Quake.zip",
+   "tag": "mega-kill",
+   "size": 600,
+   "sha256": "93cc99333f1ead3853419dd6d8710d0f28e4cf0316f3d4bae0fd742543c4a793",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/mega-kill/Original.Quake.zip"
   },
   {
    "category": "mega-kill",
@@ -30082,6 +30252,26 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/pedestal/Windranger.Pedestal.zip",
    "date": 1788940775,
    "commit": "4ed72b3af107757cc414a0a333e048c51a354576"
+  },
+  {
+   "category": "pings",
+   "name": "25 30 Tier Pings 25.zip",
+   "asset": "25.30.Tier.Pings.25.zip",
+   "tag": "pings",
+   "size": 9657,
+   "sha256": "11ecbfc840e23acaeb8ead2af9d35c56382b157506530aa846ae2802e3dc745b",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/pings/25.30.Tier.Pings.25.zip"
+  },
+  {
+   "category": "pings",
+   "name": "25 30 Tier Pings.zip",
+   "asset": "25.30.Tier.Pings.zip",
+   "tag": "pings",
+   "size": 9667,
+   "sha256": "2828269a957f3adf114b01532922f38c78da21b9d75117d3cfae451812fa880c",
+   "date": 1798304163,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/pings/25.30.Tier.Pings.zip"
   },
   {
    "category": "pings",
