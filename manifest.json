@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-26T18:21:55+00:00",
+ "generated": "2026-12-27T17:07:36+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 268
+   "count": 271
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 126
+   "count": 128
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 128
+   "count": 129
   },
   {
    "tag": "herofx",
@@ -2154,6 +2154,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Musashi Miyamoto.zip",
+   "asset": "Musashi.Miyamoto.zip",
+   "tag": "backgrounds",
+   "size": 236442,
+   "sha256": "c2723f8e349a63ab5d9b073a2ef33da72e56e4f1a62d6e720447d188097acb44",
+   "date": 1798391238,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Musashi.Miyamoto.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Nailoong.zip",
    "asset": "Nailoong.zip",
    "tag": "backgrounds",
@@ -2192,6 +2202,16 @@
    "sha256": "abeaabf5d75119ec2ccf4caa322268cb80f5aeb4bbff47d9ea1d4993c829ea39",
    "date": 1797226106,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Nephis.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Neuschwanstein Castle.zip",
+   "asset": "Neuschwanstein.Castle.zip",
+   "tag": "backgrounds",
+   "size": 18739096,
+   "sha256": "2add054102744a1edd163edbbdab6170f998ec973416297371f2b6b3f3e69572",
+   "date": 1798391238,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Neuschwanstein.Castle.zip"
   },
   {
    "category": "backgrounds",
@@ -2619,6 +2639,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Shadow.Fiend.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Shadow Knight.zip",
+   "asset": "Shadow.Knight.zip",
+   "tag": "backgrounds",
+   "size": 11059329,
+   "sha256": "a64019ce2c428d682500d2586a8e3bd6029e0f5cad20b3b103674b47f9ba32f3",
+   "date": 1798391238,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Shadow.Knight.zip"
   },
   {
    "category": "backgrounds",
@@ -4773,9 +4803,9 @@
    "name": "Flower Emblem.zip",
    "asset": "Flower.Emblem.zip",
    "tag": "emblems",
-   "size": 852490,
-   "sha256": "aff82d35d935f28f4c836bda85ce8d07470f175a309beb6862c5097483799a7b",
-   "date": 1798304163,
+   "size": 522693,
+   "sha256": "60ad051b9efb901efd66414689452ffb2241bfeba72586279a3034b7ee04f2ef",
+   "date": 1798391238,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Flower.Emblem.zip"
   },
   {
@@ -4815,9 +4845,9 @@
    "name": "Sora Emblem.zip",
    "asset": "Sora.Emblem.zip",
    "tag": "emblems",
-   "size": 852490,
-   "sha256": "e621a6881cf5939bddb4e0f430fc4f7e1dbf4886cdd1cc53c38bc41cc08c1b22",
-   "date": 1798304163,
+   "size": 441775,
+   "sha256": "a4091d48679a4ee3482b5354dc82de37a50f21b1f2194fcd74bc7209dd3d750b",
+   "date": 1798391238,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/emblems/Sora.Emblem.zip"
   },
   {
@@ -7209,6 +7239,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Beastmasterult Scream Gromko.zip",
+   "asset": "Beastmasterult.Scream.Gromko.zip",
+   "tag": "hero-sounds",
+   "size": 176319,
+   "sha256": "3e2c07785b639f7469510a0db0c42946449404c60fe6962de0189db5298bdb46",
+   "date": 1798391238,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Beastmasterult.Scream.Gromko.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Bex Bogg Box.zip",
    "asset": "Bex.Bogg.Box.zip",
    "tag": "hero-sounds",
@@ -7743,6 +7783,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Nature.Prophet.Taunt.zip",
    "date": 1784328560,
    "commit": "2764773ca09e7722e0398a595c4166b601d331e6"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Natures Prophet Po Farmy Chempion.zip",
+   "asset": "Natures.Prophet.Po.Farmy.Chempion.zip",
+   "tag": "hero-sounds",
+   "size": 2405769,
+   "sha256": "a55a70d415e23c05a238562664cdbbe2d2cd85d0bfeb862552603acf264f8caf",
+   "date": 1798391238,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Natures.Prophet.Po.Farmy.Chempion.zip"
   },
   {
    "category": "hero-sounds",
@@ -14432,6 +14482,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Juggernaut.Provocation.Arcana.zip",
    "date": 1790375737,
    "commit": "38fcb0fe7dfab7a9a2d8bf5dcd4a34c18f67624a"
+  },
+  {
+   "category": "heroes",
+   "name": "Juggernaut Red String.zip",
+   "asset": "Juggernaut.Red.String.zip",
+   "tag": "heroes-4",
+   "size": 17040286,
+   "sha256": "d61f432e499e1f62ae7615408764ee4a7f0f80851e5f2a8129d198d85d778306",
+   "date": 1798391238,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Juggernaut.Red.String.zip"
   },
   {
    "category": "heroes",
