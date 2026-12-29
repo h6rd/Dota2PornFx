@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-29T06:04:31+00:00",
+ "generated": "2026-12-29T23:02:14+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 272
+   "count": 279
   },
   {
    "tag": "couriers",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 129
+   "count": 132
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 136
+   "count": 137
   },
   {
    "tag": "herofx",
@@ -130,7 +130,7 @@
   {
    "tag": "other",
    "category": "other",
-   "count": 38
+   "count": 39
   },
   {
    "tag": "parts",
@@ -451,6 +451,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 14.zip",
+   "asset": "Ambient.14.zip",
+   "tag": "backgrounds",
+   "size": 19071355,
+   "sha256": "119ee199d2cb637efe680a99528e9ee884964aa55583d6c267211e56b8f5f99c",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.14.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 20.zip",
    "asset": "Ambient.20.zip",
    "tag": "backgrounds",
@@ -468,6 +478,16 @@
    "sha256": "f76b6de3365a667801caea30ce9354ba83572b74ec0abbc0d422ef8f8dbaf01a",
    "date": 1797944432,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.23.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 24.zip",
+   "asset": "Ambient.24.zip",
+   "tag": "backgrounds",
+   "size": 19413464,
+   "sha256": "ab66a69b16c448c8d0b79ed2df6bfb9ce3562a596f046dd946e5d2dc3eae86dd",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.24.zip"
   },
   {
    "category": "backgrounds",
@@ -1512,6 +1532,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Hypergamy.zip",
+   "asset": "Hypergamy.zip",
+   "tag": "backgrounds",
+   "size": 145120,
+   "sha256": "6521d9beafaadbf7ab60ca8f7dd21b4b23f74a0d73db31a4594267ba238b337f",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Hypergamy.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ichigo.zip",
    "asset": "Ichigo.zip",
    "tag": "backgrounds",
@@ -2070,6 +2100,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Mei Misaki.zip",
+   "asset": "Mei.Misaki.zip",
+   "tag": "backgrounds",
+   "size": 8378423,
+   "sha256": "c6cc68289cba1d551280cb0df7aaa6492bd91d10a3a6b3891fc29b66a9922334",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Mei.Misaki.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Milan Cathedral 2.zip",
    "asset": "Milan.Cathedral.2.zip",
    "tag": "backgrounds",
@@ -2151,6 +2191,36 @@
    "date": 1795161448,
    "commit": "5f5e4c3f13d95db3163451bd22d0cfdc2fe90c70",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Morphling.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Moscow And Kazan 2.zip",
+   "asset": "Moscow.And.Kazan.2.zip",
+   "tag": "backgrounds",
+   "size": 16546559,
+   "sha256": "aff1e8e04de98cef85be6c9433bd4db6e5f69e7eec32358bbef1bd8698bef74f",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Moscow.And.Kazan.2.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Moscow And Kazan Kazan.zip",
+   "asset": "Moscow.And.Kazan.Kazan.zip",
+   "tag": "backgrounds",
+   "size": 18753699,
+   "sha256": "d90b3a464cb45b0eacc74bf7c1da1f2259a9ad47c3232a270018657549acde6c",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Moscow.And.Kazan.Kazan.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Moscow And Kazan.zip",
+   "asset": "Moscow.And.Kazan.zip",
+   "tag": "backgrounds",
+   "size": 20447279,
+   "sha256": "d71c8c823cfa52ccf3080570b74bf90a62b6d3f84f52c7a86bd5a0c48cd9e890",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Moscow.And.Kazan.zip"
   },
   {
    "category": "backgrounds",
@@ -7100,6 +7170,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Alchemist Taunt Malo Polovin.zip",
+   "asset": "Alchemist.Taunt.Malo.Polovin.zip",
+   "tag": "hero-sounds",
+   "size": 244901,
+   "sha256": "a2f978055078c84e73dfd46f5c078c235badfc92741d914204b15a21a9c97ad1",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Alchemist.Taunt.Malo.Polovin.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Anti Mage Serega Chapalov.zip",
    "asset": "Anti.Mage.Serega.Chapalov.zip",
    "tag": "hero-sounds",
@@ -7172,6 +7252,16 @@
    "sha256": "667bd840cfc82df491de45ac412d725a41770534680212551ef6f5374ea2c57c",
    "date": 1796676396,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Arc.Warden.Onda.Ult.Sound.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Arc Warden Sounds And Taunt.zip",
+   "asset": "Arc.Warden.Sounds.And.Taunt.zip",
+   "tag": "hero-sounds",
+   "size": 1125595,
+   "sha256": "9caf52482bbfa1b826d9df84b78bd59f09be6fcafde5d62dee9b565b1df167b0",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Arc.Warden.Sounds.And.Taunt.zip"
   },
   {
    "category": "hero-sounds",
@@ -7885,6 +7975,16 @@
    "sha256": "198e59ebf33589250e2c1ad5e867752ae00f9f57629e8c7057c6ea56b0daf5bb",
    "date": 1795226491,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Pudge.Hook.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Pudge Proshaet Teba.zip",
+   "asset": "Pudge.Proshaet.Teba.zip",
+   "tag": "hero-sounds",
+   "size": 17668,
+   "sha256": "6feefbdb753ed43ceb7be474756acfb2c7d70e3664fee0e0c28991dce20877c0",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Pudge.Proshaet.Teba.zip"
   },
   {
    "category": "hero-sounds",
@@ -16134,6 +16234,16 @@
    "sha256": "e91a131a5588e6d0f9a16ca70c14e0e6ef97c8ede7005b9a8b1ec60bd83c90d6",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Marci.Fisher.of.the.frozen.sea.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Marci Friren.zip",
+   "asset": "Marci.Friren.zip",
+   "tag": "heroes-4",
+   "size": 10216355,
+   "sha256": "3603971f4695c3195c2ae326c3b379b3559f7684b59a09bd9e464fb12d28a9f3",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Marci.Friren.zip"
   },
   {
    "category": "heroes",
@@ -29136,6 +29246,16 @@
    "sha256": "85e14fa399a2a1ddb3a4cde4dfcf62afa95ebf9b8780ea7af001f2ff205f788b",
    "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Logo.Banda.Of.The.Cat.Wife.zip"
+  },
+  {
+   "category": "other",
+   "name": "Mega-Kill Text.zip",
+   "asset": "Mega-Kill.Text.zip",
+   "tag": "other",
+   "size": 13188,
+   "sha256": "2d1ce47745cb9a50a7078fcf4e14dd852f58955e8151a04b6764057be7221731",
+   "date": 1798585300,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Mega-Kill.Text.zip"
   },
   {
    "category": "other",
