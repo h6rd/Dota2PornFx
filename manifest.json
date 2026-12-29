@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-27T17:07:36+00:00",
+ "generated": "2026-12-29T05:04:49+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -55,12 +55,12 @@
   {
    "tag": "hero-items",
    "category": "hero-items",
-   "count": 167
+   "count": 168
   },
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 128
+   "count": 129
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 129
+   "count": 136
   },
   {
    "tag": "herofx",
@@ -145,7 +145,7 @@
   {
    "tag": "pings",
    "category": "pings",
-   "count": 8
+   "count": 10
   },
   {
    "tag": "ranged-attack",
@@ -175,7 +175,7 @@
   {
    "tag": "sounds",
    "category": "sounds",
-   "count": 43
+   "count": 46
   },
   {
    "tag": "terrains",
@@ -5371,6 +5371,16 @@
   },
   {
    "category": "hero-items",
+   "name": "Broodmother Broodnaga.zip",
+   "asset": "Broodmother.Broodnaga.zip",
+   "tag": "hero-items",
+   "size": 877994,
+   "sha256": "ff626bc2fb418941de4280baf06c05d36778f1ecf08cd1a34ca1eb5ca1e70dd7",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-items/Broodmother.Broodnaga.zip"
+  },
+  {
+   "category": "hero-items",
    "name": "Broodmother Shaker Spiderlings.zip",
    "asset": "Broodmother.Shaker.Spiderlings.zip",
    "tag": "hero-items",
@@ -7236,6 +7246,16 @@
    "sha256": "e6070c5ba6960122c5567da5823aa0559f245e1c2783654020083284a87757e3",
    "date": 1795821008,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Bankay.Kez.zip"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Beastmaster Tiktok Roar Bass.zip",
+   "asset": "Beastmaster.Tiktok.Roar.Bass.zip",
+   "tag": "hero-sounds",
+   "size": 459736,
+   "sha256": "0a1e77ca040cad3499566ecab66433e245014f58828a7b04a3106582373c83db",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Beastmaster.Tiktok.Roar.Bass.zip"
   },
   {
    "category": "hero-sounds",
@@ -9656,6 +9676,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-1/Beastmaster.Bone.Armor.zip",
    "date": 1765778824,
    "commit": "93febd9e636ed93acf97bd9360e298fa71fbe705"
+  },
+  {
+   "category": "heroes",
+   "name": "Beastmaster Egorstrubkami.zip",
+   "asset": "Beastmaster.Egorstrubkami.zip",
+   "tag": "heroes-4",
+   "size": 1491450,
+   "sha256": "ebd7a46e7b492f6f26b66ce329f655ddca1ee80acb4e6970a5a031cc9697f36a",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Beastmaster.Egorstrubkami.zip"
   },
   {
    "category": "heroes",
@@ -12949,6 +12979,16 @@
   },
   {
    "category": "heroes",
+   "name": "Faceless Void Timeless Void.zip",
+   "asset": "Faceless.Void.Timeless.Void.zip",
+   "tag": "heroes-4",
+   "size": 19639585,
+   "sha256": "1bf1128ff4bba95ccb7695b10a58518510e67e1fb8239c0990c9b2f1303e76f9",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Faceless.Void.Timeless.Void.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Fire legacy green Terrorblade.zip",
    "asset": "Fire.legacy.green.Terrorblade.zip",
    "tag": "heroes-1",
@@ -13889,6 +13929,26 @@
   },
   {
    "category": "heroes",
+   "name": "Invoker Blood Harlord without icon.zip",
+   "asset": "Invoker.Blood.Harlord.without.icon.zip",
+   "tag": "heroes-4",
+   "size": 7996801,
+   "sha256": "4a36c26c290cc1b2851ea8eed5a368f2d0e2fd336b23e4ba8070ad27603c2d14",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Invoker.Blood.Harlord.without.icon.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Invoker Blood Harlord.zip",
+   "asset": "Invoker.Blood.Harlord.zip",
+   "tag": "heroes-4",
+   "size": 8247975,
+   "sha256": "e02053353ecdb9dfd7761f8e6420a52b4216d2cc7396ac8ad920aeb2867fd353",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Invoker.Blood.Harlord.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Invoker Blood Style II.zip",
    "asset": "Invoker.Blood.Style.II.zip",
    "tag": "heroes-1",
@@ -14720,9 +14780,9 @@
    "name": "Kez Itachi.zip",
    "asset": "Kez.Itachi.zip",
    "tag": "heroes-2",
-   "size": 18899193,
-   "sha256": "93323b1a05933778b5932a4691a3e5b799238a371e1e44ac0b6b47238f928845",
-   "date": 1796125753,
+   "size": 18806481,
+   "sha256": "4020bf40caff5b4dce06a3fe3f9d5a735f1972ee5d1393922e475b13d033c307",
+   "date": 1798520652,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Kez.Itachi.zip"
   },
   {
@@ -15645,6 +15705,16 @@
    "sha256": "b260aa027dbd84e57d8cf740c8b8dc01b63bb6f0391cecf57f4fa72f78a18a57",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Lone.Druid.Northland.Wander.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Luna Black And Dark.zip",
+   "asset": "Luna.Black.And.Dark.zip",
+   "tag": "heroes-4",
+   "size": 3765237,
+   "sha256": "0ab713661c96d6ea8a1e69d2d8535ba76fa35d1eb8f37b378a47daa034be4ca4",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Luna.Black.And.Dark.zip"
   },
   {
    "category": "heroes",
@@ -20328,6 +20398,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Shadow.Fiend.Trenbolone.zip",
    "date": 1767177965,
    "commit": "80f7bedb3a7130659e3619fbc8765ae474adb393"
+  },
+  {
+   "category": "heroes",
+   "name": "Shadow Fiend White.zip",
+   "asset": "Shadow.Fiend.White.zip",
+   "tag": "heroes-4",
+   "size": 25167735,
+   "sha256": "d7439e1b93330304b24677efd55fabc93940bdaad073b165eb9e4f5f723871a0",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Shadow.Fiend.White.zip"
   },
   {
    "category": "heroes",
@@ -25309,6 +25389,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Wraith.King.Itsuka.Kotori.zip",
    "date": 1767093656,
    "commit": "cc202d755cc2ed963f00cb0f04388dd06036c196"
+  },
+  {
+   "category": "heroes",
+   "name": "Wraith King Papich Real.zip",
+   "asset": "Wraith.King.Papich.Real.zip",
+   "tag": "heroes-4",
+   "size": 18923888,
+   "sha256": "6ccef2a6bfff217bae8252ffcf8d572be1e907ac30a87041932b2bae7a332751",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Wraith.King.Papich.Real.zip"
   },
   {
    "category": "heroes",
@@ -30365,6 +30455,26 @@
   },
   {
    "category": "pings",
+   "name": "Clown Ping Nemestice 2021 OldClownPing.zip",
+   "asset": "Clown.Ping.Nemestice.2021.OldClownPing.zip",
+   "tag": "pings",
+   "size": 13286,
+   "sha256": "48b1235a399ea76c5860e9b60d3b3664852caed62bd59cdcda134df4551135d5",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/pings/Clown.Ping.Nemestice.2021.OldClownPing.zip"
+  },
+  {
+   "category": "pings",
+   "name": "Clown Ping Nemestice 2021.zip",
+   "asset": "Clown.Ping.Nemestice.2021.zip",
+   "tag": "pings",
+   "size": 42461,
+   "sha256": "5d9bb2cf77d8cf0f0d6eb9dfaf01fbfbdb3097e3918f384d9c3d8ca78bffdb97",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/pings/Clown.Ping.Nemestice.2021.zip"
+  },
+  {
+   "category": "pings",
    "name": "Love Ping II.zip",
    "asset": "Love.Ping.II.zip",
    "tag": "pings",
@@ -31601,6 +31711,16 @@
   },
   {
    "category": "sounds",
+   "name": "Dota 2 Lost Media.zip",
+   "asset": "Dota.2.Lost.Media.zip",
+   "tag": "sounds",
+   "size": 177191,
+   "sha256": "a9379cf18dd28b84ce7b1768dd9272eb1acefb3a4e1fd097c0b07283d3531182",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Dota.2.Lost.Media.zip"
+  },
+  {
+   "category": "sounds",
    "name": "Dragon Ball Blink.zip",
    "asset": "Dragon.Ball.Blink.zip",
    "tag": "sounds",
@@ -31663,6 +31783,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Marsarenasematary.zip",
    "date": 1792235759,
    "commit": "d31458ad4e3eec5e05880f9de01b871de973420e"
+  },
+  {
+   "category": "sounds",
+   "name": "Mellstroy You Are Ready.zip",
+   "asset": "Mellstroy.You.Are.Ready.zip",
+   "tag": "sounds",
+   "size": 244,
+   "sha256": "d0a9ee8a221287e747c19da7cd4c16160f690665d1c13476d0c962eb1489d3ff",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Mellstroy.You.Are.Ready.zip"
   },
   {
    "category": "sounds",
@@ -31921,6 +32051,16 @@
    "sha256": "7679e673516b7de970103e0f37a107f2f92d63682a79ec693057e0878e829d9e",
    "date": 1797762246,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Wc3.Dota.1.Voice.Classic.Esp.zip"
+  },
+  {
+   "category": "sounds",
+   "name": "Winlose E3E3E3 Sound Kit.zip",
+   "asset": "Winlose.E3E3E3.Sound.Kit.zip",
+   "tag": "sounds",
+   "size": 4234989,
+   "sha256": "ec7aa6a90ff19d130a03c4a2def0ae5881cd03de3cc6d5605a47c6e956a78c3a",
+   "date": 1798520652,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Winlose.E3E3E3.Sound.Kit.zip"
   },
   {
    "category": "sounds",
