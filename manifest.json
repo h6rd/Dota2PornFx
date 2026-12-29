@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-29T05:04:49+00:00",
+ "generated": "2026-12-29T05:39:44+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 271
+   "count": 272
   },
   {
    "tag": "couriers",
@@ -478,6 +478,16 @@
    "sha256": "1b7754d0add29914055eef87d9181d61ff4d86b6385354936740417eda61fab9",
    "date": 1797880241,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.3.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 35.zip",
+   "asset": "Ambient.35.zip",
+   "tag": "backgrounds",
+   "size": 19375446,
+   "sha256": "f2d9687b9ca90b293fb07e8438ef769fd2ed1359c27327f0978996332f10d2fb",
+   "date": 1798522775,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.35.zip"
   },
   {
    "category": "backgrounds",
