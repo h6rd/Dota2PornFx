@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-29T23:02:14+00:00",
+ "generated": "2026-12-30T20:20:37+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 279
+   "count": 280
   },
   {
    "tag": "couriers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 137
+   "count": 140
   },
   {
    "tag": "herofx",
@@ -205,7 +205,7 @@
   {
    "tag": "trees",
    "category": "trees",
-   "count": 41
+   "count": 42
   },
   {
    "tag": "versus-screens",
@@ -1878,6 +1878,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Light.Yagami.zip",
    "date": 1794152898,
    "commit": "4293b801d30542157c78c4566f586b6ddbe3600a"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Lil Uzi Vert.zip",
+   "asset": "Lil.Uzi.Vert.zip",
+   "tag": "backgrounds",
+   "size": 11544781,
+   "sha256": "1ae1f80cec24395796930a4ca498ca34bfa8786e7ca40ef086c433a37e5b9066",
+   "date": 1798662007,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Lil.Uzi.Vert.zip"
   },
   {
    "category": "backgrounds",
@@ -12949,6 +12959,16 @@
   },
   {
    "category": "heroes",
+   "name": "Enigma Black Hole.zip",
+   "asset": "Enigma.Black.Hole.zip",
+   "tag": "heroes-4",
+   "size": 33240210,
+   "sha256": "d1fcfb6dcd584977e2fe34f6cda77aacbe0c6227c98e898919867e5dac3325c0",
+   "date": 1798662007,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Enigma.Black.Hole.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Enigma Blackhole Chan.zip",
    "asset": "Enigma.Blackhole.Chan.zip",
    "tag": "heroes-1",
@@ -14704,6 +14724,16 @@
    "sha256": "c52362d00643b0b6d70f5fc2307f29261bf3c8a521cf56b7e1c35276b9af505a",
    "date": 1796576769,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Keeper.of.the.Light.Arcane.Griffin.Master.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Keeper Of The Light Bratan.zip",
+   "asset": "Keeper.Of.The.Light.Bratan.zip",
+   "tag": "heroes-4",
+   "size": 5992226,
+   "sha256": "ed769c63e78bfbd98045122ef321f8514689b0d607bcf141837ff3a3ca66bc3c",
+   "date": 1798662007,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Keeper.Of.The.Light.Bratan.zip"
   },
   {
    "category": "heroes",
@@ -21210,6 +21240,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Spectre.Arcana.zip",
    "date": 1770119477,
    "commit": "7b20fa377b81846210987ef07f64abe0dc373866"
+  },
+  {
+   "category": "heroes",
+   "name": "Spectre Crescent Huntress.zip",
+   "asset": "Spectre.Crescent.Huntress.zip",
+   "tag": "heroes-4",
+   "size": 20311367,
+   "sha256": "6b9eabcd16083571a32c59d63fb5c1a1bda4c66f6522095b2ae8df7472cf0daa",
+   "date": 1798662007,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Spectre.Crescent.Huntress.zip"
   },
   {
    "category": "heroes",
@@ -33236,6 +33276,16 @@
    "date": 1794777219,
    "commit": "d081d2500fb24c0ad20e5578f5352e2ba924d876",
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Pine.Cone.Trees.zip"
+  },
+  {
+   "category": "trees",
+   "name": "Pug Tree.zip",
+   "asset": "Pug.Tree.zip",
+   "tag": "trees",
+   "size": 2095991,
+   "sha256": "c799bbf08efa7c5d2270ec1689c742aa96e7b23160f877b7eeae32a611177465",
+   "date": 1798662007,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/trees/Pug.Tree.zip"
   },
   {
    "category": "trees",
