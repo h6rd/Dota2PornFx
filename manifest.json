@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-31T01:51:15+00:00",
+ "generated": "2026-12-31T19:53:56+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 282
+   "count": 285
   },
   {
    "tag": "couriers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 141
+   "count": 142
   },
   {
    "tag": "herofx",
@@ -471,6 +471,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 22.zip",
+   "asset": "Ambient.22.zip",
+   "tag": "backgrounds",
+   "size": 18456296,
+   "sha256": "9302e0d7abe98ee6c5610495ebbb8ed66f2cd9277928bcd089cda85a1e450a63",
+   "date": 1798746811,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.22.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 23.zip",
    "asset": "Ambient.23.zip",
    "tag": "backgrounds",
@@ -508,6 +518,16 @@
    "sha256": "526853fc94c652e74944eed3c9e5e2a7c9ee1b745a1bf2baf50fd15af85e037b",
    "date": 1798681845,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.33.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 34.zip",
+   "asset": "Ambient.34.zip",
+   "tag": "backgrounds",
+   "size": 4316222,
+   "sha256": "6a4e70d7ffad7e54e4acdb56cc619c1602a4434dd64cdd62e1ae8b699ef0eead",
+   "date": 1798746811,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.34.zip"
   },
   {
    "category": "backgrounds",
@@ -1706,6 +1726,16 @@
    "sha256": "ba883d39285e958f7bab3ae9d948013d8ceda91576c81ed58eb952e0692c788c",
    "date": 1797403831,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.Ken.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Kaneki Na Stule.zip",
+   "asset": "Kaneki.Na.Stule.zip",
+   "tag": "backgrounds",
+   "size": 1332172,
+   "sha256": "6452b2e2e6db8d2d455b58960379615d8c33dae3429f0256a4fa81efce732d9a",
+   "date": 1798746811,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Kaneki.Na.Stule.zip"
   },
   {
    "category": "backgrounds",
@@ -22675,6 +22705,16 @@
    "sha256": "4454cc7e8528fce84f6864ad11177e9faf7d767a5cd2ced24cd2b387460eb29d",
    "date": 1796309041,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-3/Tinker.Ardalan.Atomics.zip"
+  },
+  {
+   "category": "heroes",
+   "name": "Tinker Blueprint.zip",
+   "asset": "Tinker.Blueprint.zip",
+   "tag": "heroes-4",
+   "size": 23510821,
+   "sha256": "48deadc71d01e9fc383009ab10d5c582f8f0c1b1ad4b86e44d7e67ac2bd9fa22",
+   "date": 1798746811,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Tinker.Blueprint.zip"
   },
   {
    "category": "heroes",
