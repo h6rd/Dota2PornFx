@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-30T20:55:15+00:00",
+ "generated": "2026-12-31T01:51:15+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -15,7 +15,7 @@
   {
    "tag": "backgrounds",
    "category": "backgrounds",
-   "count": 280
+   "count": 282
   },
   {
    "tag": "couriers",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 140
+   "count": 141
   },
   {
    "tag": "herofx",
@@ -130,7 +130,7 @@
   {
    "tag": "other",
    "category": "other",
-   "count": 39
+   "count": 40
   },
   {
    "tag": "parts",
@@ -501,6 +501,16 @@
   },
   {
    "category": "backgrounds",
+   "name": "Ambient 33.zip",
+   "asset": "Ambient.33.zip",
+   "tag": "backgrounds",
+   "size": 20109761,
+   "sha256": "526853fc94c652e74944eed3c9e5e2a7c9ee1b745a1bf2baf50fd15af85e037b",
+   "date": 1798681845,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.33.zip"
+  },
+  {
+   "category": "backgrounds",
    "name": "Ambient 35.zip",
    "asset": "Ambient.35.zip",
    "tag": "backgrounds",
@@ -538,6 +548,16 @@
    "sha256": "b667be64c5dd4f127a33f912cc3f326fbad5a76054840f358c6279a6c0b61d82",
    "date": 1798304163,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.41.zip"
+  },
+  {
+   "category": "backgrounds",
+   "name": "Ambient 44.zip",
+   "asset": "Ambient.44.zip",
+   "tag": "backgrounds",
+   "size": 17500358,
+   "sha256": "b39b635c61aedb47ec1fc6c6a46c1829ea3d02c9605b9d61fa6b591a9e70dfcf",
+   "date": 1798681845,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/backgrounds/Ambient.44.zip"
   },
   {
    "category": "backgrounds",
@@ -17152,6 +17172,16 @@
   },
   {
    "category": "heroes",
+   "name": "Muerta Kurumi Tokisaki.zip",
+   "asset": "Muerta.Kurumi.Tokisaki.zip",
+   "tag": "heroes-4",
+   "size": 48051732,
+   "sha256": "69e8c06df3c54b6380248cfb57eee74d57914ffa31853773705b37cc0c13a73b",
+   "date": 1798681845,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Muerta.Kurumi.Tokisaki.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Muerta Soul Warden.zip",
    "asset": "Muerta.Soul.Warden.zip",
    "tag": "heroes-2",
@@ -29221,6 +29251,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Commands.md",
    "date": 1771372934,
    "commit": "6c8066422460f67104c18929daf87d62ba3e46ad"
+  },
+  {
+   "category": "other",
+   "name": "Cursed Spell Radius.zip",
+   "asset": "Cursed.Spell.Radius.zip",
+   "tag": "other",
+   "size": 486775,
+   "sha256": "ff9d4d040fff837d6a2d35f568ed8e84722879a26c3158553898257d58921486",
+   "date": 1798681845,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/other/Cursed.Spell.Radius.zip"
   },
   {
    "category": "other",
