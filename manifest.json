@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2026-12-31T19:53:56+00:00",
+ "generated": "2027-01-02T00:02:23+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 132
+   "count": 131
   },
   {
    "tag": "heroes-1",
@@ -175,7 +175,7 @@
   {
    "tag": "sounds",
    "category": "sounds",
-   "count": 47
+   "count": 46
   },
   {
    "tag": "terrains",
@@ -7973,16 +7973,6 @@
    "sha256": "a55a70d415e23c05a238562664cdbbe2d2cd85d0bfeb862552603acf264f8caf",
    "date": 1798391238,
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Natures.Prophet.Po.Farmy.Chempion.zip"
-  },
-  {
-   "category": "hero-sounds",
-   "name": "No Homo Largo.zip",
-   "asset": "No.Homo.Largo.zip",
-   "tag": "hero-sounds",
-   "size": 418,
-   "sha256": "e6da23107a882d5ad5186260bc1db8bac06fa18d8ad365793b1332b0dbfb736f",
-   "date": 1797226106,
-   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/No.Homo.Largo.zip"
   },
   {
    "category": "hero-sounds",
@@ -32033,16 +32023,6 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Marsarenasematary.zip",
    "date": 1792235759,
    "commit": "d31458ad4e3eec5e05880f9de01b871de973420e"
-  },
-  {
-   "category": "sounds",
-   "name": "Mellstroy You Are Ready.zip",
-   "asset": "Mellstroy.You.Are.Ready.zip",
-   "tag": "sounds",
-   "size": 244,
-   "sha256": "d0a9ee8a221287e747c19da7cd4c16160f690665d1c13476d0c962eb1489d3ff",
-   "date": 1798520652,
-   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/sounds/Mellstroy.You.Are.Ready.zip"
   },
   {
    "category": "sounds",
