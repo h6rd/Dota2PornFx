@@ -1,6 +1,6 @@
 {
  "repo": "h6rd/Dota2PornFx",
- "generated": "2027-01-02T00:02:23+00:00",
+ "generated": "2027-01-02T09:47:06+00:00",
  "releases": [
   {
    "tag": "ancient",
@@ -60,7 +60,7 @@
   {
    "tag": "hero-sounds",
    "category": "hero-sounds",
-   "count": 131
+   "count": 133
   },
   {
    "tag": "heroes-1",
@@ -80,7 +80,7 @@
   {
    "tag": "heroes-4",
    "category": "heroes",
-   "count": 142
+   "count": 144
   },
   {
    "tag": "herofx",
@@ -7409,6 +7409,16 @@
   },
   {
    "category": "hero-sounds",
+   "name": "Beastmaster Opa Y Menya Toje.zip",
+   "asset": "Beastmaster.Opa.Y.Menya.Toje.zip",
+   "tag": "hero-sounds",
+   "size": 325401,
+   "sha256": "5b94029872fe39903699c0608e56bd288939e5ebda9490cb8d8ba361cdaf5576",
+   "date": 1798883205,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Beastmaster.Opa.Y.Menya.Toje.zip"
+  },
+  {
+   "category": "hero-sounds",
    "name": "Beastmaster Tiktok Roar Bass.zip",
    "asset": "Beastmaster.Tiktok.Roar.Bass.zip",
    "tag": "hero-sounds",
@@ -8005,6 +8015,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Pangolier.Barkfart.zip",
    "date": 1791366544,
    "commit": "bebbbb7736f4c52361ad0f49c2bb1d2662425123"
+  },
+  {
+   "category": "hero-sounds",
+   "name": "Pudge Arcana Ru.zip",
+   "asset": "Pudge.Arcana.Ru.zip",
+   "tag": "hero-sounds",
+   "size": 32757928,
+   "sha256": "252e229a7b33013eb6dd74234dbd0a67be91495e3a51e184ba0b8f738c6d8428",
+   "date": 1798883205,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/hero-sounds/Pudge.Arcana.Ru.zip"
   },
   {
    "category": "hero-sounds",
@@ -23625,6 +23645,16 @@
   },
   {
    "category": "heroes",
+   "name": "Verity Juggernaut.zip",
+   "asset": "Verity.Juggernaut.zip",
+   "tag": "heroes-4",
+   "size": 799698,
+   "sha256": "7ff15d0b6493a7b7091d3f1bddf3bb6253930e56450f1e24d92ea35c13072d5e",
+   "date": 1798883205,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Verity.Juggernaut.zip"
+  },
+  {
+   "category": "heroes",
    "name": "Viper Butch Dog.zip",
    "asset": "Viper.Butch.Dog.zip",
    "tag": "heroes-2",
@@ -23821,6 +23851,16 @@
    "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-2/Vodolaska.Marci.zip",
    "date": 1791826056,
    "commit": "db1e3a30731d8aa822dff267c0ca60fefb7b76c2"
+  },
+  {
+   "category": "heroes",
+   "name": "Void Spirit Cosmic Lord.zip",
+   "asset": "Void.Spirit.Cosmic.Lord.zip",
+   "tag": "heroes-4",
+   "size": 4650561,
+   "sha256": "c81a0f631b0dfcea92fa0b4b0b52de0d9a2ae4aaa9fa95e4e123cf24d6e2cb34",
+   "date": 1798883205,
+   "url": "https://github.com/h6rd/Dota2PornFx/releases/download/heroes-4/Void.Spirit.Cosmic.Lord.zip"
   },
   {
    "category": "heroes",
